@@ -27,3 +27,4 @@ st.write(f"votre nom est {nom}")
 
 message = st.text_area("ECRIVEZ VOTRE  MESSAGE")
 st.write(f"votre message est {message}")
+print("bonjour")
