@@ -1,0 +1,1601 @@
+﻿ID_Reclamation;Date_Reclamation;ID_Commande;Code_Client;Canal_Reclamation;Motif;Niveau_Urgence;Delai_Resolution_Jours;Satisfaction_Client;Commentaire
+REC-00001;04/03/2025;CMD-2025-01-00572;C0065;Email;Qualité produit;Elevé;N/A;1;à rappeler
+REC-00002;2025-02-14;CMD-2025-03-00387;C0291;WhatsApp;Facture incorrecte;Critique;2;4;
+REC-00003;21-01-2025;CMD-2025-03-00653;C0099;Email;Mauvais article;Moyen;;3;résolu au second contact
+REC-00004;2025-03-10;CMD-2025-02-00670;C0275;Email;Produit endommagé;Elevé;2;;à rappeler
+REC-00005;02/24/2025;CMD-2025-03-00757;C0217;Agence;Retard livraison;Faible;7;1;client insatisfait
+REC-00006;10-03-2025;CMD-2025-03-00602;C0214;WhatsApp;Facture incorrecte;Moyen;;4;
+REC-00007;09/03/2025;CMD-2025-02-00747;C0162;Email;Facture incorrecte;;7;1;à rappeler
+REC-00008;02/01/2025;CMD-2025-03-00065;C0291;Téléphone;Produit manquant;;N/A;5;client insatisfait
+REC-00009;18-04-2025;CMD-2025-03-00139;C0170;Agence;Qualité produit;Moyen;N/A;4;client insatisfait
+REC-00010;22-03-2025;CMD-2025-03-00289;C0004;Email;Produit manquant;Elevé;N/A;3;à rappeler
+REC-00011;16/04/2025;CMD-2025-04-00110;C0180;Agence;Facture incorrecte;Faible;1;3;client insatisfait
+REC-00012;07/01/2025;CMD-2025-01-00695;C0101;WhatsApp;Produit endommagé;Faible;6;4;résolu au second contact
+REC-00013;04/22/2025;CMD-2025-02-00368;C0223;Agence;Produit manquant;;N/A;1;
+REC-00014;01/07/2025;CMD-2025-02-00092;C0039;Agence;Qualité produit;Critique;N/A;2;à rappeler
+REC-00015;10/01/2025;CMD-2025-02-00712;C0216;WhatsApp;Facture incorrecte;Moyen;;2;client insatisfait
+REC-00016;2025-03-16;CMD-2025-02-00362;C0271;Email;Qualité produit;Moyen;;5;à rappeler
+REC-00017;2025-03-17;CMD-2025-01-00797;C0207;Email;Produit endommagé;;1;1;
+REC-00018;01/19/2025;CMD-2025-04-00216;C0043;Téléphone;Facture incorrecte;Moyen;6;;à rappeler
+REC-00019;2025-01-22;CMD-2025-03-00645;C0313;Téléphone;Qualité produit;Moyen;8;1;à rappeler
+REC-00020;24-03-2025;CMD-2025-01-00229;C0055;Téléphone;Produit endommagé;Moyen;N/A;4;à rappeler
+REC-00021;01/01/2025;CMD-2025-01-00224;C0226;Agence;Produit manquant;Critique;;3;client insatisfait
+REC-00022;01/25/2025;CMD-2025-04-00580;C0095;Email;Retard livraison;Moyen;N/A;5;client insatisfait
+REC-00023;23/04/2025;CMD-2025-04-00076;C0092;WhatsApp;Qualité produit;Moyen;0;5;
+REC-00024;03-02-2025;CMD-2025-04-00333;C0004;WhatsApp;Qualité produit;Faible;;2;à rappeler
+REC-00025;19/04/2025;CMD-2025-03-00509;C0048;Téléphone;Produit endommagé;Elevé;;5;résolu au second contact
+REC-00026;26-01-2025;CMD-2025-03-00404;C0185;WhatsApp;Qualité produit;Faible;N/A;4;résolu au second contact
+REC-00027;02/02/2025;CMD-2025-03-00197;C0081;Agence;Mauvais article;Faible;N/A;5;client insatisfait
+REC-00028;02/11/2025;CMD-2025-01-00810;C0019;Agence;Produit endommagé;Critique;12;3;à rappeler
+REC-00029;2025-03-04;CMD-2025-02-00526;C0184;Téléphone;Mauvais article;Elevé;11;5;à rappeler
+REC-00030;2025-01-14;CMD-2025-02-00395;C0016;Email;Mauvais article;Critique;;2;résolu au second contact
+REC-00031;26-02-2025;CMD-2025-02-00053;C0069;Téléphone;Qualité produit;Critique;N/A;5;résolu au second contact
+REC-00032;2025-04-13;CMD-2025-02-00816;C0043;Agence;Produit manquant;Critique;;3;
+REC-00033;02/11/2025;CMD-2025-04-00525;C0154;Email;Mauvais article;Faible;N/A;;à rappeler
+REC-00034;2025-01-10;CMD-2025-01-00135;C0048;Email;Retard livraison;Elevé;11;1;
+REC-00035;2025-04-21;CMD-2025-02-00483;C0220;Agence;Qualité produit;Elevé;N/A;4;client insatisfait
+REC-00036;20/02/2025;CMD-2025-02-00705;C0144;WhatsApp;Facture incorrecte;;N/A;1;résolu au second contact
+REC-00037;08-03-2025;CMD-2025-03-00768;C0248;Téléphone;Mauvais article;Moyen;7;3;résolu au second contact
+REC-00038;01/03/2025;CMD-2025-03-00244;C0074;WhatsApp;Mauvais article;Faible;N/A;5;client insatisfait
+REC-00039;11/02/2025;CMD-2025-01-00061;C0203;Agence;Facture incorrecte;Faible;N/A;1;résolu au second contact
+REC-00040;04/03/2025;CMD-2025-03-00626;C0204;Email;Qualité produit;Elevé;N/A;2;
+REC-00041;02/20/2025;CMD-2025-01-00058;C0120;WhatsApp;Produit endommagé;Moyen;;2;client insatisfait
+REC-00042;2025-04-28;CMD-2025-04-00663;C0297;WhatsApp;Produit endommagé;Moyen;N/A;4;
+REC-00043;01/20/2025;CMD-2025-02-00498;C0286;Email;Facture incorrecte;Moyen;N/A;4;à rappeler
+REC-00044;2025-02-06;CMD-2025-03-00221;C0017;Email;Retard livraison;Elevé;N/A;2;client insatisfait
+REC-00045;02/01/2025;CMD-2025-01-00182;C0308;WhatsApp;Retard livraison;Elevé;N/A;4;
+REC-00046;04/22/2025;CMD-2025-01-00526;C0309;Email;Mauvais article;;6;2;à rappeler
+REC-00047;10/04/2025;CMD-2025-03-00190;C0028;Agence;Produit manquant;Faible;15;4;client insatisfait
+REC-00048;04/13/2025;CMD-2025-03-00328;C0185;Agence;Facture incorrecte;Moyen;;2;résolu au second contact
+REC-00049;25-02-2025;CMD-2025-02-00190;C0239;Email;Qualité produit;Elevé;0;5;
+REC-00050;20-03-2025;CMD-2025-03-00003;C0274;Agence;Retard livraison;Elevé;;2;client insatisfait
+REC-00051;2025-01-24;CMD-2025-01-00245;C0236;Agence;Facture incorrecte;Critique;N/A;3;à rappeler
+REC-00052;11-04-2025;CMD-2025-04-00218;C0199;Agence;Qualité produit;Moyen;;3;résolu au second contact
+REC-00053;05/02/2025;CMD-2025-04-00615;C0267;Agence;Retard livraison;Elevé;15;5;
+REC-00054;2025-01-19;CMD-2025-04-00760;C0156;Email;Mauvais article;Critique;;2;
+REC-00055;04/02/2025;CMD-2025-03-00460;C0078;WhatsApp;Qualité produit;Critique;8;1;
+REC-00056;01/20/2025;CMD-2025-04-00203;C0276;Agence;Mauvais article;Critique;N/A;1;client insatisfait
+REC-00057;17/04/2025;CMD-2025-01-00408;C0001;Email;Produit endommagé;Moyen;;5;client insatisfait
+REC-00058;2025-04-14;CMD-2025-03-00760;C0247;WhatsApp;Facture incorrecte;Elevé;N/A;;
+REC-00059;2025-04-10;CMD-2025-02-00630;C0019;Email;Mauvais article;Faible;N/A;5;à rappeler
+REC-00060;2025-01-06;CMD-2025-04-00354;C0292;WhatsApp;Produit endommagé;;;2;à rappeler
+REC-00061;2025-13-05;CMD-2025-04-00702;C0204;Email;Retard livraison;Elevé;N/A;1;client insatisfait
+REC-00062;26/04/2025;CMD-2025-04-00124;C0316;Téléphone;Facture incorrecte;Moyen;N/A;5;résolu au second contact
+REC-00063;03/04/2025;CMD-2025-03-00668;C0059;Email;Mauvais article;Faible;;;à rappeler
+REC-00064;04/02/2025;CMD-2025-04-00029;C0204;WhatsApp;Produit manquant;Critique;;1;client insatisfait
+REC-00065;2025-03-23;CMD-2025-03-00808;C0268;Téléphone;Facture incorrecte;;;1;
+REC-00066;2025-04-19;CMD-2025-01-00829;C0221;WhatsApp;Produit endommagé;;;2;résolu au second contact
+REC-00067;04/21/2025;CMD-2025-01-00288;C0211;Email;Qualité produit;Elevé;12;4;résolu au second contact
+REC-00068;03/16/2025;CMD-2025-02-00661;C0236;Téléphone;Produit endommagé;;0;5;à rappeler
+REC-00069;02/03/2025;CMD-2025-01-00132;C0043;Email;Produit manquant;Critique;1;4;résolu au second contact
+REC-00070;28/01/2025;CMD-2025-02-00647;C0250;Email;Facture incorrecte;Elevé;N/A;;
+REC-00071;2025-02-14;CMD-2025-04-00464;C0135;Email;Mauvais article;Elevé;;4;client insatisfait
+REC-00072;02-01-2025;CMD-2025-04-00343;C0276;Agence;Retard livraison;Elevé;8;3;
+REC-00073;2025-03-20;CMD-2025-02-00356;C0106;Agence;Qualité produit;Critique;N/A;;
+REC-00074;01/28/2025;CMD-2025-03-00331;C0044;Email;Retard livraison;Faible;5;;résolu au second contact
+REC-00075;08/03/2025;CMD-2025-01-00228;C0176;Agence;Mauvais article;Faible;;1;résolu au second contact
+REC-00076;2025-03-12;CMD-2025-04-00570;C0173;WhatsApp;Facture incorrecte;Moyen;8;;résolu au second contact
+REC-00077;2025-03-01;CMD-2025-03-00278;C0279;Email;Qualité produit;Faible;;5;client insatisfait
+REC-00078;2025-02-08;CMD-2025-03-00608;C0088;Email;Retard livraison;;1;2;client insatisfait
+REC-00079;;CMD-2025-01-00676;C0056;Email;Retard livraison;;N/A;;client insatisfait
+REC-00080;31/02/2025;CMD-2025-03-00713;C0154;Téléphone;Produit endommagé;Critique;N/A;4;à rappeler
+REC-00081;2025-01-25;CMD-2025-01-00464;C0218;Email;Retard livraison;Critique;N/A;3;à rappeler
+REC-00082;04/11/2025;CMD-2025-04-00082;C0051;Email;Produit endommagé;Faible;N/A;4;
+REC-00083;08-02-2025;CMD-2025-01-00132;C0084;WhatsApp;Produit endommagé;Elevé;7;1;client insatisfait
+REC-00084;04/10/2025;CMD-2025-04-00701;C0213;Téléphone;Produit manquant;;3;2;résolu au second contact
+REC-00085;2025-01-10;CMD-2025-02-00434;C0142;WhatsApp;Mauvais article;Moyen;;1;à rappeler
+REC-00086;01/21/2025;CMD-2025-01-00191;C0311;Téléphone;Produit manquant;Critique;;;à rappeler
+REC-00087;09-04-2025;CMD-2025-02-00034;C0296;Agence;Produit manquant;Elevé;0;5;à rappeler
+REC-00088;2025-13-05;CMD-2025-04-00196;C0229;Téléphone;Facture incorrecte;Critique;10;5;résolu au second contact
+REC-00089;2025-02-22;CMD-2025-02-00272;C0246;Agence;Retard livraison;Faible;9;3;à rappeler
+REC-00090;02/08/2025;CMD-2025-04-00215;C0144;Téléphone;Qualité produit;Elevé;N/A;;résolu au second contact
+REC-00091;2025-13-05;CMD-2025-02-00482;C0162;Email;Mauvais article;;;1;résolu au second contact
+REC-00092;04/23/2025;CMD-2025-04-00071;C0002;WhatsApp;Retard livraison;Critique;N/A;5;résolu au second contact
+REC-00093;03/20/2025;CMD-2025-02-00422;C0195;Téléphone;Mauvais article;;N/A;2;
+REC-00094;16/03/2025;CMD-2025-04-00748;C0129;WhatsApp;Mauvais article;;;3;à rappeler
+REC-00095;20-04-2025;CMD-2025-04-00727;C0265;Téléphone;Produit endommagé;Moyen;11;4;
+REC-00096;27-02-2025;CMD-2025-01-00116;C0046;Agence;Mauvais article;Elevé;N/A;5;à rappeler
+REC-00097;07/03/2025;CMD-2025-01-00184;C0180;Email;Mauvais article;Moyen;N/A;4;à rappeler
+REC-00098;;CMD-2025-04-00658;C0118;Agence;Produit endommagé;Faible;15;4;
+REC-00099;28/03/2025;CMD-2025-03-00829;C0201;WhatsApp;Produit manquant;Faible;;5;
+REC-00100;21-02-2025;CMD-2025-03-00128;C0296;Email;Produit manquant;Faible;0;;client insatisfait
+REC-00101;2025-02-14;CMD-2025-02-00768;C0126;Email;Facture incorrecte;Faible;;4;
+REC-00102;20/04/2025;CMD-2025-04-00281;C0087;WhatsApp;Mauvais article;Moyen;N/A;;à rappeler
+REC-00103;04/03/2025;CMD-2025-02-00848;C0100;WhatsApp;Produit endommagé;Faible;N/A;3;résolu au second contact
+REC-00104;02/16/2025;CMD-2025-01-00194;C0015;Email;Retard livraison;Faible;N/A;3;
+REC-00105;13-02-2025;CMD-2025-03-00003;C0285;WhatsApp;Produit endommagé;Moyen;11;2;client insatisfait
+REC-00106;14/02/2025;CMD-2025-03-00168;C0200;Téléphone;Produit manquant;Elevé;15;5;à rappeler
+REC-00107;06-03-2025;CMD-2025-04-00056;C0035;WhatsApp;Qualité produit;Elevé;14;5;à rappeler
+REC-00108;08/01/2025;CMD-2025-01-00322;C0086;Agence;Produit endommagé;Critique;N/A;3;client insatisfait
+REC-00109;01/22/2025;CMD-2025-03-00175;C0021;Agence;Qualité produit;Moyen;;3;client insatisfait
+REC-00110;04/27/2025;CMD-2025-03-00785;C0239;Agence;Retard livraison;;;;client insatisfait
+REC-00111;2025-02-17;CMD-2025-02-00617;C0026;Email;Mauvais article;Elevé;10;5;
+REC-00112;2025-03-27;CMD-2025-02-00238;C0126;Email;Retard livraison;Faible;8;1;
+REC-00113;15-03-2025;CMD-2025-04-00507;C0046;Agence;Facture incorrecte;Elevé;7;;client insatisfait
+REC-00114;15-02-2025;CMD-2025-01-00192;C0098;Agence;Qualité produit;;0;1;résolu au second contact
+REC-00115;03-02-2025;CMD-2025-01-00149;C0200;Téléphone;Mauvais article;Moyen;5;4;à rappeler
+REC-00116;2025-03-22;CMD-2025-01-00155;C0068;Email;Mauvais article;Elevé;;1;à rappeler
+REC-00117;20-01-2025;CMD-2025-04-00173;C0270;Téléphone;Facture incorrecte;Faible;15;;résolu au second contact
+REC-00118;;CMD-2025-01-00749;C0044;Téléphone;Facture incorrecte;Faible;3;;client insatisfait
+REC-00119;13-04-2025;CMD-2025-03-00188;C0206;Email;Retard livraison;Faible;10;1;résolu au second contact
+REC-00120;;CMD-2025-04-00661;C0215;Agence;Retard livraison;Moyen;14;;client insatisfait
+REC-00121;11/02/2025;CMD-2025-04-00698;C0011;Email;Qualité produit;Moyen;;4;
+REC-00122;16/03/2025;CMD-2025-04-00715;C0084;Email;Mauvais article;;N/A;2;à rappeler
+REC-00123;05/04/2025;CMD-2025-03-00585;C0252;Agence;Produit manquant;Moyen;N/A;1;
+REC-00124;28-01-2025;CMD-2025-01-00184;C0305;Email;Retard livraison;Critique;N/A;2;résolu au second contact
+REC-00125;22-02-2025;CMD-2025-02-00739;C0124;Téléphone;Facture incorrecte;Moyen;;1;client insatisfait
+REC-00126;02/12/2025;CMD-2025-04-00242;C0125;Email;Retard livraison;Critique;;;à rappeler
+REC-00127;01/05/2025;CMD-2025-02-00729;C0049;Téléphone;Facture incorrecte;;;1;client insatisfait
+REC-00128;22/02/2025;CMD-2025-02-00438;C0118;Email;Qualité produit;;N/A;1;à rappeler
+REC-00129;2025-02-24;CMD-2025-03-00714;C0208;WhatsApp;Produit endommagé;Critique;;2;client insatisfait
+REC-00130;18/02/2025;CMD-2025-03-00389;C0158;Agence;Qualité produit;Moyen;5;1;
+REC-00131;05/04/2025;CMD-2025-04-00520;C0041;Agence;Produit endommagé;;N/A;;à rappeler
+REC-00132;2025-02-21;CMD-2025-01-00128;C0093;Téléphone;Produit manquant;Elevé;N/A;4;client insatisfait
+REC-00133;03/01/2025;CMD-2025-04-00821;C0169;Agence;Retard livraison;Critique;8;4;
+REC-00134;08-01-2025;CMD-2025-01-00365;C0318;Téléphone;Produit endommagé;Moyen;7;;résolu au second contact
+REC-00135;21-03-2025;CMD-2025-02-00824;C0041;Téléphone;Mauvais article;;N/A;1;à rappeler
+REC-00136;03/07/2025;CMD-2025-01-00328;C0120;Téléphone;Produit endommagé;Moyen;;;à rappeler
+REC-00137;16-04-2025;CMD-2025-03-00092;C0157;Téléphone;Facture incorrecte;Elevé;N/A;4;à rappeler
+REC-00138;2025-01-28;CMD-2025-04-00578;C0284;Agence;Mauvais article;Critique;0;1;client insatisfait
+REC-00139;11/01/2025;CMD-2025-01-00460;C0308;WhatsApp;Qualité produit;Critique;;2;
+REC-00140;2025-02-03;CMD-2025-04-00425;C0042;WhatsApp;Qualité produit;;N/A;4;à rappeler
+REC-00141;04/03/2025;CMD-2025-03-00729;C0092;WhatsApp;Mauvais article;;1;;
+REC-00142;2025-01-08;CMD-2025-01-00302;C0053;Email;Mauvais article;Faible;;;à rappeler
+REC-00143;;CMD-2025-02-00127;C0053;Téléphone;Retard livraison;Moyen;;;
+REC-00144;03/08/2025;CMD-2025-02-00528;C0263;Téléphone;Produit endommagé;Elevé;0;3;à rappeler
+REC-00145;02/04/2025;CMD-2025-02-00154;C0227;Téléphone;Retard livraison;;13;1;client insatisfait
+REC-00146;03/04/2025;CMD-2025-02-00247;C0305;Agence;Mauvais article;Elevé;N/A;2;résolu au second contact
+REC-00147;2025-04-28;CMD-2025-02-00639;C0291;Téléphone;Produit endommagé;Elevé;N/A;4;
+REC-00148;2025-03-17;CMD-2025-02-00371;C0049;Téléphone;Facture incorrecte;;N/A;2;
+REC-00149;14/02/2025;CMD-2025-02-00737;C0252;WhatsApp;Retard livraison;Faible;;5;client insatisfait
+REC-00150;19/01/2025;CMD-2025-03-00501;C0031;Téléphone;Produit manquant;;N/A;2;résolu au second contact
+REC-00151;2025-01-15;CMD-2025-01-00460;C0245;Téléphone;Produit manquant;Moyen;1;;client insatisfait
+REC-00152;14-02-2025;CMD-2025-03-00363;C0221;Agence;Facture incorrecte;Moyen;;2;client insatisfait
+REC-00153;05/04/2025;CMD-2025-02-00773;C0271;Email;Produit endommagé;Faible;;2;à rappeler
+REC-00154;18-02-2025;CMD-2025-01-00135;C0300;Email;Mauvais article;Elevé;4;3;
+REC-00155;02/08/2025;CMD-2025-02-00278;C0046;WhatsApp;Facture incorrecte;Moyen;6;5;à rappeler
+REC-00156;04/02/2025;CMD-2025-03-00477;C0306;WhatsApp;Retard livraison;Faible;14;5;à rappeler
+REC-00157;26/03/2025;CMD-2025-04-00744;C0195;Email;Qualité produit;;;4;à rappeler
+REC-00158;2025-02-26;CMD-2025-04-00073;C0172;WhatsApp;Retard livraison;Moyen;N/A;;à rappeler
+REC-00159;26-02-2025;CMD-2025-02-00088;C0023;WhatsApp;Facture incorrecte;Faible;2;4;client insatisfait
+REC-00160;24-01-2025;CMD-2025-02-00545;C0284;WhatsApp;Mauvais article;;;1;résolu au second contact
+REC-00161;24/03/2025;CMD-2025-02-00552;C0177;Email;Retard livraison;;9;4;
+REC-00162;04-02-2025;CMD-2025-04-00130;C0239;Téléphone;Mauvais article;;0;;
+REC-00163;04/15/2025;CMD-2025-01-00839;C0312;Téléphone;Facture incorrecte;Moyen;N/A;1;à rappeler
+REC-00164;25-04-2025;CMD-2025-04-00684;C0026;WhatsApp;Facture incorrecte;;15;;résolu au second contact
+REC-00165;03/18/2025;CMD-2025-02-00725;C0083;Agence;Produit manquant;;14;3;client insatisfait
+REC-00166;2025-04-13;CMD-2025-04-00617;C0039;WhatsApp;Qualité produit;Moyen;;5;client insatisfait
+REC-00167;01/22/2025;CMD-2025-04-00170;C0006;Email;Produit endommagé;Moyen;;5;client insatisfait
+REC-00168;12/01/2025;CMD-2025-02-00196;C0256;WhatsApp;Mauvais article;Moyen;;1;résolu au second contact
+REC-00169;2025-03-25;CMD-2025-04-00212;C0253;Agence;Retard livraison;Moyen;;5;à rappeler
+REC-00170;2025-04-24;CMD-2025-01-00659;C0296;Téléphone;Retard livraison;Faible;N/A;;résolu au second contact
+REC-00171;13/04/2025;CMD-2025-03-00616;C0159;Téléphone;Qualité produit;Faible;N/A;;
+REC-00172;2025-03-01;CMD-2025-04-00353;C0082;Agence;Facture incorrecte;Moyen;;2;client insatisfait
+REC-00173;21-03-2025;CMD-2025-03-00320;C0024;Email;Retard livraison;;N/A;1;résolu au second contact
+REC-00174;2025-03-24;CMD-2025-02-00082;C0168;Téléphone;Produit manquant;Elevé;;;
+REC-00175;03/23/2025;CMD-2025-04-00771;C0102;Agence;Retard livraison;Moyen;;5;
+REC-00176;01-01-2025;CMD-2025-04-00773;C0276;Téléphone;Produit manquant;Faible;;;résolu au second contact
+REC-00177;02/04/2025;CMD-2025-02-00099;C0184;Téléphone;Produit manquant;Moyen;N/A;1;à rappeler
+REC-00178;04/10/2025;CMD-2025-03-00810;C0169;Agence;Facture incorrecte;Elevé;;5;
+REC-00179;2025-02-02;CMD-2025-02-00337;C0083;Email;Mauvais article;;;;résolu au second contact
+REC-00180;2025-01-19;CMD-2025-02-00512;C0131;Téléphone;Mauvais article;Critique;N/A;1;à rappeler
+REC-00181;04/05/2025;CMD-2025-03-00212;C0296;Email;Facture incorrecte;;N/A;3;client insatisfait
+REC-00182;07-01-2025;CMD-2025-04-00508;C0220;Email;Produit manquant;;N/A;4;à rappeler
+REC-00183;04/19/2025;CMD-2025-02-00049;C0035;Téléphone;Produit endommagé;Faible;4;3;résolu au second contact
+REC-00184;13-03-2025;CMD-2025-02-00803;C0198;Email;Qualité produit;Moyen;;1;à rappeler
+REC-00185;01/17/2025;CMD-2025-04-00075;C0165;WhatsApp;Retard livraison;Moyen;6;4;client insatisfait
+REC-00186;20/03/2025;CMD-2025-02-00400;C0269;Email;Retard livraison;;N/A;5;résolu au second contact
+REC-00187;01/21/2025;CMD-2025-02-00167;C0186;Agence;Produit endommagé;Faible;N/A;1;à rappeler
+REC-00188;14/02/2025;CMD-2025-01-00107;C0040;Email;Mauvais article;;N/A;2;à rappeler
+REC-00189;02-01-2025;CMD-2025-02-00768;C0315;WhatsApp;Mauvais article;Critique;N/A;;client insatisfait
+REC-00190;2025-04-06;CMD-2025-01-00429;C0223;Email;Mauvais article;Faible;;2;
+REC-00191;date inconnue;CMD-2025-01-00286;C0121;Téléphone;Facture incorrecte;Moyen;10;5;client insatisfait
+REC-00192;2025-03-08;CMD-2025-04-00516;C0030;Téléphone;Retard livraison;Faible;;5;
+REC-00193;02/08/2025;CMD-2025-04-00549;C0196;Téléphone;Retard livraison;Faible;14;;à rappeler
+REC-00194;27/02/2025;CMD-2025-03-00247;C0275;WhatsApp;Qualité produit;Faible;8;1;à rappeler
+REC-00195;05/02/2025;CMD-2025-03-00767;C0284;Email;Facture incorrecte;Elevé;;5;à rappeler
+REC-00196;04/05/2025;CMD-2025-01-00782;C0308;Agence;Facture incorrecte;Faible;;3;
+REC-00197;25/01/2025;CMD-2025-03-00444;C0002;Email;Produit endommagé;Critique;N/A;;à rappeler
+REC-00198;2025-01-11;CMD-2025-04-00344;C0274;Email;Produit endommagé;Moyen;;4;
+REC-00199;04/03/2025;CMD-2025-04-00246;C0315;Agence;Facture incorrecte;Moyen;;1;client insatisfait
+REC-00200;2025-01-06;CMD-2025-04-00585;C0136;Agence;Mauvais article;Faible;;4;à rappeler
+REC-00201;14/03/2025;CMD-2025-01-00180;C0260;Email;Produit endommagé;Faible;5;5;
+REC-00202;2025-04-06;CMD-2025-03-00052;C0180;Email;Qualité produit;;;4;résolu au second contact
+REC-00203;2025-02-08;CMD-2025-02-00312;C0092;Téléphone;Qualité produit;Moyen;;;
+REC-00204;2025-04-09;CMD-2025-01-00638;C0178;Téléphone;Facture incorrecte;Moyen;;1;résolu au second contact
+REC-00205;26-02-2025;CMD-2025-04-00074;C0168;WhatsApp;Produit endommagé;;N/A;1;résolu au second contact
+REC-00206;02/08/2025;CMD-2025-03-00829;C0060;WhatsApp;Produit endommagé;Moyen;;4;résolu au second contact
+REC-00207;02/23/2025;CMD-2025-01-00609;C0288;Email;Produit manquant;Faible;N/A;2;client insatisfait
+REC-00208;20-03-2025;CMD-2025-04-00631;C0088;WhatsApp;Mauvais article;Moyen;N/A;4;client insatisfait
+REC-00209;13-04-2025;CMD-2025-03-00567;C0306;Téléphone;Produit endommagé;Moyen;N/A;3;à rappeler
+REC-00210;15-03-2025;CMD-2025-03-00162;C0058;Téléphone;Qualité produit;Elevé;;5;résolu au second contact
+REC-00211;21/01/2025;CMD-2025-02-00051;C0157;Téléphone;Produit manquant;Faible;N/A;3;à rappeler
+REC-00212;28-02-2025;CMD-2025-03-00086;C0216;Téléphone;Facture incorrecte;Moyen;N/A;2;client insatisfait
+REC-00213;06-04-2025;CMD-2025-03-00641;C0199;Email;Qualité produit;Elevé;N/A;1;
+REC-00214;18/01/2025;CMD-2025-01-00040;C0157;Téléphone;Mauvais article;;;1;résolu au second contact
+REC-00215;15-01-2025;CMD-2025-02-00119;C0067;WhatsApp;Facture incorrecte;Critique;N/A;2;client insatisfait
+REC-00216;03/24/2025;CMD-2025-03-00218;C0138;Téléphone;Produit endommagé;;11;4;résolu au second contact
+REC-00217;09-01-2025;CMD-2025-04-00230;C0299;Téléphone;Qualité produit;Elevé;;5;client insatisfait
+REC-00218;2025-01-02;CMD-2025-04-00757;C0144;Email;Produit manquant;Critique;;1;à rappeler
+REC-00219;02/01/2025;CMD-2025-01-00079;C0268;Téléphone;Mauvais article;Moyen;9;4;client insatisfait
+REC-00220;2025-04-22;CMD-2025-02-00590;C0197;Agence;Produit manquant;;11;;à rappeler
+REC-00221;23/01/2025;CMD-2025-02-00564;C0044;Email;Produit manquant;Critique;N/A;4;à rappeler
+REC-00222;03/22/2025;CMD-2025-01-00637;C0085;Email;Retard livraison;;12;3;à rappeler
+REC-00223;2025-03-02;CMD-2025-03-00736;C0174;Agence;Produit endommagé;Moyen;;4;résolu au second contact
+REC-00224;19/03/2025;CMD-2025-04-00514;C0236;WhatsApp;Facture incorrecte;Critique;N/A;4;client insatisfait
+REC-00225;20/01/2025;CMD-2025-01-00743;C0156;Email;Retard livraison;Faible;N/A;4;
+REC-00226;2025-02-11;CMD-2025-02-00705;C0157;WhatsApp;Facture incorrecte;Moyen;13;4;
+REC-00227;03/16/2025;CMD-2025-02-00843;C0243;WhatsApp;Produit manquant;Faible;1;;client insatisfait
+REC-00228;01/04/2025;CMD-2025-04-00396;C0234;Agence;Retard livraison;Moyen;;2;à rappeler
+REC-00229;02/22/2025;CMD-2025-02-00553;C0185;WhatsApp;Produit manquant;;N/A;;client insatisfait
+REC-00230;02-03-2025;CMD-2025-04-00344;C0116;WhatsApp;Qualité produit;Critique;N/A;4;à rappeler
+REC-00231;03/03/2025;CMD-2025-01-00821;C0157;Email;Mauvais article;Elevé;;1;
+REC-00232;2025-04-27;CMD-2025-03-00529;C0201;Email;Retard livraison;;N/A;2;client insatisfait
+REC-00233;20/02/2025;CMD-2025-01-00671;C0073;WhatsApp;Facture incorrecte;Faible;N/A;2;à rappeler
+REC-00234;19-02-2025;CMD-2025-02-00730;C0002;WhatsApp;Facture incorrecte;;10;5;
+REC-00235;23/03/2025;CMD-2025-02-00261;C0045;WhatsApp;Mauvais article;Faible;10;4;à rappeler
+REC-00236;2025-01-06;CMD-2025-03-00662;C0218;Agence;Mauvais article;Critique;N/A;2;résolu au second contact
+REC-00237;02/25/2025;CMD-2025-03-00401;C0224;WhatsApp;Mauvais article;;N/A;2;
+REC-00238;2025-01-12;CMD-2025-02-00356;C0038;Email;Qualité produit;Elevé;13;4;client insatisfait
+REC-00239;13/04/2025;CMD-2025-03-00391;C0154;WhatsApp;Qualité produit;Critique;N/A;;résolu au second contact
+REC-00240;02/15/2025;CMD-2025-02-00199;C0061;Email;Produit endommagé;Moyen;14;1;résolu au second contact
+REC-00241;28/01/2025;CMD-2025-04-00244;C0298;Agence;Retard livraison;Critique;N/A;2;client insatisfait
+REC-00242;2025-04-11;CMD-2025-03-00797;C0048;Téléphone;Facture incorrecte;Critique;;1;résolu au second contact
+REC-00243;2025-01-03;CMD-2025-01-00739;C0107;Agence;Retard livraison;;10;;
+REC-00244;24-01-2025;CMD-2025-03-00838;C0026;WhatsApp;Retard livraison;;14;1;
+REC-00245;02/21/2025;CMD-2025-01-00299;C0279;WhatsApp;Mauvais article;Moyen;N/A;1;
+REC-00246;04/02/2025;CMD-2025-01-00057;C0124;Téléphone;Facture incorrecte;Elevé;3;2;
+REC-00247;31/02/2025;CMD-2025-02-00110;C0002;WhatsApp;Qualité produit;;N/A;4;à rappeler
+REC-00248;2025-01-08;CMD-2025-01-00381;C0197;Email;Retard livraison;;N/A;1;résolu au second contact
+REC-00249;2025-02-02;CMD-2025-02-00796;C0145;Téléphone;Mauvais article;;;5;à rappeler
+REC-00250;09-03-2025;CMD-2025-03-00496;C0215;WhatsApp;Qualité produit;;7;5;à rappeler
+REC-00251;2025-02-03;CMD-2025-03-00052;C0108;WhatsApp;Produit manquant;Elevé;N/A;1;
+REC-00252;02/08/2025;CMD-2025-01-00154;C0105;Email;Produit manquant;;N/A;5;
+REC-00253;22-03-2025;CMD-2025-03-00015;C0171;Email;Qualité produit;Faible;4;3;
+REC-00254;16/03/2025;CMD-2025-04-00810;C0058;Téléphone;Qualité produit;Elevé;;5;à rappeler
+REC-00255;01/27/2025;CMD-2025-04-00310;C0041;Email;Produit manquant;Moyen;3;4;client insatisfait
+REC-00256;2025-01-28;CMD-2025-04-00806;C0140;Téléphone;Mauvais article;Critique;;2;à rappeler
+REC-00257;16-04-2025;CMD-2025-02-00639;C0317;WhatsApp;Retard livraison;Elevé;;4;
+REC-00258;02/02/2025;CMD-2025-03-00097;C0251;Email;Qualité produit;Faible;N/A;4;client insatisfait
+REC-00259;02/22/2025;CMD-2025-03-00203;C0079;Agence;Mauvais article;Faible;;1;client insatisfait
+REC-00260;2025-02-20;CMD-2025-01-00022;C0202;Agence;Mauvais article;Elevé;;2;à rappeler
+REC-00261;13-01-2025;CMD-2025-02-00766;C0214;WhatsApp;Produit manquant;Moyen;;2;
+REC-00262;24-02-2025;CMD-2025-01-00768;C0195;Téléphone;Mauvais article;Moyen;N/A;3;client insatisfait
+REC-00263;02/23/2025;CMD-2025-01-00313;C0199;Agence;Produit manquant;;15;2;client insatisfait
+REC-00264;16/01/2025;CMD-2025-04-00686;C0273;Téléphone;Mauvais article;Faible;7;;résolu au second contact
+REC-00265;21-04-2025;CMD-2025-01-00512;C0216;Email;Facture incorrecte;;;3;client insatisfait
+REC-00266;06/03/2025;CMD-2025-04-00247;C0104;Email;Retard livraison;Moyen;2;2;
+REC-00267;2025-01-08;CMD-2025-04-00605;C0197;WhatsApp;Mauvais article;Faible;;;à rappeler
+REC-00268;14/01/2025;CMD-2025-04-00393;C0246;Email;Produit manquant;;7;3;client insatisfait
+REC-00269;04-01-2025;CMD-2025-01-00632;C0280;Agence;Facture incorrecte;Critique;N/A;2;client insatisfait
+REC-00270;02/27/2025;CMD-2025-04-00243;C0218;WhatsApp;Retard livraison;Moyen;;;client insatisfait
+REC-00271;04/02/2025;CMD-2025-04-00737;C0216;WhatsApp;Produit endommagé;Critique;N/A;2;à rappeler
+REC-00272;2025-02-14;CMD-2025-03-00007;C0056;WhatsApp;Produit endommagé;Faible;11;;à rappeler
+REC-00273;2025-03-20;CMD-2025-03-00472;C0087;Téléphone;Produit endommagé;Faible;;;
+REC-00274;2025-04-03;CMD-2025-01-00792;C0320;Agence;Retard livraison;Moyen;7;4;à rappeler
+REC-00275;07/03/2025;CMD-2025-03-00605;C0032;Email;Qualité produit;Moyen;6;2;client insatisfait
+REC-00276;03/21/2025;CMD-2025-01-00162;C0108;WhatsApp;Retard livraison;;12;5;résolu au second contact
+REC-00277;2025-03-19;CMD-2025-03-00337;C0316;Email;Produit endommagé;Moyen;N/A;3;résolu au second contact
+REC-00278;20-01-2025;CMD-2025-02-00220;C0092;WhatsApp;Facture incorrecte;;N/A;;client insatisfait
+REC-00279;2025-04-12;CMD-2025-01-00003;C0191;Agence;Facture incorrecte;Elevé;;;résolu au second contact
+REC-00280;25/02/2025;CMD-2025-02-00287;C0132;Email;Produit manquant;Faible;;5;client insatisfait
+REC-00281;2025-01-19;CMD-2025-01-00269;C0237;WhatsApp;Mauvais article;Faible;N/A;3;
+REC-00282;04/09/2025;CMD-2025-02-00491;C0113;Email;Mauvais article;;;1;à rappeler
+REC-00283;21/04/2025;CMD-2025-01-00058;C0091;Téléphone;Qualité produit;Faible;N/A;4;à rappeler
+REC-00284;07/03/2025;CMD-2025-01-00755;C0159;Email;Retard livraison;;;3;client insatisfait
+REC-00285;20/03/2025;CMD-2025-01-00182;C0252;Téléphone;Produit endommagé;Moyen;N/A;1;à rappeler
+REC-00286;18/04/2025;CMD-2025-01-00087;C0311;Email;Facture incorrecte;Moyen;1;2;à rappeler
+REC-00287;04/04/2025;CMD-2025-02-00003;C0119;Email;Produit manquant;Elevé;N/A;1;client insatisfait
+REC-00288;;CMD-2025-03-00765;C0058;Téléphone;Qualité produit;Elevé;5;1;résolu au second contact
+REC-00289;2025-01-13;CMD-2025-03-00125;C0246;Email;Produit endommagé;;;2;
+REC-00290;2025-03-04;CMD-2025-04-00773;C0073;Téléphone;Qualité produit;Critique;N/A;4;client insatisfait
+REC-00291;;CMD-2025-03-00149;C0204;Agence;Retard livraison;Critique;N/A;1;client insatisfait
+REC-00292;01/16/2025;CMD-2025-02-00243;C0189;Téléphone;Retard livraison;;;;à rappeler
+REC-00293;2025-01-07;CMD-2025-03-00838;C0045;WhatsApp;Qualité produit;Critique;2;4;à rappeler
+REC-00294;25-01-2025;CMD-2025-02-00384;C0056;Email;Mauvais article;;;1;client insatisfait
+REC-00295;04/09/2025;CMD-2025-04-00619;C0155;Email;Produit endommagé;Elevé;4;4;
+REC-00296;2025-04-08;CMD-2025-01-00722;C0252;Email;Produit manquant;Moyen;1;5;
+REC-00297;13-04-2025;CMD-2025-02-00307;C0159;WhatsApp;Facture incorrecte;;5;5;
+REC-00298;12-02-2025;CMD-2025-03-00552;C0203;Email;Produit endommagé;Critique;N/A;4;client insatisfait
+REC-00299;01/20/2025;CMD-2025-03-00351;C0196;Email;Qualité produit;Critique;;;résolu au second contact
+REC-00300;08/03/2025;CMD-2025-03-00109;C0081;Téléphone;Retard livraison;Faible;8;3;résolu au second contact
+REC-00301;03/12/2025;CMD-2025-01-00085;C0001;Téléphone;Produit manquant;Critique;N/A;5;résolu au second contact
+REC-00302;08/01/2025;CMD-2025-03-00408;C0288;WhatsApp;Produit endommagé;Faible;;1;résolu au second contact
+REC-00303;08-04-2025;CMD-2025-04-00367;C0095;WhatsApp;Produit manquant;Critique;;1;client insatisfait
+REC-00304;02/02/2025;CMD-2025-04-00095;C0169;Agence;Facture incorrecte;Moyen;;;résolu au second contact
+REC-00305;23/04/2025;CMD-2025-04-00152;C0113;Téléphone;Retard livraison;Critique;9;4;
+REC-00306;25/04/2025;CMD-2025-03-00818;C0100;Email;Mauvais article;Elevé;9;5;à rappeler
+REC-00307;04/18/2025;CMD-2025-03-00410;C0119;WhatsApp;Facture incorrecte;Elevé;;4;
+REC-00308;2025-01-03;CMD-2025-01-00021;C0076;Email;Produit endommagé;Faible;N/A;;client insatisfait
+REC-00309;12-04-2025;CMD-2025-01-00317;C0214;Agence;Qualité produit;Moyen;N/A;2;client insatisfait
+REC-00310;09-03-2025;CMD-2025-01-00295;C0250;WhatsApp;Produit endommagé;Moyen;15;1;
+REC-00311;2025-03-24;CMD-2025-02-00308;C0106;Email;Retard livraison;;7;;résolu au second contact
+REC-00312;2025-02-18;CMD-2025-01-00583;C0255;Agence;Mauvais article;Moyen;N/A;2;à rappeler
+REC-00313;02/01/2025;CMD-2025-03-00794;C0042;WhatsApp;Produit manquant;Critique;;2;
+REC-00314;03/13/2025;CMD-2025-01-00425;C0197;Téléphone;Facture incorrecte;Moyen;10;5;à rappeler
+REC-00315;06-03-2025;CMD-2025-01-00229;C0020;Agence;Qualité produit;;;3;à rappeler
+REC-00316;01/16/2025;CMD-2025-04-00398;C0128;Agence;Produit manquant;;0;1;
+REC-00317;06/04/2025;CMD-2025-03-00625;C0312;Agence;Facture incorrecte;Moyen;N/A;1;résolu au second contact
+REC-00318;22/02/2025;CMD-2025-01-00486;C0123;Agence;Produit manquant;Elevé;;;résolu au second contact
+REC-00319;2025-04-09;CMD-2025-03-00635;C0030;Agence;Retard livraison;Moyen;N/A;;résolu au second contact
+REC-00320;2025-03-23;CMD-2025-02-00541;C0249;Email;Qualité produit;Critique;3;3;
+REC-00321;23-03-2025;CMD-2025-02-00400;C0107;Téléphone;Retard livraison;Faible;N/A;5;à rappeler
+REC-00322;18/03/2025;CMD-2025-02-00849;C0181;WhatsApp;Retard livraison;Faible;N/A;5;client insatisfait
+REC-00323;21/02/2025;CMD-2025-03-00750;C0176;Agence;Produit manquant;Elevé;N/A;3;client insatisfait
+REC-00324;04/14/2025;CMD-2025-01-00710;C0145;Email;Mauvais article;Faible;N/A;;
+REC-00325;15/02/2025;CMD-2025-03-00279;C0262;Email;Qualité produit;Elevé;;5;à rappeler
+REC-00326;2025-02-09;CMD-2025-01-00004;C0115;Agence;Retard livraison;Moyen;N/A;5;client insatisfait
+REC-00327;2025-03-27;CMD-2025-01-00300;C0112;Agence;Produit endommagé;Moyen;1;;à rappeler
+REC-00328;28-01-2025;CMD-2025-02-00122;C0276;Email;Produit manquant;Faible;6;1;à rappeler
+REC-00329;19/01/2025;CMD-2025-04-00046;C0240;Téléphone;Produit manquant;Critique;12;5;client insatisfait
+REC-00330;17-04-2025;CMD-2025-03-00455;C0303;Agence;Mauvais article;Elevé;8;1;résolu au second contact
+REC-00331;2025-02-14;CMD-2025-01-00405;C0108;Téléphone;Mauvais article;Faible;N/A;;à rappeler
+REC-00332;04-02-2025;CMD-2025-02-00822;C0224;Téléphone;Facture incorrecte;Faible;N/A;1;à rappeler
+REC-00333;2025-02-06;CMD-2025-04-00133;C0242;Agence;Qualité produit;Elevé;2;5;résolu au second contact
+REC-00334;02/27/2025;CMD-2025-03-00325;C0004;Agence;Facture incorrecte;Elevé;13;3;
+REC-00335;22-03-2025;CMD-2025-04-00165;C0069;WhatsApp;Retard livraison;Moyen;;2;client insatisfait
+REC-00336;01/03/2025;CMD-2025-04-00061;C0255;Téléphone;Mauvais article;;N/A;1;résolu au second contact
+REC-00337;16/01/2025;CMD-2025-04-00437;C0149;Téléphone;Facture incorrecte;Elevé;1;4;à rappeler
+REC-00338;03/24/2025;CMD-2025-04-00569;C0274;Téléphone;Facture incorrecte;Faible;;;client insatisfait
+REC-00339;2025-01-17;CMD-2025-03-00129;C0278;Email;Mauvais article;Elevé;;2;client insatisfait
+REC-00340;06-02-2025;CMD-2025-03-00523;C0290;Email;Qualité produit;Faible;14;1;
+REC-00341;2025-01-23;CMD-2025-04-00843;C0155;Agence;Mauvais article;Faible;N/A;2;résolu au second contact
+REC-00342;01/12/2025;CMD-2025-01-00232;C0081;Agence;Facture incorrecte;Critique;;1;
+REC-00343;2025-02-08;CMD-2025-04-00743;C0129;Agence;Produit endommagé;Critique;N/A;1;à rappeler
+REC-00344;14/01/2025;CMD-2025-01-00730;C0281;Agence;Retard livraison;Elevé;N/A;2;client insatisfait
+REC-00345;27-03-2025;CMD-2025-04-00599;C0294;Téléphone;Facture incorrecte;Moyen;N/A;2;client insatisfait
+REC-00346;09/03/2025;CMD-2025-03-00772;C0248;Agence;Qualité produit;Elevé;N/A;3;résolu au second contact
+REC-00347;25/04/2025;CMD-2025-02-00247;C0292;WhatsApp;Mauvais article;Faible;N/A;3;client insatisfait
+REC-00348;10/03/2025;CMD-2025-02-00624;C0222;Téléphone;Produit endommagé;Elevé;N/A;4;
+REC-00349;2025-04-04;CMD-2025-04-00471;C0064;Email;Qualité produit;Faible;;5;
+REC-00350;03/23/2025;CMD-2025-04-00644;C0025;Email;Produit manquant;Critique;;1;à rappeler
+REC-00351;16-04-2025;CMD-2025-03-00387;C0314;WhatsApp;Qualité produit;Moyen;N/A;2;
+REC-00352;20-01-2025;CMD-2025-01-00113;C0244;Agence;Mauvais article;Critique;N/A;2;résolu au second contact
+REC-00353;28-02-2025;CMD-2025-02-00258;C0319;Agence;Facture incorrecte;Faible;12;5;
+REC-00354;2025-04-26;CMD-2025-02-00385;C0074;Email;Qualité produit;Faible;7;;client insatisfait
+REC-00355;2025-03-01;CMD-2025-01-00775;C0001;Agence;Qualité produit;Elevé;;;
+REC-00356;18-04-2025;CMD-2025-01-00003;C0273;Agence;Produit endommagé;Moyen;;3;résolu au second contact
+REC-00357;23-03-2025;CMD-2025-04-00702;C0290;WhatsApp;Retard livraison;Critique;;2;client insatisfait
+REC-00358;;CMD-2025-01-00246;C0268;WhatsApp;Facture incorrecte;Moyen;N/A;5;à rappeler
+REC-00359;02/18/2025;CMD-2025-04-00613;C0143;Agence;Produit manquant;Faible;N/A;5;client insatisfait
+REC-00360;11-03-2025;CMD-2025-04-00160;C0305;WhatsApp;Produit manquant;;;5;
+REC-00361;14/04/2025;CMD-2025-02-00376;C0109;WhatsApp;Retard livraison;Moyen;N/A;1;résolu au second contact
+REC-00362;2025-04-21;CMD-2025-03-00379;C0056;Email;Facture incorrecte;Critique;N/A;3;à rappeler
+REC-00363;21-01-2025;CMD-2025-01-00458;C0141;WhatsApp;Produit manquant;Critique;N/A;1;client insatisfait
+REC-00364;2025-03-23;CMD-2025-03-00328;C0126;WhatsApp;Facture incorrecte;Critique;;;client insatisfait
+REC-00365;16-02-2025;CMD-2025-01-00341;C0153;Agence;Qualité produit;Faible;N/A;;client insatisfait
+REC-00366;03/26/2025;CMD-2025-03-00541;C0080;WhatsApp;Facture incorrecte;Faible;;2;résolu au second contact
+REC-00367;05-03-2025;CMD-2025-04-00340;C0149;Email;Produit manquant;;;5;
+REC-00368;04/15/2025;CMD-2025-03-00811;C0038;Téléphone;Produit manquant;Elevé;10;4;à rappeler
+REC-00369;18/04/2025;CMD-2025-03-00547;C0269;Téléphone;Produit endommagé;Moyen;;4;à rappeler
+REC-00370;15-04-2025;CMD-2025-04-00412;C0011;Email;Produit manquant;Moyen;;5;à rappeler
+REC-00371;2025-04-26;CMD-2025-01-00592;C0081;Téléphone;Retard livraison;Faible;7;3;client insatisfait
+REC-00372;2025-02-21;CMD-2025-03-00462;C0157;WhatsApp;Mauvais article;;;;client insatisfait
+REC-00373;10-04-2025;CMD-2025-03-00639;C0108;WhatsApp;Retard livraison;Critique;N/A;;résolu au second contact
+REC-00374;28/01/2025;CMD-2025-01-00409;C0272;Téléphone;Produit endommagé;;5;2;résolu au second contact
+REC-00375;11/03/2025;CMD-2025-02-00667;C0128;Téléphone;Retard livraison;Moyen;N/A;1;résolu au second contact
+REC-00376;2025-04-06;CMD-2025-04-00046;C0293;Email;Retard livraison;;;3;
+REC-00377;03/24/2025;CMD-2025-01-00204;C0247;WhatsApp;Produit manquant;Moyen;N/A;2;à rappeler
+REC-00378;03/23/2025;CMD-2025-04-00280;C0078;Agence;Produit endommagé;Faible;N/A;5;client insatisfait
+REC-00379;2025-01-12;CMD-2025-02-00633;C0187;Email;Facture incorrecte;Moyen;N/A;1;à rappeler
+REC-00380;12/04/2025;CMD-2025-02-00451;C0272;Agence;Produit manquant;Elevé;8;5;
+REC-00381;2025-04-09;CMD-2025-04-00709;C0202;Téléphone;Qualité produit;Critique;5;1;à rappeler
+REC-00382;;CMD-2025-02-00505;C0028;Téléphone;Retard livraison;Moyen;;1;résolu au second contact
+REC-00383;24/03/2025;CMD-2025-02-00416;C0298;Téléphone;Retard livraison;Moyen;N/A;;à rappeler
+REC-00384;14/02/2025;CMD-2025-03-00673;C0258;Agence;Produit manquant;Critique;8;3;à rappeler
+REC-00385;14/02/2025;CMD-2025-04-00145;C0290;Email;Produit endommagé;;;1;client insatisfait
+REC-00386;2025-04-21;CMD-2025-03-00125;C0078;Agence;Produit endommagé;Elevé;1;2;
+REC-00387;;CMD-2025-02-00779;C0010;Agence;Produit endommagé;Elevé;8;;résolu au second contact
+REC-00388;05/03/2025;CMD-2025-02-00072;C0131;WhatsApp;Retard livraison;Elevé;15;5;
+REC-00389;02/07/2025;CMD-2025-01-00760;C0151;Téléphone;Produit manquant;Critique;13;1;résolu au second contact
+REC-00390;;CMD-2025-04-00208;C0266;Agence;Produit manquant;;1;5;à rappeler
+REC-00391;10-02-2025;CMD-2025-04-00277;C0245;Email;Mauvais article;;4;2;client insatisfait
+REC-00392;02/13/2025;CMD-2025-01-00358;C0020;Email;Produit manquant;Moyen;;3;à rappeler
+REC-00393;17/04/2025;CMD-2025-04-00273;C0220;Téléphone;Retard livraison;Critique;2;5;client insatisfait
+REC-00394;;CMD-2025-02-00539;C0051;Agence;Qualité produit;Critique;;3;à rappeler
+REC-00395;03/04/2025;CMD-2025-01-00266;C0269;Email;Produit manquant;Moyen;3;4;à rappeler
+REC-00396;2025-02-14;CMD-2025-03-00755;C0039;Email;Produit manquant;Moyen;;2;résolu au second contact
+REC-00397;25/01/2025;CMD-2025-01-00233;C0242;WhatsApp;Qualité produit;Critique;;1;résolu au second contact
+REC-00398;2025-03-24;CMD-2025-04-00361;C0220;Agence;Retard livraison;Moyen;;4;résolu au second contact
+REC-00399;16-04-2025;CMD-2025-03-00051;C0254;Téléphone;Qualité produit;Moyen;11;4;client insatisfait
+REC-00400;01-03-2025;CMD-2025-01-00803;C0094;Téléphone;Produit manquant;;;4;
+REC-00401;27/01/2025;CMD-2025-04-00104;C0125;Téléphone;Produit endommagé;;6;;client insatisfait
+REC-00402;07/02/2025;CMD-2025-03-00477;C0083;WhatsApp;Retard livraison;Moyen;14;5;à rappeler
+REC-00403;2025-03-04;CMD-2025-03-00137;C0209;WhatsApp;Produit manquant;;N/A;3;à rappeler
+REC-00404;2025-01-13;CMD-2025-03-00384;C0034;Agence;Facture incorrecte;;;1;à rappeler
+REC-00405;09/01/2025;CMD-2025-03-00356;C0299;WhatsApp;Facture incorrecte;;;;résolu au second contact
+REC-00406;03-04-2025;CMD-2025-02-00794;C0086;Email;Qualité produit;;4;;résolu au second contact
+REC-00407;2025-01-21;CMD-2025-03-00771;C0149;Email;Produit endommagé;;N/A;1;
+REC-00408;08/04/2025;CMD-2025-04-00101;C0238;WhatsApp;Produit endommagé;;N/A;;résolu au second contact
+REC-00409;2025-04-01;CMD-2025-02-00262;C0016;Téléphone;Facture incorrecte;;;1;client insatisfait
+REC-00410;04/10/2025;CMD-2025-02-00577;C0132;Agence;Produit manquant;;12;;résolu au second contact
+REC-00411;05-03-2025;CMD-2025-01-00747;C0039;Téléphone;Produit manquant;Critique;11;2;client insatisfait
+REC-00412;02/01/2025;CMD-2025-03-00742;C0256;Email;Mauvais article;Elevé;;2;résolu au second contact
+REC-00413;2025-02-28;CMD-2025-04-00237;C0073;Téléphone;Produit manquant;;1;3;résolu au second contact
+REC-00414;01/16/2025;CMD-2025-04-00354;C0278;Agence;Retard livraison;Critique;N/A;4;
+REC-00415;2025-03-08;CMD-2025-01-00550;C0150;Agence;Facture incorrecte;Critique;N/A;1;résolu au second contact
+REC-00416;17-03-2025;CMD-2025-04-00027;C0147;Agence;Qualité produit;;N/A;3;à rappeler
+REC-00417;2025-01-10;CMD-2025-04-00693;C0144;Agence;Mauvais article;;;5;client insatisfait
+REC-00418;15/04/2025;CMD-2025-01-00399;C0147;WhatsApp;Qualité produit;Faible;;1;client insatisfait
+REC-00419;13/01/2025;CMD-2025-04-00042;C0259;Agence;Mauvais article;Critique;N/A;;résolu au second contact
+REC-00420;03/08/2025;CMD-2025-01-00086;C0161;Email;Produit manquant;;6;5;à rappeler
+REC-00421;2025-04-15;CMD-2025-03-00075;C0282;Email;Mauvais article;Elevé;0;4;à rappeler
+REC-00422;03/13/2025;CMD-2025-01-00569;C0229;Email;Qualité produit;Faible;N/A;1;à rappeler
+REC-00423;01/25/2025;CMD-2025-03-00294;C0033;Téléphone;Produit endommagé;Moyen;14;2;résolu au second contact
+REC-00424;2025-01-20;CMD-2025-02-00156;C0222;Email;Produit endommagé;;;3;à rappeler
+REC-00425;2025-04-02;CMD-2025-04-00510;C0135;Email;Qualité produit;Moyen;N/A;3;à rappeler
+REC-00426;2025-02-08;CMD-2025-03-00747;C0206;Téléphone;Qualité produit;Faible;;2;
+REC-00427;20/02/2025;CMD-2025-04-00747;C0213;Téléphone;Mauvais article;Elevé;N/A;4;à rappeler
+REC-00428;2025-01-27;CMD-2025-04-00440;C0148;Email;Facture incorrecte;Elevé;10;3;
+REC-00429;11-01-2025;CMD-2025-03-00308;C0110;Agence;Mauvais article;Elevé;;1;résolu au second contact
+REC-00430;03/03/2025;CMD-2025-01-00195;C0294;Email;Qualité produit;Moyen;;4;à rappeler
+REC-00431;03/18/2025;CMD-2025-03-00262;C0185;Agence;Facture incorrecte;Faible;N/A;5;résolu au second contact
+REC-00432;04/18/2025;CMD-2025-02-00509;C0038;Téléphone;Retard livraison;Elevé;;1;à rappeler
+REC-00433;27/04/2025;CMD-2025-04-00679;C0144;Agence;Facture incorrecte;Critique;N/A;3;client insatisfait
+REC-00434;03/26/2025;CMD-2025-01-00553;C0096;WhatsApp;Produit endommagé;Elevé;N/A;2;résolu au second contact
+REC-00435;03/16/2025;CMD-2025-01-00727;C0182;Téléphone;Facture incorrecte;Faible;N/A;5;à rappeler
+REC-00436;18/02/2025;CMD-2025-02-00425;C0301;Téléphone;Qualité produit;Moyen;;4;
+REC-00437;04/01/2025;CMD-2025-03-00433;C0149;WhatsApp;Produit endommagé;Faible;14;1;
+REC-00438;04/20/2025;CMD-2025-03-00403;C0176;Téléphone;Retard livraison;;;1;
+REC-00439;2025-01-24;CMD-2025-04-00750;C0068;WhatsApp;Facture incorrecte;Critique;;5;résolu au second contact
+REC-00440;22/04/2025;CMD-2025-04-00097;C0181;Agence;Facture incorrecte;;N/A;2;résolu au second contact
+REC-00441;2025-01-26;CMD-2025-02-00462;C0153;Agence;Retard livraison;Critique;N/A;;à rappeler
+REC-00442;05/03/2025;CMD-2025-02-00803;C0216;Email;Produit endommagé;;N/A;2;
+REC-00443;;CMD-2025-04-00499;C0224;Agence;Mauvais article;Moyen;9;4;client insatisfait
+REC-00444;2025-02-15;CMD-2025-02-00606;C0053;Agence;Qualité produit;Moyen;N/A;4;à rappeler
+REC-00445;27/01/2025;CMD-2025-02-00335;C0254;Téléphone;Produit endommagé;Critique;;3;client insatisfait
+REC-00446;27/02/2025;CMD-2025-04-00665;C0017;WhatsApp;Retard livraison;Faible;1;4;
+REC-00447;08/04/2025;CMD-2025-01-00808;C0179;Agence;Facture incorrecte;Critique;15;1;à rappeler
+REC-00448;2025-02-22;CMD-2025-03-00597;C0227;WhatsApp;Produit manquant;;N/A;4;à rappeler
+REC-00449;05-02-2025;CMD-2025-01-00593;C0188;Agence;Produit manquant;Moyen;;1;client insatisfait
+REC-00450;28/02/2025;CMD-2025-03-00023;C0047;Téléphone;Mauvais article;Faible;N/A;4;résolu au second contact
+REC-00451;22-01-2025;CMD-2025-04-00180;C0191;WhatsApp;Produit manquant;;9;4;à rappeler
+REC-00452;25-02-2025;CMD-2025-01-00618;C0191;WhatsApp;Produit endommagé;;;4;à rappeler
+REC-00453;2025-03-19;CMD-2025-03-00173;C0145;Téléphone;Produit manquant;Elevé;N/A;3;résolu au second contact
+REC-00454;17/01/2025;CMD-2025-03-00292;C0045;WhatsApp;Facture incorrecte;Critique;6;4;résolu au second contact
+REC-00455;18/01/2025;CMD-2025-02-00528;C0301;Téléphone;Facture incorrecte;Moyen;8;2;client insatisfait
+REC-00456;11/03/2025;CMD-2025-01-00093;C0037;Email;Facture incorrecte;Moyen;;1;
+REC-00457;17-03-2025;CMD-2025-04-00577;C0040;Agence;Retard livraison;;2;4;client insatisfait
+REC-00458;02/17/2025;CMD-2025-01-00387;C0180;Téléphone;Produit endommagé;Elevé;15;4;client insatisfait
+REC-00459;03/22/2025;CMD-2025-03-00458;C0282;WhatsApp;Retard livraison;Faible;N/A;5;
+REC-00460;03/07/2025;CMD-2025-01-00298;C0314;Agence;Mauvais article;Critique;N/A;;à rappeler
+REC-00461;2025-01-15;CMD-2025-04-00339;C0114;Agence;Facture incorrecte;Critique;2;;résolu au second contact
+REC-00462;04/04/2025;CMD-2025-02-00692;C0244;WhatsApp;Produit endommagé;Critique;N/A;4;
+REC-00463;2025-02-02;CMD-2025-03-00289;C0173;Agence;Produit endommagé;Elevé;N/A;4;
+REC-00464;2025-01-06;CMD-2025-02-00373;C0218;Agence;Produit endommagé;;10;5;client insatisfait
+REC-00465;2025-01-07;CMD-2025-01-00319;C0110;Agence;Mauvais article;Critique;6;1;résolu au second contact
+REC-00466;26-04-2025;CMD-2025-02-00571;C0216;Email;Facture incorrecte;;;4;client insatisfait
+REC-00467;03/02/2025;CMD-2025-03-00158;C0021;Email;Facture incorrecte;Faible;;4;
+REC-00468;2025-01-28;CMD-2025-01-00334;C0308;WhatsApp;Facture incorrecte;Moyen;14;1;
+REC-00469;25-02-2025;CMD-2025-03-00546;C0012;Email;Facture incorrecte;Moyen;12;1;
+REC-00470;2025-01-04;CMD-2025-02-00823;C0007;WhatsApp;Qualité produit;;N/A;;client insatisfait
+REC-00471;01/17/2025;CMD-2025-02-00805;C0250;Téléphone;Mauvais article;Elevé;3;3;client insatisfait
+REC-00472;2025-02-15;CMD-2025-02-00002;C0235;Agence;Facture incorrecte;;7;;résolu au second contact
+REC-00473;06-04-2025;CMD-2025-02-00727;C0061;WhatsApp;Retard livraison;Critique;10;;à rappeler
+REC-00474;03/23/2025;CMD-2025-03-00189;C0242;Téléphone;Produit endommagé;Critique;N/A;5;résolu au second contact
+REC-00475;2025-01-08;CMD-2025-02-00572;C0223;Email;Produit endommagé;;;5;client insatisfait
+REC-00476;02/08/2025;CMD-2025-04-00462;C0048;Agence;Produit endommagé;Elevé;0;2;client insatisfait
+REC-00477;2025-04-23;CMD-2025-02-00840;C0194;WhatsApp;Facture incorrecte;Elevé;12;2;
+REC-00478;21/03/2025;CMD-2025-02-00602;C0311;WhatsApp;Qualité produit;Moyen;;2;à rappeler
+REC-00479;2025-01-23;CMD-2025-04-00548;C0040;WhatsApp;Retard livraison;Moyen;N/A;3;à rappeler
+REC-00480;2025-01-16;CMD-2025-04-00387;C0179;Email;Produit manquant;Moyen;N/A;1;client insatisfait
+REC-00481;2025-01-01;CMD-2025-01-00129;C0253;Téléphone;Produit manquant;Elevé;;5;
+REC-00482;24-04-2025;CMD-2025-02-00779;C0111;Agence;Qualité produit;;14;5;
+REC-00483;06/03/2025;CMD-2025-03-00822;C0209;Téléphone;Facture incorrecte;;;1;
+REC-00484;2025-02-25;CMD-2025-02-00049;C0085;Email;Mauvais article;;;4;à rappeler
+REC-00485;2025-01-13;CMD-2025-02-00640;C0169;WhatsApp;Facture incorrecte;Faible;;5;à rappeler
+REC-00486;2025-01-13;CMD-2025-04-00418;C0238;WhatsApp;Mauvais article;Elevé;;5;
+REC-00487;17/01/2025;CMD-2025-02-00487;C0254;Email;Produit manquant;Faible;N/A;2;
+REC-00488;06/01/2025;CMD-2025-03-00438;C0163;Email;Qualité produit;Moyen;N/A;1;client insatisfait
+REC-00489;03/14/2025;CMD-2025-01-00652;C0042;Agence;Qualité produit;;;1;résolu au second contact
+REC-00490;08/03/2025;CMD-2025-02-00433;C0309;Email;Qualité produit;Critique;;1;
+REC-00491;24-02-2025;CMD-2025-04-00100;C0212;Téléphone;Produit manquant;Critique;11;;
+REC-00492;24/03/2025;CMD-2025-02-00247;C0172;WhatsApp;Produit endommagé;Critique;N/A;2;à rappeler
+REC-00493;11-01-2025;CMD-2025-02-00444;C0303;Téléphone;Qualité produit;Faible;4;2;résolu au second contact
+REC-00494;26-02-2025;CMD-2025-02-00343;C0083;WhatsApp;Retard livraison;Moyen;;1;résolu au second contact
+REC-00495;01/03/2025;CMD-2025-04-00402;C0130;WhatsApp;Produit manquant;Faible;N/A;;
+REC-00496;05-02-2025;CMD-2025-04-00722;C0065;Agence;Facture incorrecte;;2;5;client insatisfait
+REC-00497;18-04-2025;CMD-2025-01-00444;C0197;Email;Qualité produit;Faible;N/A;3;résolu au second contact
+REC-00498;2025-03-13;CMD-2025-01-00792;C0091;Téléphone;Qualité produit;Elevé;;3;
+REC-00499;07-01-2025;CMD-2025-04-00401;C0157;Email;Produit manquant;Critique;;1;à rappeler
+REC-00500;2025-02-17;CMD-2025-02-00602;C0290;Téléphone;Retard livraison;Faible;;4;
+REC-00501;01/09/2025;CMD-2025-02-00439;C0241;Email;Facture incorrecte;Moyen;N/A;;résolu au second contact
+REC-00502;21/04/2025;CMD-2025-03-00377;C0142;Email;Facture incorrecte;Elevé;;5;résolu au second contact
+REC-00503;04/01/2025;CMD-2025-03-00618;C0195;Agence;Facture incorrecte;Moyen;4;3;résolu au second contact
+REC-00504;19/02/2025;CMD-2025-02-00507;C0061;Téléphone;Produit manquant;Faible;;;résolu au second contact
+REC-00505;;CMD-2025-03-00802;C0107;WhatsApp;Qualité produit;Critique;;5;résolu au second contact
+REC-00506;02-01-2025;CMD-2025-02-00396;C0139;WhatsApp;Facture incorrecte;;5;;
+REC-00507;20/02/2025;CMD-2025-02-00229;C0072;WhatsApp;Produit endommagé;Faible;0;4;client insatisfait
+REC-00508;02/17/2025;CMD-2025-01-00366;C0080;WhatsApp;Produit manquant;Moyen;N/A;3;
+REC-00509;date inconnue;CMD-2025-04-00355;C0113;Agence;Produit endommagé;Critique;11;3;à rappeler
+REC-00510;16-03-2025;CMD-2025-02-00219;C0029;WhatsApp;Produit endommagé;Faible;;2;client insatisfait
+REC-00511;25-02-2025;CMD-2025-01-00487;C0299;Téléphone;Mauvais article;Elevé;13;4;
+REC-00512;04/10/2025;CMD-2025-04-00172;C0170;Agence;Produit manquant;Faible;N/A;5;client insatisfait
+REC-00513;2025-01-10;CMD-2025-01-00729;C0286;Agence;Facture incorrecte;Elevé;;1;résolu au second contact
+REC-00514;2025-04-02;CMD-2025-01-00249;C0199;Email;Facture incorrecte;Faible;6;3;à rappeler
+REC-00515;;CMD-2025-02-00048;C0196;WhatsApp;Mauvais article;;N/A;4;résolu au second contact
+REC-00516;date inconnue;CMD-2025-01-00028;C0099;Email;Retard livraison;;;2;
+REC-00517;03/19/2025;CMD-2025-01-00152;C0300;Email;Produit manquant;;;2;à rappeler
+REC-00518;06/02/2025;CMD-2025-02-00220;C0051;Email;Mauvais article;Elevé;;5;client insatisfait
+REC-00519;2025-01-17;CMD-2025-02-00725;C0024;Agence;Produit endommagé;Moyen;N/A;2;à rappeler
+REC-00520;2025-04-10;CMD-2025-02-00348;C0011;WhatsApp;Produit manquant;Faible;7;1;client insatisfait
+REC-00521;20-01-2025;CMD-2025-04-00805;C0218;Email;Produit endommagé;;;3;client insatisfait
+REC-00522;07-03-2025;CMD-2025-03-00812;C0318;WhatsApp;Mauvais article;;11;;client insatisfait
+REC-00523;27-03-2025;CMD-2025-04-00631;C0310;WhatsApp;Retard livraison;Critique;;;client insatisfait
+REC-00524;19/03/2025;CMD-2025-04-00094;C0260;Téléphone;Retard livraison;Faible;;3;
+REC-00525;;CMD-2025-01-00711;C0077;Téléphone;Facture incorrecte;Moyen;N/A;1;à rappeler
+REC-00526;;CMD-2025-04-00481;C0108;Agence;Produit endommagé;Moyen;;3;à rappeler
+REC-00527;2025-04-11;CMD-2025-02-00070;C0235;WhatsApp;Produit manquant;Critique;10;5;à rappeler
+REC-00528;20/04/2025;CMD-2025-03-00035;C0107;Téléphone;Mauvais article;Critique;N/A;3;résolu au second contact
+REC-00529;12/01/2025;CMD-2025-01-00152;C0076;Email;Mauvais article;Elevé;N/A;2;
+REC-00530;04/09/2025;CMD-2025-02-00722;C0281;WhatsApp;Retard livraison;Moyen;;4;
+REC-00531;04/08/2025;CMD-2025-01-00137;C0266;Email;Produit manquant;Moyen;10;4;résolu au second contact
+REC-00532;01/19/2025;CMD-2025-03-00120;C0118;Téléphone;Facture incorrecte;Elevé;;1;résolu au second contact
+REC-00533;07/02/2025;CMD-2025-03-00384;C0114;Email;Produit endommagé;Moyen;N/A;5;résolu au second contact
+REC-00534;19-04-2025;CMD-2025-03-00762;C0230;WhatsApp;Facture incorrecte;Elevé;;5;résolu au second contact
+REC-00535;2025-01-05;CMD-2025-01-00604;C0005;Email;Qualité produit;;4;1;
+REC-00536;03/04/2025;CMD-2025-01-00511;C0242;Agence;Mauvais article;Elevé;N/A;2;résolu au second contact
+REC-00537;04/22/2025;CMD-2025-02-00672;C0021;WhatsApp;Produit endommagé;Faible;3;4;client insatisfait
+REC-00538;03/17/2025;CMD-2025-04-00835;C0267;Email;Produit manquant;;N/A;1;client insatisfait
+REC-00539;2025-01-14;CMD-2025-04-00033;C0043;Téléphone;Qualité produit;Moyen;8;;à rappeler
+REC-00540;2025-01-08;CMD-2025-04-00655;C0056;Email;Facture incorrecte;Elevé;0;4;client insatisfait
+REC-00541;2025-03-02;CMD-2025-04-00701;C0079;Téléphone;Produit endommagé;Elevé;3;5;résolu au second contact
+REC-00542;2025-02-14;CMD-2025-04-00300;C0227;Email;Retard livraison;Critique;N/A;3;
+REC-00543;03/19/2025;CMD-2025-01-00799;C0218;Email;Qualité produit;Faible;;1;à rappeler
+REC-00544;2025-04-16;CMD-2025-02-00477;C0093;Email;Retard livraison;;N/A;1;client insatisfait
+REC-00545;03/02/2025;CMD-2025-04-00330;C0150;WhatsApp;Produit manquant;Elevé;;2;à rappeler
+REC-00546;15-03-2025;CMD-2025-04-00332;C0306;Email;Produit manquant;Moyen;;5;résolu au second contact
+REC-00547;2025-03-01;CMD-2025-04-00155;C0010;Téléphone;Produit manquant;Critique;1;;
+REC-00548;04/15/2025;CMD-2025-03-00848;C0142;Email;Produit endommagé;;11;5;
+REC-00549;01/01/2025;CMD-2025-01-00465;C0022;Téléphone;Mauvais article;Moyen;;5;à rappeler
+REC-00550;04-01-2025;CMD-2025-04-00494;C0234;Agence;Produit endommagé;Elevé;6;;résolu au second contact
+REC-00551;23-03-2025;CMD-2025-04-00158;C0258;Téléphone;Mauvais article;Moyen;6;2;résolu au second contact
+REC-00552;09-01-2025;CMD-2025-01-00512;C0168;Agence;Retard livraison;;N/A;4;à rappeler
+REC-00553;07-02-2025;CMD-2025-04-00251;C0024;Email;Qualité produit;Critique;11;1;à rappeler
+REC-00554;10-01-2025;CMD-2025-04-00386;C0238;WhatsApp;Produit manquant;Moyen;0;3;résolu au second contact
+REC-00555;03/11/2025;CMD-2025-03-00561;C0320;Agence;Produit endommagé;Elevé;;1;à rappeler
+REC-00556;2025-01-28;CMD-2025-03-00094;C0212;Agence;Produit manquant;;;5;client insatisfait
+REC-00557;06-02-2025;CMD-2025-03-00143;C0305;WhatsApp;Mauvais article;Elevé;;5;résolu au second contact
+REC-00558;07-04-2025;CMD-2025-04-00655;C0319;WhatsApp;Produit manquant;Faible;4;1;
+REC-00559;03/20/2025;CMD-2025-02-00469;C0227;Téléphone;Qualité produit;;5;2;
+REC-00560;21/01/2025;CMD-2025-02-00715;C0288;Agence;Produit endommagé;Elevé;;;résolu au second contact
+REC-00561;16-04-2025;CMD-2025-02-00635;C0144;Agence;Produit manquant;;;;résolu au second contact
+REC-00562;04/08/2025;CMD-2025-03-00168;C0306;Téléphone;Facture incorrecte;Elevé;N/A;5;à rappeler
+REC-00563;13-03-2025;CMD-2025-04-00027;C0242;WhatsApp;Retard livraison;;6;1;à rappeler
+REC-00564;16/02/2025;CMD-2025-04-00354;C0242;Téléphone;Produit endommagé;Faible;;5;à rappeler
+REC-00565;04/13/2025;CMD-2025-04-00657;C0295;Téléphone;Retard livraison;Critique;;1;résolu au second contact
+REC-00566;19/02/2025;CMD-2025-03-00304;C0257;Email;Qualité produit;;;4;résolu au second contact
+REC-00567;08-01-2025;CMD-2025-01-00181;C0074;Agence;Produit endommagé;Faible;14;2;résolu au second contact
+REC-00568;2025-04-22;CMD-2025-04-00667;C0015;Agence;Qualité produit;Elevé;5;2;
+REC-00569;01/18/2025;CMD-2025-03-00039;C0276;WhatsApp;Mauvais article;Critique;N/A;5;résolu au second contact
+REC-00570;2025-01-24;CMD-2025-01-00620;C0078;Email;Produit endommagé;;N/A;2;résolu au second contact
+REC-00571;01/17/2025;CMD-2025-01-00169;C0271;WhatsApp;Produit endommagé;Moyen;12;2;
+REC-00572;28-02-2025;CMD-2025-01-00749;C0127;Email;Retard livraison;Elevé;N/A;;à rappeler
+REC-00573;2025-01-21;CMD-2025-01-00845;C0034;WhatsApp;Produit manquant;;N/A;;résolu au second contact
+REC-00574;20/01/2025;CMD-2025-02-00085;C0099;Agence;Produit endommagé;Faible;4;1;à rappeler
+REC-00575;16/03/2025;CMD-2025-01-00195;C0084;Agence;Produit manquant;Moyen;2;4;résolu au second contact
+REC-00576;21-03-2025;CMD-2025-03-00471;C0226;Téléphone;Mauvais article;Elevé;12;2;résolu au second contact
+REC-00577;03/19/2025;CMD-2025-01-00178;C0224;Agence;Produit manquant;Elevé;;2;
+REC-00578;2025-01-04;CMD-2025-01-00373;C0143;Agence;Retard livraison;Faible;N/A;5;à rappeler
+REC-00579;2025-01-28;CMD-2025-01-00483;C0168;Email;Retard livraison;Critique;3;5;client insatisfait
+REC-00580;25/02/2025;CMD-2025-04-00762;C0081;WhatsApp;Retard livraison;Elevé;14;3;client insatisfait
+REC-00581;03/27/2025;CMD-2025-04-00174;C0144;WhatsApp;Retard livraison;Elevé;;;
+REC-00582;2025-03-23;CMD-2025-02-00568;C0035;Téléphone;Produit endommagé;Faible;;4;à rappeler
+REC-00583;24-01-2025;CMD-2025-01-00418;C0207;Téléphone;Mauvais article;;;4;client insatisfait
+REC-00584;17/04/2025;CMD-2025-02-00808;C0068;Téléphone;Qualité produit;Faible;;5;à rappeler
+REC-00585;20-01-2025;CMD-2025-04-00227;C0274;Email;Produit endommagé;Moyen;2;;
+REC-00586;2025-04-02;CMD-2025-03-00005;C0063;Téléphone;Facture incorrecte;Moyen;N/A;4;client insatisfait
+REC-00587;21-03-2025;CMD-2025-01-00074;C0289;Email;Produit endommagé;Moyen;;;
+REC-00588;09/04/2025;CMD-2025-04-00166;C0203;Email;Produit endommagé;Faible;;1;à rappeler
+REC-00589;15-02-2025;CMD-2025-04-00847;C0145;WhatsApp;Produit manquant;Moyen;3;;
+REC-00590;04/01/2025;CMD-2025-02-00634;C0077;WhatsApp;Retard livraison;Faible;N/A;5;résolu au second contact
+REC-00591;25-03-2025;CMD-2025-04-00798;C0195;Email;Produit endommagé;Elevé;N/A;;résolu au second contact
+REC-00592;01/06/2025;CMD-2025-04-00080;C0204;Agence;Produit manquant;Critique;N/A;1;résolu au second contact
+REC-00593;04/17/2025;CMD-2025-02-00846;C0280;Email;Facture incorrecte;Faible;N/A;5;client insatisfait
+REC-00594;04/28/2025;CMD-2025-03-00717;C0106;Agence;Facture incorrecte;Elevé;;;à rappeler
+REC-00595;01/19/2025;CMD-2025-01-00728;C0114;Agence;Qualité produit;Elevé;N/A;3;résolu au second contact
+REC-00596;2025-04-18;CMD-2025-02-00222;C0017;Email;Produit manquant;Elevé;3;5;
+REC-00597;03/02/2025;CMD-2025-01-00239;C0173;Agence;Mauvais article;;N/A;;client insatisfait
+REC-00598;05/01/2025;CMD-2025-03-00641;C0154;WhatsApp;Mauvais article;Critique;4;3;résolu au second contact
+REC-00599;23/04/2025;CMD-2025-03-00586;C0288;Email;Produit endommagé;Faible;;1;résolu au second contact
+REC-00600;2025-03-13;CMD-2025-02-00783;C0260;WhatsApp;Produit manquant;Critique;8;4;client insatisfait
+REC-00601;12-03-2025;CMD-2025-02-00648;C0257;WhatsApp;Produit endommagé;Moyen;;3;
+REC-00602;2025-03-21;CMD-2025-01-00579;C0210;Téléphone;Facture incorrecte;;;5;résolu au second contact
+REC-00603;07-04-2025;CMD-2025-04-00648;C0076;Téléphone;Facture incorrecte;Elevé;N/A;5;à rappeler
+REC-00604;19/04/2025;CMD-2025-01-00455;C0082;Email;Produit endommagé;Moyen;;2;client insatisfait
+REC-00605;12-03-2025;CMD-2025-03-00008;C0304;Téléphone;Facture incorrecte;;7;5;résolu au second contact
+REC-00606;07/01/2025;CMD-2025-02-00172;C0174;WhatsApp;Facture incorrecte;Critique;N/A;5;
+REC-00607;15/03/2025;CMD-2025-01-00193;C0265;Téléphone;Produit endommagé;Elevé;8;;résolu au second contact
+REC-00608;03/07/2025;CMD-2025-03-00185;C0314;WhatsApp;Mauvais article;Moyen;12;;client insatisfait
+REC-00609;01/28/2025;CMD-2025-04-00295;C0195;Email;Produit manquant;Critique;N/A;5;
+REC-00610;01/21/2025;CMD-2025-01-00356;C0259;Email;Qualité produit;Faible;;;client insatisfait
+REC-00611;2025-01-01;CMD-2025-01-00807;C0294;Email;Facture incorrecte;Faible;13;2;résolu au second contact
+REC-00612;18/04/2025;CMD-2025-01-00497;C0020;WhatsApp;Facture incorrecte;Moyen;13;1;client insatisfait
+REC-00613;2025-02-25;CMD-2025-03-00579;C0102;Téléphone;Retard livraison;;0;5;à rappeler
+REC-00614;2025-01-12;CMD-2025-04-00197;C0172;WhatsApp;Retard livraison;Faible;7;1;client insatisfait
+REC-00615;2025-03-16;CMD-2025-04-00681;C0243;WhatsApp;Qualité produit;Critique;;1;client insatisfait
+REC-00616;2025-03-24;CMD-2025-01-00728;C0107;Email;Facture incorrecte;Faible;N/A;1;client insatisfait
+REC-00617;2025-13-05;CMD-2025-03-00297;C0054;WhatsApp;Retard livraison;Elevé;;5;
+REC-00618;2025-03-19;CMD-2025-03-00219;C0082;WhatsApp;Qualité produit;Elevé;N/A;2;client insatisfait
+REC-00619;;CMD-2025-04-00557;C0145;WhatsApp;Mauvais article;Moyen;;;client insatisfait
+REC-00620;2025-03-06;CMD-2025-03-00103;C0232;WhatsApp;Produit manquant;Critique;15;5;client insatisfait
+REC-00621;03/03/2025;CMD-2025-02-00059;C0017;Agence;Produit manquant;Moyen;N/A;5;à rappeler
+REC-00622;19/02/2025;CMD-2025-04-00588;C0131;Téléphone;Qualité produit;Critique;;3;résolu au second contact
+REC-00623;02/16/2025;CMD-2025-01-00165;C0082;Téléphone;Produit manquant;;;2;résolu au second contact
+REC-00624;04-04-2025;CMD-2025-02-00698;C0042;Email;Facture incorrecte;Elevé;;1;à rappeler
+REC-00625;04/02/2025;CMD-2025-01-00470;C0088;Email;Retard livraison;Faible;;3;
+REC-00626;01/26/2025;CMD-2025-04-00255;C0234;Email;Retard livraison;Moyen;2;2;résolu au second contact
+REC-00627;09-04-2025;CMD-2025-01-00603;C0219;Agence;Qualité produit;Moyen;N/A;3;
+REC-00628;21-02-2025;CMD-2025-02-00769;C0049;Agence;Produit endommagé;Critique;;1;résolu au second contact
+REC-00629;01/07/2025;CMD-2025-02-00811;C0044;Téléphone;Produit endommagé;Critique;4;5;client insatisfait
+REC-00630;2025-01-10;CMD-2025-03-00785;C0080;Agence;Produit endommagé;Critique;;1;
+REC-00631;18/03/2025;CMD-2025-01-00336;C0105;Email;Qualité produit;Elevé;;4;résolu au second contact
+REC-00632;2025-03-22;CMD-2025-04-00646;C0180;WhatsApp;Produit manquant;Elevé;;5;résolu au second contact
+REC-00633;04/03/2025;CMD-2025-03-00759;C0250;Email;Retard livraison;Critique;;4;client insatisfait
+REC-00634;2025-02-14;CMD-2025-02-00216;C0154;Téléphone;Qualité produit;Moyen;N/A;1;
+REC-00635;03/03/2025;CMD-2025-02-00522;C0177;WhatsApp;Facture incorrecte;Moyen;9;;client insatisfait
+REC-00636;11-03-2025;CMD-2025-01-00679;C0094;Agence;Produit endommagé;Moyen;5;4;client insatisfait
+REC-00637;28-01-2025;CMD-2025-01-00023;C0231;Téléphone;Retard livraison;Elevé;;2;à rappeler
+REC-00638;2025-03-10;CMD-2025-03-00636;C0127;WhatsApp;Qualité produit;Elevé;N/A;1;résolu au second contact
+REC-00639;2025-01-01;CMD-2025-01-00510;C0017;Agence;Produit endommagé;Moyen;1;5;
+REC-00640;20/03/2025;CMD-2025-04-00068;C0123;Téléphone;Produit endommagé;Elevé;N/A;1;client insatisfait
+REC-00641;2025-03-17;CMD-2025-04-00515;C0181;WhatsApp;Facture incorrecte;Critique;10;1;client insatisfait
+REC-00642;03/14/2025;CMD-2025-02-00290;C0285;Agence;Produit manquant;Elevé;6;;client insatisfait
+REC-00643;2025-02-23;CMD-2025-02-00618;C0008;WhatsApp;Qualité produit;Faible;;4;à rappeler
+REC-00644;23-04-2025;CMD-2025-04-00122;C0254;Agence;Produit manquant;Moyen;;4;résolu au second contact
+REC-00645;;CMD-2025-04-00636;C0040;Agence;Qualité produit;Moyen;N/A;2;à rappeler
+REC-00646;2025-02-23;CMD-2025-01-00267;C0180;WhatsApp;Retard livraison;Critique;N/A;;résolu au second contact
+REC-00647;02/04/2025;CMD-2025-01-00678;C0271;Téléphone;Facture incorrecte;Moyen;;4;client insatisfait
+REC-00648;20/04/2025;CMD-2025-04-00375;C0096;WhatsApp;Mauvais article;Faible;;1;client insatisfait
+REC-00649;2025-01-14;CMD-2025-04-00822;C0076;Agence;Retard livraison;;N/A;2;à rappeler
+REC-00650;;CMD-2025-04-00814;C0139;Agence;Facture incorrecte;Faible;N/A;;résolu au second contact
+REC-00651;05-01-2025;CMD-2025-01-00395;C0237;Agence;Produit endommagé;Critique;;;
+REC-00652;2025-02-08;CMD-2025-04-00212;C0096;Email;Retard livraison;Moyen;;5;client insatisfait
+REC-00653;25/02/2025;CMD-2025-01-00284;C0304;Agence;Mauvais article;Critique;10;4;client insatisfait
+REC-00654;01/17/2025;CMD-2025-04-00789;C0121;Téléphone;Mauvais article;;N/A;3;client insatisfait
+REC-00655;14/01/2025;CMD-2025-02-00079;C0317;Téléphone;Retard livraison;Elevé;;4;à rappeler
+REC-00656;2025-02-11;CMD-2025-01-00819;C0201;Agence;Produit endommagé;;;3;à rappeler
+REC-00657;21/01/2025;CMD-2025-04-00776;C0298;Agence;Mauvais article;Critique;;4;
+REC-00658;03-01-2025;CMD-2025-01-00615;C0279;WhatsApp;Mauvais article;Elevé;N/A;3;client insatisfait
+REC-00659;01/05/2025;CMD-2025-01-00293;C0142;Email;Qualité produit;Critique;N/A;1;à rappeler
+REC-00660;13-03-2025;CMD-2025-04-00010;C0219;Email;Qualité produit;Faible;;1;résolu au second contact
+REC-00661;2025-04-10;CMD-2025-01-00408;C0172;Agence;Mauvais article;Faible;N/A;2;résolu au second contact
+REC-00662;27/01/2025;CMD-2025-01-00192;C0115;WhatsApp;Retard livraison;Critique;;4;résolu au second contact
+REC-00663;23/03/2025;CMD-2025-02-00398;C0252;Agence;Mauvais article;Faible;;;
+REC-00664;08-02-2025;CMD-2025-01-00685;C0041;Agence;Mauvais article;Elevé;N/A;2;à rappeler
+REC-00665;01/15/2025;CMD-2025-04-00449;C0147;Email;Retard livraison;Moyen;;;
+REC-00666;13/02/2025;CMD-2025-03-00158;C0159;Agence;Produit manquant;;N/A;3;à rappeler
+REC-00667;2025-01-13;CMD-2025-04-00675;C0130;WhatsApp;Mauvais article;Critique;N/A;3;à rappeler
+REC-00668;2025-02-08;CMD-2025-01-00697;C0097;Téléphone;Facture incorrecte;Moyen;N/A;4;client insatisfait
+REC-00669;03/20/2025;CMD-2025-04-00742;C0108;WhatsApp;Qualité produit;Critique;;2;à rappeler
+REC-00670;2025-01-04;CMD-2025-02-00072;C0091;Téléphone;Qualité produit;;4;4;à rappeler
+REC-00671;2025-01-05;CMD-2025-04-00258;C0073;WhatsApp;Produit endommagé;Elevé;N/A;2;client insatisfait
+REC-00672;03/16/2025;CMD-2025-03-00567;C0116;Email;Mauvais article;Moyen;N/A;4;
+REC-00673;27/02/2025;CMD-2025-04-00675;C0159;Téléphone;Produit endommagé;Moyen;;;à rappeler
+REC-00674;2025-02-26;CMD-2025-02-00847;C0248;WhatsApp;Retard livraison;Moyen;N/A;1;client insatisfait
+REC-00675;02/13/2025;CMD-2025-01-00679;C0169;WhatsApp;Facture incorrecte;;;4;à rappeler
+REC-00676;2025-01-09;CMD-2025-04-00608;C0179;Agence;Qualité produit;Faible;;4;à rappeler
+REC-00677;;CMD-2025-03-00159;C0151;Téléphone;Produit manquant;Faible;;4;
+REC-00678;2025-01-12;CMD-2025-04-00735;C0289;Email;Qualité produit;Faible;5;;résolu au second contact
+REC-00679;2025-01-15;CMD-2025-02-00125;C0066;Email;Produit endommagé;;;5;
+REC-00680;2025-04-02;CMD-2025-01-00233;C0010;Téléphone;Produit endommagé;Critique;N/A;1;à rappeler
+REC-00681;17-02-2025;CMD-2025-04-00152;C0017;Email;Mauvais article;Faible;2;;client insatisfait
+REC-00682;04/22/2025;CMD-2025-03-00493;C0287;WhatsApp;Facture incorrecte;Moyen;10;5;
+REC-00683;2025-04-23;CMD-2025-04-00737;C0026;Email;Facture incorrecte;Critique;1;2;client insatisfait
+REC-00684;01/16/2025;CMD-2025-03-00109;C0236;Téléphone;Mauvais article;Elevé;;1;client insatisfait
+REC-00685;2025-02-06;CMD-2025-01-00571;C0128;Agence;Produit manquant;;2;;résolu au second contact
+REC-00686;05/04/2025;CMD-2025-03-00279;C0087;Agence;Produit manquant;Faible;N/A;4;
+REC-00687;24-03-2025;CMD-2025-04-00146;C0144;Téléphone;Qualité produit;Elevé;N/A;;à rappeler
+REC-00688;04/27/2025;CMD-2025-03-00573;C0117;WhatsApp;Mauvais article;;15;2;client insatisfait
+REC-00689;01/13/2025;CMD-2025-02-00577;C0118;Téléphone;Qualité produit;Elevé;8;5;à rappeler
+REC-00690;2025-02-01;CMD-2025-04-00334;C0251;WhatsApp;Mauvais article;;6;;
+REC-00691;04/03/2025;CMD-2025-02-00757;C0051;Agence;Facture incorrecte;Faible;;5;résolu au second contact
+REC-00692;20-03-2025;CMD-2025-02-00733;C0028;Email;Facture incorrecte;Faible;6;3;à rappeler
+REC-00693;07-01-2025;CMD-2025-03-00260;C0143;Email;Produit endommagé;;N/A;5;résolu au second contact
+REC-00694;24-03-2025;CMD-2025-04-00815;C0295;Email;Facture incorrecte;Critique;N/A;2;à rappeler
+REC-00695;17-01-2025;CMD-2025-01-00488;C0185;Agence;Retard livraison;;;2;client insatisfait
+REC-00696;;CMD-2025-04-00634;C0192;Email;Mauvais article;;15;3;
+REC-00697;04/22/2025;CMD-2025-03-00298;C0209;Téléphone;Qualité produit;Faible;N/A;1;
+REC-00698;2025-02-14;CMD-2025-02-00224;C0156;WhatsApp;Mauvais article;Moyen;;1;client insatisfait
+REC-00699;21/03/2025;CMD-2025-04-00204;C0188;Téléphone;Produit manquant;Elevé;7;1;résolu au second contact
+REC-00700;01/04/2025;CMD-2025-03-00373;C0014;Agence;Produit manquant;;3;5;
+REC-00701;;CMD-2025-04-00714;C0081;Agence;Produit manquant;Faible;13;3;client insatisfait
+REC-00702;14/02/2025;CMD-2025-01-00780;C0300;Téléphone;Mauvais article;Faible;N/A;1;à rappeler
+REC-00703;date inconnue;CMD-2025-01-00530;C0023;Téléphone;Retard livraison;Elevé;11;2;
+REC-00704;10-03-2025;CMD-2025-02-00823;C0282;WhatsApp;Produit manquant;Faible;3;1;à rappeler
+REC-00705;17/01/2025;CMD-2025-02-00118;C0210;Email;Qualité produit;Critique;0;;résolu au second contact
+REC-00706;14-01-2025;CMD-2025-03-00663;C0126;Agence;Facture incorrecte;Moyen;N/A;5;résolu au second contact
+REC-00707;2025-03-01;CMD-2025-04-00753;C0024;Téléphone;Qualité produit;Moyen;;3;résolu au second contact
+REC-00708;15/03/2025;CMD-2025-04-00494;C0247;Email;Facture incorrecte;;0;;résolu au second contact
+REC-00709;02/09/2025;CMD-2025-02-00657;C0194;Email;Produit manquant;Elevé;;2;client insatisfait
+REC-00710;02/03/2025;CMD-2025-03-00333;C0146;Agence;Retard livraison;Faible;;4;résolu au second contact
+REC-00711;01-02-2025;CMD-2025-03-00546;C0085;Téléphone;Produit manquant;Faible;;;
+REC-00712;2025-04-07;CMD-2025-02-00770;C0181;Agence;Produit endommagé;Faible;;3;résolu au second contact
+REC-00713;13-02-2025;CMD-2025-01-00633;C0014;Email;Produit manquant;Faible;;1;client insatisfait
+REC-00714;2025-04-22;CMD-2025-03-00261;C0026;Email;Produit manquant;Critique;N/A;3;à rappeler
+REC-00715;2025-03-27;CMD-2025-01-00588;C0013;Téléphone;Facture incorrecte;Critique;N/A;3;client insatisfait
+REC-00716;03/15/2025;CMD-2025-01-00467;C0260;Agence;Facture incorrecte;;;5;à rappeler
+REC-00717;05-04-2025;CMD-2025-03-00767;C0283;Agence;Retard livraison;Faible;;3;client insatisfait
+REC-00718;04/05/2025;CMD-2025-01-00290;C0152;Agence;Facture incorrecte;Elevé;N/A;5;
+REC-00719;01/03/2025;CMD-2025-02-00281;C0208;Email;Retard livraison;;9;4;client insatisfait
+REC-00720;04/12/2025;CMD-2025-02-00060;C0220;WhatsApp;Facture incorrecte;Critique;N/A;5;à rappeler
+REC-00721;2025-04-04;CMD-2025-01-00603;C0241;WhatsApp;Produit endommagé;Elevé;N/A;1;résolu au second contact
+REC-00722;05-02-2025;CMD-2025-02-00318;C0214;WhatsApp;Facture incorrecte;Faible;;3;
+REC-00723;23/02/2025;CMD-2025-03-00419;C0312;Téléphone;Produit endommagé;;15;4;
+REC-00724;25-03-2025;CMD-2025-03-00589;C0090;WhatsApp;Produit manquant;Elevé;N/A;5;résolu au second contact
+REC-00725;19-03-2025;CMD-2025-01-00811;C0257;Téléphone;Mauvais article;Critique;2;;client insatisfait
+REC-00726;2025-03-11;CMD-2025-01-00302;C0155;Agence;Produit manquant;Moyen;N/A;;
+REC-00727;2025-01-14;CMD-2025-04-00118;C0296;WhatsApp;Produit manquant;Elevé;N/A;2;à rappeler
+REC-00728;26/02/2025;CMD-2025-04-00439;C0211;Agence;Qualité produit;Faible;;3;résolu au second contact
+REC-00729;2025-03-25;CMD-2025-01-00043;C0219;WhatsApp;Retard livraison;Faible;N/A;;résolu au second contact
+REC-00730;16-03-2025;CMD-2025-03-00170;C0273;Agence;Facture incorrecte;Elevé;10;4;
+REC-00731;;CMD-2025-02-00682;C0175;WhatsApp;Mauvais article;Elevé;7;2;client insatisfait
+REC-00732;19-03-2025;CMD-2025-04-00089;C0189;Téléphone;Facture incorrecte;Critique;;1;
+REC-00733;03-04-2025;CMD-2025-04-00831;C0223;WhatsApp;Mauvais article;Elevé;;4;client insatisfait
+REC-00734;2025-01-26;CMD-2025-04-00252;C0012;WhatsApp;Produit manquant;Moyen;N/A;1;résolu au second contact
+REC-00735;10/03/2025;CMD-2025-01-00300;C0287;Email;Produit manquant;Elevé;3;;à rappeler
+REC-00736;14-03-2025;CMD-2025-03-00811;C0269;WhatsApp;Qualité produit;Elevé;N/A;1;à rappeler
+REC-00737;date inconnue;CMD-2025-02-00291;C0041;Email;Facture incorrecte;Faible;;2;résolu au second contact
+REC-00738;16/04/2025;CMD-2025-04-00533;C0254;Email;Qualité produit;Moyen;N/A;2;client insatisfait
+REC-00739;26/04/2025;CMD-2025-03-00143;C0114;Email;Qualité produit;;N/A;1;
+REC-00740;2025-02-17;CMD-2025-01-00702;C0224;Agence;Qualité produit;Critique;;4;à rappeler
+REC-00741;;CMD-2025-01-00795;C0203;WhatsApp;Facture incorrecte;;N/A;4;
+REC-00742;2025-03-15;CMD-2025-03-00285;C0180;Email;Mauvais article;;4;5;client insatisfait
+REC-00743;20/01/2025;CMD-2025-02-00503;C0260;WhatsApp;Mauvais article;;15;;résolu au second contact
+REC-00744;20-01-2025;CMD-2025-04-00521;C0270;Email;Produit endommagé;Elevé;;3;client insatisfait
+REC-00745;2025-04-15;CMD-2025-01-00380;C0008;Email;Retard livraison;;;2;
+REC-00746;02/01/2025;CMD-2025-03-00275;C0059;WhatsApp;Qualité produit;;;1;
+REC-00747;13-02-2025;CMD-2025-02-00136;C0298;Téléphone;Produit manquant;Moyen;;1;résolu au second contact
+REC-00748;2025-03-17;CMD-2025-04-00378;C0122;Agence;Facture incorrecte;Critique;11;5;client insatisfait
+REC-00749;19-01-2025;CMD-2025-04-00064;C0268;WhatsApp;Mauvais article;Faible;N/A;4;résolu au second contact
+REC-00750;01/24/2025;CMD-2025-04-00571;C0108;Agence;Produit endommagé;Faible;14;1;résolu au second contact
+REC-00751;17-02-2025;CMD-2025-03-00763;C0299;Email;Qualité produit;Moyen;;4;client insatisfait
+REC-00752;07-04-2025;CMD-2025-03-00514;C0229;WhatsApp;Qualité produit;;N/A;2;
+REC-00753;27/04/2025;CMD-2025-04-00195;C0152;Agence;Mauvais article;;9;1;à rappeler
+REC-00754;04/10/2025;CMD-2025-03-00444;C0263;WhatsApp;Mauvais article;Faible;;;
+REC-00755;01/15/2025;CMD-2025-03-00113;C0153;Téléphone;Retard livraison;Faible;;;client insatisfait
+REC-00756;2025-01-14;CMD-2025-02-00353;C0066;Agence;Mauvais article;Faible;;5;
+REC-00757;02/01/2025;CMD-2025-02-00468;C0087;WhatsApp;Produit manquant;;N/A;2;résolu au second contact
+REC-00758;2025-03-15;CMD-2025-01-00319;C0110;WhatsApp;Produit endommagé;Elevé;;5;résolu au second contact
+REC-00759;13/03/2025;CMD-2025-04-00110;C0165;WhatsApp;Produit manquant;Moyen;;4;résolu au second contact
+REC-00760;02/16/2025;CMD-2025-02-00567;C0176;Email;Retard livraison;Elevé;N/A;2;résolu au second contact
+REC-00761;13/03/2025;CMD-2025-03-00041;C0155;Agence;Facture incorrecte;Elevé;;5;
+REC-00762;;CMD-2025-03-00559;C0128;Email;Qualité produit;Critique;4;3;à rappeler
+REC-00763;02-04-2025;CMD-2025-02-00412;C0052;Agence;Produit manquant;Moyen;0;3;résolu au second contact
+REC-00764;08-03-2025;CMD-2025-02-00182;C0255;Agence;Qualité produit;Faible;12;3;
+REC-00765;2025-03-15;CMD-2025-02-00491;C0279;Téléphone;Produit endommagé;Elevé;N/A;1;à rappeler
+REC-00766;13-03-2025;CMD-2025-03-00181;C0024;Email;Facture incorrecte;Moyen;N/A;5;à rappeler
+REC-00767;07/01/2025;CMD-2025-01-00769;C0185;Téléphone;Mauvais article;Faible;N/A;;à rappeler
+REC-00768;28/01/2025;CMD-2025-04-00380;C0119;Email;Qualité produit;Elevé;9;5;résolu au second contact
+REC-00769;21-03-2025;CMD-2025-03-00278;C0208;Agence;Qualité produit;Faible;9;3;client insatisfait
+REC-00770;04/20/2025;CMD-2025-01-00217;C0296;Agence;Produit endommagé;Faible;;1;résolu au second contact
+REC-00771;2025-03-06;CMD-2025-01-00191;C0123;WhatsApp;Retard livraison;;11;2;client insatisfait
+REC-00772;01/24/2025;CMD-2025-01-00413;C0186;Email;Facture incorrecte;Critique;N/A;4;résolu au second contact
+REC-00773;01-04-2025;CMD-2025-02-00606;C0022;Email;Mauvais article;Elevé;15;1;résolu au second contact
+REC-00774;2025-04-19;CMD-2025-04-00753;C0205;Email;Produit manquant;Moyen;N/A;2;à rappeler
+REC-00775;04/19/2025;CMD-2025-03-00211;C0183;WhatsApp;Produit manquant;Elevé;N/A;;client insatisfait
+REC-00776;16-01-2025;CMD-2025-02-00449;C0290;WhatsApp;Retard livraison;;11;5;client insatisfait
+REC-00777;01/04/2025;CMD-2025-04-00379;C0114;Téléphone;Retard livraison;Elevé;N/A;5;client insatisfait
+REC-00778;19-01-2025;CMD-2025-02-00517;C0275;Email;Mauvais article;Critique;N/A;5;à rappeler
+REC-00779;28/01/2025;CMD-2025-03-00425;C0208;Email;Facture incorrecte;Critique;N/A;;
+REC-00780;02/23/2025;CMD-2025-01-00318;C0209;Téléphone;Produit manquant;Faible;;;
+REC-00781;13-03-2025;CMD-2025-04-00176;C0071;Agence;Mauvais article;Faible;1;3;résolu au second contact
+REC-00782;10-03-2025;CMD-2025-04-00783;C0251;Téléphone;Facture incorrecte;Moyen;N/A;4;à rappeler
+REC-00783;06/02/2025;CMD-2025-04-00450;C0027;Agence;Retard livraison;Faible;15;;résolu au second contact
+REC-00784;2025-03-12;CMD-2025-04-00547;C0050;Email;Produit manquant;Faible;;5;client insatisfait
+REC-00785;02/15/2025;CMD-2025-01-00573;C0225;WhatsApp;Produit endommagé;Critique;N/A;4;à rappeler
+REC-00786;21-04-2025;CMD-2025-04-00836;C0278;Agence;Produit endommagé;;5;;résolu au second contact
+REC-00787;02/27/2025;CMD-2025-01-00536;C0232;Agence;Facture incorrecte;;N/A;2;
+REC-00788;2025-02-20;CMD-2025-02-00131;C0051;WhatsApp;Facture incorrecte;Elevé;N/A;3;
+REC-00789;02/05/2025;CMD-2025-04-00691;C0301;WhatsApp;Facture incorrecte;;;;client insatisfait
+REC-00790;20/04/2025;CMD-2025-01-00360;C0091;Téléphone;Facture incorrecte;Critique;N/A;5;résolu au second contact
+REC-00791;02/15/2025;CMD-2025-03-00080;C0176;Email;Mauvais article;Critique;4;5;à rappeler
+REC-00792;2025-03-20;CMD-2025-04-00481;C0136;WhatsApp;Facture incorrecte;Faible;12;;à rappeler
+REC-00793;2025-04-14;CMD-2025-03-00798;C0089;Téléphone;Produit endommagé;Critique;;5;à rappeler
+REC-00794;02/20/2025;CMD-2025-03-00116;C0319;Email;Mauvais article;Elevé;15;3;client insatisfait
+REC-00795;01/11/2025;CMD-2025-04-00618;C0170;Téléphone;Produit endommagé;Faible;;1;
+REC-00796;08-04-2025;CMD-2025-03-00669;C0158;WhatsApp;Produit manquant;Faible;;5;à rappeler
+REC-00797;04/23/2025;CMD-2025-01-00401;C0096;Email;Produit manquant;Critique;10;2;résolu au second contact
+REC-00798;2025-02-13;CMD-2025-01-00129;C0167;Agence;Mauvais article;Faible;;3;résolu au second contact
+REC-00799;2025-04-22;CMD-2025-02-00402;C0178;Téléphone;Mauvais article;Elevé;;2;
+REC-00800;17/03/2025;CMD-2025-01-00805;C0076;WhatsApp;Produit endommagé;Moyen;6;3;client insatisfait
+REC-00801;23/02/2025;CMD-2025-01-00613;C0052;WhatsApp;Produit manquant;Moyen;;1;à rappeler
+REC-00802;05-02-2025;CMD-2025-03-00229;C0248;Email;Produit manquant;Critique;;1;résolu au second contact
+REC-00803;17-02-2025;CMD-2025-01-00546;C0145;Agence;Facture incorrecte;Moyen;2;1;à rappeler
+REC-00804;01-02-2025;CMD-2025-01-00628;C0206;Téléphone;Retard livraison;Faible;N/A;;résolu au second contact
+REC-00805;2025-03-28;CMD-2025-03-00111;C0171;Agence;Retard livraison;Critique;;;à rappeler
+REC-00806;21-04-2025;CMD-2025-01-00022;C0064;Téléphone;Retard livraison;Elevé;;3;à rappeler
+REC-00807;13/02/2025;CMD-2025-04-00531;C0314;Email;Facture incorrecte;Moyen;N/A;1;à rappeler
+REC-00808;04/18/2025;CMD-2025-04-00528;C0197;Email;Retard livraison;Moyen;;1;client insatisfait
+REC-00809;02/18/2025;CMD-2025-02-00567;C0005;Agence;Qualité produit;Faible;13;3;client insatisfait
+REC-00810;31/02/2025;CMD-2025-02-00191;C0217;WhatsApp;Qualité produit;Faible;15;5;résolu au second contact
+REC-00811;02/23/2025;CMD-2025-01-00832;C0049;Téléphone;Produit endommagé;;6;3;
+REC-00812;04/03/2025;CMD-2025-03-00194;C0092;WhatsApp;Mauvais article;Elevé;;5;à rappeler
+REC-00813;03/04/2025;CMD-2025-04-00343;C0193;Email;Retard livraison;Elevé;N/A;1;client insatisfait
+REC-00814;02/19/2025;CMD-2025-03-00334;C0180;WhatsApp;Produit manquant;;N/A;3;client insatisfait
+REC-00815;06-03-2025;CMD-2025-02-00223;C0209;Email;Facture incorrecte;Critique;;3;client insatisfait
+REC-00816;03-01-2025;CMD-2025-02-00318;C0003;Email;Retard livraison;Moyen;;3;client insatisfait
+REC-00817;date inconnue;CMD-2025-04-00259;C0298;Téléphone;Produit manquant;Moyen;4;2;
+REC-00818;;CMD-2025-02-00759;C0168;Email;Produit manquant;Moyen;2;2;à rappeler
+REC-00819;01-02-2025;CMD-2025-02-00413;C0037;Téléphone;Mauvais article;Faible;14;4;à rappeler
+REC-00820;2025-02-08;CMD-2025-04-00400;C0190;Email;Produit endommagé;;;1;à rappeler
+REC-00821;26-01-2025;CMD-2025-01-00469;C0029;Agence;Produit endommagé;Moyen;N/A;;
+REC-00822;25/04/2025;CMD-2025-04-00786;C0057;Agence;Retard livraison;Moyen;4;;à rappeler
+REC-00823;23-02-2025;CMD-2025-01-00491;C0062;Agence;Produit manquant;Moyen;14;3;client insatisfait
+REC-00824;27/02/2025;CMD-2025-02-00755;C0021;Email;Produit endommagé;Faible;N/A;;résolu au second contact
+REC-00825;04/10/2025;CMD-2025-02-00487;C0098;Email;Qualité produit;Faible;N/A;3;à rappeler
+REC-00826;;CMD-2025-03-00107;C0140;Email;Produit endommagé;Elevé;;5;
+REC-00827;2025-01-27;CMD-2025-01-00287;C0012;Agence;Retard livraison;Elevé;N/A;5;à rappeler
+REC-00828;18-02-2025;CMD-2025-01-00636;C0030;WhatsApp;Qualité produit;;1;4;client insatisfait
+REC-00829;16-03-2025;CMD-2025-01-00244;C0195;WhatsApp;Facture incorrecte;Elevé;N/A;5;résolu au second contact
+REC-00830;2025-03-08;CMD-2025-01-00832;C0283;Téléphone;Produit manquant;Faible;6;5;
+REC-00831;28-01-2025;CMD-2025-03-00247;C0171;Email;Qualité produit;Critique;N/A;4;client insatisfait
+REC-00832;2025-04-07;CMD-2025-01-00309;C0006;Téléphone;Facture incorrecte;Critique;;;résolu au second contact
+REC-00833;2025-02-14;CMD-2025-04-00625;C0154;Email;Facture incorrecte;Moyen;3;3;résolu au second contact
+REC-00834;02/02/2025;CMD-2025-01-00405;C0177;Téléphone;Produit endommagé;Faible;;;client insatisfait
+REC-00835;2025-02-17;CMD-2025-02-00392;C0262;Agence;Qualité produit;Elevé;N/A;4;résolu au second contact
+REC-00836;02/27/2025;CMD-2025-01-00757;C0055;WhatsApp;Produit endommagé;;N/A;5;à rappeler
+REC-00837;01/01/2025;CMD-2025-01-00671;C0203;Téléphone;Retard livraison;;8;5;résolu au second contact
+REC-00838;03/07/2025;CMD-2025-04-00664;C0043;Email;Retard livraison;Moyen;15;3;client insatisfait
+REC-00839;01/28/2025;CMD-2025-03-00676;C0258;Téléphone;Mauvais article;Elevé;;4;
+REC-00840;02/25/2025;CMD-2025-03-00706;C0056;WhatsApp;Qualité produit;;10;;
+REC-00841;26-04-2025;CMD-2025-03-00807;C0206;Agence;Retard livraison;Faible;13;3;
+REC-00842;10/01/2025;CMD-2025-02-00527;C0227;Téléphone;Produit manquant;Critique;N/A;;
+REC-00843;2025-03-05;CMD-2025-03-00045;C0146;Email;Facture incorrecte;;4;4;résolu au second contact
+REC-00844;;CMD-2025-01-00288;C0134;WhatsApp;Facture incorrecte;Critique;;4;à rappeler
+REC-00845;01/02/2025;CMD-2025-03-00733;C0142;Téléphone;Mauvais article;Critique;;3;à rappeler
+REC-00846;04/13/2025;CMD-2025-01-00776;C0311;Agence;Facture incorrecte;;;4;client insatisfait
+REC-00847;03/04/2025;CMD-2025-02-00050;C0005;Agence;Qualité produit;Faible;N/A;;client insatisfait
+REC-00848;2025-02-12;CMD-2025-01-00048;C0309;WhatsApp;Retard livraison;Moyen;N/A;3;
+REC-00849;;CMD-2025-04-00047;C0290;WhatsApp;Produit endommagé;Elevé;N/A;;résolu au second contact
+REC-00850;2025-02-26;CMD-2025-03-00454;C0232;Email;Retard livraison;Elevé;;1;
+REC-00851;2025-02-17;CMD-2025-03-00689;C0007;WhatsApp;Retard livraison;Moyen;N/A;4;client insatisfait
+REC-00852;2025-04-09;CMD-2025-01-00600;C0251;Agence;Facture incorrecte;Elevé;6;1;résolu au second contact
+REC-00853;2025-04-02;CMD-2025-02-00242;C0185;Agence;Produit endommagé;Critique;10;;à rappeler
+REC-00854;02-02-2025;CMD-2025-03-00080;C0062;Email;Produit manquant;Moyen;N/A;4;client insatisfait
+REC-00855;14/04/2025;CMD-2025-04-00169;C0176;Agence;Retard livraison;Elevé;3;5;à rappeler
+REC-00856;02/10/2025;CMD-2025-04-00502;C0229;Téléphone;Produit manquant;Elevé;N/A;1;client insatisfait
+REC-00857;26-04-2025;CMD-2025-01-00226;C0185;Agence;Retard livraison;Elevé;;3;à rappeler
+REC-00858;05-02-2025;CMD-2025-02-00080;C0262;WhatsApp;Retard livraison;Critique;;4;résolu au second contact
+REC-00859;;CMD-2025-01-00053;C0175;Agence;Retard livraison;;;5;à rappeler
+REC-00860;12-04-2025;CMD-2025-01-00373;C0252;Email;Produit endommagé;Moyen;1;2;résolu au second contact
+REC-00861;2025-04-04;CMD-2025-03-00367;C0224;Agence;Mauvais article;;;3;à rappeler
+REC-00862;2025-01-21;CMD-2025-01-00383;C0242;WhatsApp;Produit manquant;Critique;7;4;client insatisfait
+REC-00863;2025-04-28;CMD-2025-02-00068;C0310;Email;Qualité produit;;N/A;;à rappeler
+REC-00864;03/19/2025;CMD-2025-02-00806;C0029;Email;Produit manquant;;;5;
+REC-00865;2025-02-25;CMD-2025-04-00487;C0105;Téléphone;Produit manquant;;;5;client insatisfait
+REC-00866;2025-03-17;CMD-2025-02-00256;C0117;Email;Qualité produit;Critique;;1;résolu au second contact
+REC-00867;;CMD-2025-02-00121;C0088;Agence;Produit manquant;Moyen;;5;client insatisfait
+REC-00868;2025-01-25;CMD-2025-02-00772;C0010;Téléphone;Qualité produit;;N/A;;
+REC-00869;02/04/2025;CMD-2025-02-00502;C0178;Agence;Facture incorrecte;Critique;3;4;à rappeler
+REC-00870;08/01/2025;CMD-2025-01-00151;C0295;Agence;Facture incorrecte;Critique;N/A;3;résolu au second contact
+REC-00871;03/09/2025;CMD-2025-04-00283;C0279;Téléphone;Mauvais article;;13;2;résolu au second contact
+REC-00872;14-01-2025;CMD-2025-04-00124;C0134;Agence;Facture incorrecte;Faible;;5;client insatisfait
+REC-00873;09-04-2025;CMD-2025-02-00824;C0213;WhatsApp;Qualité produit;Faible;N/A;;résolu au second contact
+REC-00874;2025-03-21;CMD-2025-03-00485;C0300;Email;Produit endommagé;Faible;;5;résolu au second contact
+REC-00875;03/18/2025;CMD-2025-04-00182;C0278;Agence;Produit manquant;;N/A;1;
+REC-00876;11-01-2025;CMD-2025-03-00534;C0118;Téléphone;Qualité produit;Elevé;2;3;à rappeler
+REC-00877;16/02/2025;CMD-2025-03-00056;C0229;Email;Produit manquant;Elevé;N/A;4;résolu au second contact
+REC-00878;2025-02-26;CMD-2025-01-00332;C0038;WhatsApp;Produit endommagé;Faible;4;5;
+REC-00879;03/10/2025;CMD-2025-02-00650;C0123;Email;Produit endommagé;Faible;;1;
+REC-00880;01/06/2025;CMD-2025-04-00571;C0289;Agence;Mauvais article;Faible;;4;
+REC-00881;26-03-2025;CMD-2025-02-00694;C0035;Agence;Mauvais article;;;1;à rappeler
+REC-00882;16/02/2025;CMD-2025-01-00459;C0134;Email;Qualité produit;Elevé;;1;client insatisfait
+REC-00883;10-03-2025;CMD-2025-01-00607;C0165;Agence;Produit endommagé;;;3;à rappeler
+REC-00884;2025-02-23;CMD-2025-03-00223;C0135;Agence;Facture incorrecte;Elevé;;;
+REC-00885;23/02/2025;CMD-2025-04-00819;C0134;WhatsApp;Produit endommagé;Critique;N/A;5;client insatisfait
+REC-00886;2025-03-20;CMD-2025-01-00511;C0089;WhatsApp;Retard livraison;Elevé;3;3;à rappeler
+REC-00887;25-03-2025;CMD-2025-03-00004;C0243;Téléphone;Qualité produit;Critique;N/A;1;à rappeler
+REC-00888;13/03/2025;CMD-2025-02-00484;C0040;WhatsApp;Produit manquant;Moyen;5;;
+REC-00889;03/16/2025;CMD-2025-04-00526;C0038;Agence;Produit endommagé;Critique;N/A;2;à rappeler
+REC-00890;04/15/2025;CMD-2025-02-00403;C0226;Agence;Produit manquant;;14;2;client insatisfait
+REC-00891;2025-01-11;CMD-2025-02-00126;C0067;Agence;Produit manquant;;15;2;résolu au second contact
+REC-00892;2025-04-09;CMD-2025-01-00475;C0203;WhatsApp;Qualité produit;Elevé;11;;résolu au second contact
+REC-00893;16-03-2025;CMD-2025-03-00355;C0315;Email;Produit endommagé;Elevé;1;4;client insatisfait
+REC-00894;02/15/2025;CMD-2025-02-00231;C0057;Téléphone;Produit endommagé;Moyen;15;2;résolu au second contact
+REC-00895;02-04-2025;CMD-2025-01-00003;C0065;Téléphone;Retard livraison;Moyen;;4;résolu au second contact
+REC-00896;18/03/2025;CMD-2025-03-00822;C0134;WhatsApp;Retard livraison;Faible;;3;
+REC-00897;03/04/2025;CMD-2025-02-00508;C0023;Agence;Produit manquant;;N/A;4;
+REC-00898;04-04-2025;CMD-2025-04-00316;C0264;Email;Produit manquant;Faible;;4;client insatisfait
+REC-00899;2025-03-09;CMD-2025-02-00547;C0269;Téléphone;Produit manquant;Moyen;;1;résolu au second contact
+REC-00900;2025-03-28;CMD-2025-01-00331;C0070;WhatsApp;Qualité produit;;;1;résolu au second contact
+REC-00901;28/02/2025;CMD-2025-01-00168;C0109;Email;Qualité produit;;15;2;client insatisfait
+REC-00902;12-01-2025;CMD-2025-02-00103;C0207;Téléphone;Qualité produit;Moyen;N/A;2;résolu au second contact
+REC-00903;01/04/2025;CMD-2025-03-00675;C0310;Agence;Retard livraison;Elevé;N/A;3;
+REC-00904;14/04/2025;CMD-2025-04-00845;C0245;Email;Facture incorrecte;Elevé;N/A;3;à rappeler
+REC-00905;01/07/2025;CMD-2025-04-00087;C0074;Email;Retard livraison;Faible;N/A;1;client insatisfait
+REC-00906;03/13/2025;CMD-2025-04-00123;C0004;WhatsApp;Produit endommagé;Elevé;;2;à rappeler
+REC-00907;01/01/2025;CMD-2025-04-00677;C0257;Téléphone;Mauvais article;;1;;résolu au second contact
+REC-00908;14/03/2025;CMD-2025-03-00179;C0163;Téléphone;Produit manquant;Faible;N/A;3;à rappeler
+REC-00909;04/19/2025;CMD-2025-04-00052;C0301;Email;Mauvais article;Moyen;8;2;
+REC-00910;20-02-2025;CMD-2025-02-00597;C0221;WhatsApp;Produit manquant;Elevé;8;1;
+REC-00911;2025-03-07;CMD-2025-03-00714;C0249;Email;Produit manquant;Critique;2;5;client insatisfait
+REC-00912;27-04-2025;CMD-2025-01-00385;C0081;Téléphone;Retard livraison;Critique;8;2;à rappeler
+REC-00913;21/01/2025;CMD-2025-03-00656;C0086;Email;Produit endommagé;Elevé;N/A;;résolu au second contact
+REC-00914;09-03-2025;CMD-2025-01-00503;C0215;Agence;Retard livraison;Moyen;3;4;résolu au second contact
+REC-00915;2025-03-21;CMD-2025-01-00602;C0008;Email;Produit endommagé;Critique;;4;à rappeler
+REC-00916;2025-04-07;CMD-2025-04-00474;C0177;Agence;Retard livraison;Moyen;10;5;à rappeler
+REC-00917;04/02/2025;CMD-2025-03-00604;C0067;WhatsApp;Qualité produit;Elevé;3;;résolu au second contact
+REC-00918;2025-04-20;CMD-2025-02-00714;C0030;Email;Mauvais article;Faible;13;4;
+REC-00919;2025-03-15;CMD-2025-04-00334;C0243;Téléphone;Qualité produit;;N/A;1;
+REC-00920;25/03/2025;CMD-2025-04-00094;C0016;Email;Retard livraison;Faible;;;résolu au second contact
+REC-00921;02/04/2025;CMD-2025-02-00494;C0189;Agence;Produit manquant;Elevé;0;1;à rappeler
+REC-00922;01-03-2025;CMD-2025-02-00411;C0274;Téléphone;Qualité produit;Critique;7;5;résolu au second contact
+REC-00923;18-04-2025;CMD-2025-03-00072;C0268;Email;Produit manquant;Critique;2;;résolu au second contact
+REC-00924;2025-03-28;CMD-2025-04-00102;C0303;Téléphone;Produit manquant;Moyen;2;3;
+REC-00925;02-02-2025;CMD-2025-04-00455;C0218;Agence;Produit endommagé;;N/A;;client insatisfait
+REC-00926;05-04-2025;CMD-2025-02-00103;C0144;Email;Mauvais article;Critique;13;5;à rappeler
+REC-00927;01-01-2025;CMD-2025-03-00315;C0070;Email;Mauvais article;Moyen;;2;à rappeler
+REC-00928;;CMD-2025-04-00142;C0172;Email;Facture incorrecte;;;1;client insatisfait
+REC-00929;2025-02-01;CMD-2025-04-00658;C0287;Téléphone;Produit endommagé;Elevé;;5;
+REC-00930;2025-01-10;CMD-2025-04-00210;C0068;WhatsApp;Facture incorrecte;Faible;N/A;1;
+REC-00931;24/01/2025;CMD-2025-03-00553;C0228;WhatsApp;Retard livraison;Elevé;2;3;à rappeler
+REC-00932;19-02-2025;CMD-2025-03-00745;C0222;Email;Produit manquant;Critique;;5;à rappeler
+REC-00933;02/02/2025;CMD-2025-02-00235;C0282;Email;Retard livraison;Moyen;9;5;
+REC-00934;2025-02-01;CMD-2025-04-00313;C0226;Email;Produit endommagé;Critique;N/A;5;
+REC-00935;05-02-2025;CMD-2025-03-00658;C0117;Agence;Retard livraison;Critique;;3;à rappeler
+REC-00936;18/01/2025;CMD-2025-04-00154;C0102;Agence;Retard livraison;Faible;;5;client insatisfait
+REC-00937;2025-04-27;CMD-2025-01-00273;C0242;Email;Produit endommagé;Moyen;N/A;3;
+REC-00938;27-01-2025;CMD-2025-04-00778;C0233;Email;Facture incorrecte;Faible;3;4;client insatisfait
+REC-00939;19/02/2025;CMD-2025-01-00540;C0118;Agence;Facture incorrecte;Moyen;;3;
+REC-00940;02-03-2025;CMD-2025-02-00477;C0244;Téléphone;Qualité produit;Critique;;;résolu au second contact
+REC-00941;01/04/2025;CMD-2025-04-00848;C0193;Email;Produit endommagé;Faible;;;
+REC-00942;2025-02-13;CMD-2025-04-00782;C0073;Email;Qualité produit;;10;2;à rappeler
+REC-00943;25-03-2025;CMD-2025-03-00344;C0225;Téléphone;Retard livraison;Elevé;;2;à rappeler
+REC-00944;25-03-2025;CMD-2025-03-00454;C0018;Agence;Produit manquant;Moyen;N/A;4;client insatisfait
+REC-00945;09/01/2025;CMD-2025-04-00203;C0075;WhatsApp;Mauvais article;Elevé;N/A;2;client insatisfait
+REC-00946;;CMD-2025-01-00270;C0252;Agence;Mauvais article;Elevé;;2;résolu au second contact
+REC-00947;2025-02-02;CMD-2025-01-00777;C0253;Email;Produit manquant;Faible;;1;à rappeler
+REC-00948;31/02/2025;CMD-2025-04-00502;C0070;Agence;Retard livraison;Faible;7;4;à rappeler
+REC-00949;01-02-2025;CMD-2025-04-00565;C0012;Téléphone;Produit manquant;Faible;;3;résolu au second contact
+REC-00950;2025-04-22;CMD-2025-01-00838;C0082;Agence;Qualité produit;Faible;;2;
+REC-00951;25-01-2025;CMD-2025-01-00251;C0067;Téléphone;Produit endommagé;;N/A;;résolu au second contact
+REC-00952;2025-03-14;CMD-2025-03-00115;C0160;WhatsApp;Retard livraison;Moyen;0;;
+REC-00953;2025-02-11;CMD-2025-04-00675;C0073;Agence;Qualité produit;Faible;N/A;3;résolu au second contact
+REC-00954;20-04-2025;CMD-2025-02-00313;C0004;Email;Facture incorrecte;Moyen;9;5;résolu au second contact
+REC-00955;;CMD-2025-04-00693;C0235;WhatsApp;Qualité produit;Elevé;7;1;
+REC-00956;26/02/2025;CMD-2025-01-00705;C0174;WhatsApp;Produit manquant;;N/A;2;client insatisfait
+REC-00957;2025-03-11;CMD-2025-01-00429;C0278;Téléphone;Facture incorrecte;Faible;N/A;5;résolu au second contact
+REC-00958;22-01-2025;CMD-2025-02-00323;C0120;Email;Mauvais article;Moyen;;3;à rappeler
+REC-00959;2025-04-06;CMD-2025-04-00717;C0310;Agence;Retard livraison;Faible;11;2;
+REC-00960;2025-04-28;CMD-2025-01-00218;C0179;Téléphone;Produit endommagé;Elevé;9;4;client insatisfait
+REC-00961;04-03-2025;CMD-2025-02-00306;C0174;Téléphone;Produit manquant;Moyen;1;3;
+REC-00962;01-03-2025;CMD-2025-03-00772;C0313;Agence;Facture incorrecte;Moyen;;3;résolu au second contact
+REC-00963;17/04/2025;CMD-2025-04-00141;C0013;Téléphone;Produit endommagé;Faible;;5;client insatisfait
+REC-00964;2025-02-19;CMD-2025-03-00359;C0169;Email;Mauvais article;Critique;0;4;client insatisfait
+REC-00965;2025-01-22;CMD-2025-03-00304;C0300;WhatsApp;Mauvais article;;3;5;
+REC-00966;01/26/2025;CMD-2025-04-00081;C0124;Agence;Mauvais article;;N/A;1;
+REC-00967;;CMD-2025-03-00775;C0048;Téléphone;Retard livraison;;N/A;;résolu au second contact
+REC-00968;2025-03-04;CMD-2025-03-00327;C0103;Téléphone;Mauvais article;Moyen;;4;client insatisfait
+REC-00969;02/24/2025;CMD-2025-03-00452;C0018;Téléphone;Mauvais article;Faible;N/A;1;client insatisfait
+REC-00970;12-04-2025;CMD-2025-01-00349;C0309;Agence;Facture incorrecte;Elevé;;;client insatisfait
+REC-00971;02/14/2025;CMD-2025-01-00452;C0026;Agence;Facture incorrecte;Faible;;4;
+REC-00972;17-01-2025;CMD-2025-04-00260;C0155;Agence;Facture incorrecte;Elevé;2;2;résolu au second contact
+REC-00973;01/19/2025;CMD-2025-02-00788;C0242;Téléphone;Retard livraison;Moyen;7;3;résolu au second contact
+REC-00974;2025-01-03;CMD-2025-02-00048;C0144;Téléphone;Facture incorrecte;Moyen;14;;
+REC-00975;23/03/2025;CMD-2025-04-00756;C0297;WhatsApp;Mauvais article;Faible;;3;à rappeler
+REC-00976;2025-02-04;CMD-2025-02-00059;C0031;WhatsApp;Mauvais article;Faible;;4;client insatisfait
+REC-00977;2025-04-17;CMD-2025-04-00710;C0311;WhatsApp;Facture incorrecte;Elevé;13;1;à rappeler
+REC-00978;22/01/2025;CMD-2025-02-00829;C0075;Agence;Facture incorrecte;Elevé;;3;client insatisfait
+REC-00979;10-03-2025;CMD-2025-03-00753;C0167;Agence;Facture incorrecte;;13;3;résolu au second contact
+REC-00980;22-04-2025;CMD-2025-04-00442;C0298;Agence;Qualité produit;Critique;N/A;;
+REC-00981;26-02-2025;CMD-2025-02-00030;C0025;Agence;Produit endommagé;;N/A;3;résolu au second contact
+REC-00982;03/03/2025;CMD-2025-03-00414;C0111;WhatsApp;Produit manquant;Elevé;;3;résolu au second contact
+REC-00983;2025-01-03;CMD-2025-01-00835;C0113;Agence;Retard livraison;Critique;N/A;5;
+REC-00984;16/01/2025;CMD-2025-01-00323;C0246;Agence;Qualité produit;Elevé;0;;
+REC-00985;09/02/2025;CMD-2025-04-00841;C0110;WhatsApp;Facture incorrecte;;11;2;
+REC-00986;2025-01-03;CMD-2025-01-00438;C0059;WhatsApp;Produit manquant;Faible;0;2;résolu au second contact
+REC-00987;04/20/2025;CMD-2025-01-00129;C0057;Agence;Facture incorrecte;Moyen;N/A;5;résolu au second contact
+REC-00988;03/04/2025;CMD-2025-04-00772;C0194;WhatsApp;Retard livraison;Critique;9;5;
+REC-00989;05-04-2025;CMD-2025-01-00381;C0022;Téléphone;Mauvais article;Critique;;3;client insatisfait
+REC-00990;18/01/2025;CMD-2025-02-00450;C0258;Téléphone;Mauvais article;Faible;;1;
+REC-00991;2025-01-05;CMD-2025-03-00208;C0171;Téléphone;Produit endommagé;Faible;N/A;1;
+REC-00992;11/01/2025;CMD-2025-02-00178;C0317;WhatsApp;Qualité produit;Moyen;;5;client insatisfait
+REC-00993;2025-04-15;CMD-2025-03-00327;C0246;Email;Produit manquant;Critique;;1;résolu au second contact
+REC-00994;13-04-2025;CMD-2025-03-00782;C0122;WhatsApp;Produit endommagé;Moyen;3;3;
+REC-00995;02/21/2025;CMD-2025-04-00248;C0110;Email;Facture incorrecte;Elevé;N/A;5;client insatisfait
+REC-00996;26/03/2025;CMD-2025-04-00546;C0218;Email;Produit manquant;Critique;15;1;
+REC-00997;22/02/2025;CMD-2025-04-00024;C0115;Téléphone;Retard livraison;Moyen;;3;à rappeler
+REC-00998;22/03/2025;CMD-2025-04-00474;C0269;Agence;Produit endommagé;Critique;;;résolu au second contact
+REC-00999;03/10/2025;CMD-2025-01-00016;C0302;WhatsApp;Retard livraison;Faible;N/A;5;client insatisfait
+REC-01000;01-03-2025;CMD-2025-04-00182;C0104;Email;Qualité produit;Moyen;;;
+REC-01001;10/02/2025;CMD-2025-04-00754;C0007;Téléphone;Facture incorrecte;Moyen;;4;
+REC-01002;21/02/2025;CMD-2025-03-00124;C0088;WhatsApp;Retard livraison;;1;3;client insatisfait
+REC-01003;04/13/2025;CMD-2025-04-00547;C0308;Agence;Mauvais article;Elevé;N/A;3;client insatisfait
+REC-01004;27/02/2025;CMD-2025-02-00801;C0282;Téléphone;Facture incorrecte;;;1;client insatisfait
+REC-01005;06-04-2025;CMD-2025-03-00443;C0301;Agence;Produit endommagé;Faible;N/A;3;client insatisfait
+REC-01006;16-02-2025;CMD-2025-01-00560;C0194;Agence;Retard livraison;Faible;N/A;2;à rappeler
+REC-01007;12/01/2025;CMD-2025-04-00154;C0297;Email;Facture incorrecte;Faible;;5;à rappeler
+REC-01008;04/03/2025;CMD-2025-04-00627;C0302;Email;Produit endommagé;Elevé;N/A;2;résolu au second contact
+REC-01009;26-04-2025;CMD-2025-01-00663;C0114;Email;Produit manquant;Critique;N/A;;résolu au second contact
+REC-01010;28/04/2025;CMD-2025-03-00729;C0141;Téléphone;Facture incorrecte;Critique;;3;à rappeler
+REC-01011;2025-04-01;CMD-2025-01-00455;C0274;Téléphone;Retard livraison;;7;1;résolu au second contact
+REC-01012;03/13/2025;CMD-2025-02-00144;C0255;Agence;Retard livraison;Elevé;2;5;
+REC-01013;20/04/2025;CMD-2025-04-00219;C0259;Email;Qualité produit;;;;résolu au second contact
+REC-01014;04/25/2025;CMD-2025-01-00684;C0040;Agence;Qualité produit;Faible;12;1;à rappeler
+REC-01015;03/01/2025;CMD-2025-02-00641;C0045;Téléphone;Mauvais article;;5;;à rappeler
+REC-01016;09-01-2025;CMD-2025-04-00158;C0060;Téléphone;Produit manquant;Faible;;4;
+REC-01017;28/03/2025;CMD-2025-03-00404;C0178;Agence;Produit endommagé;Faible;;1;client insatisfait
+REC-01018;12-04-2025;CMD-2025-01-00375;C0157;Email;Produit manquant;Faible;4;2;
+REC-01019;04/23/2025;CMD-2025-01-00703;C0212;Téléphone;Qualité produit;Critique;15;2;à rappeler
+REC-01020;28/01/2025;CMD-2025-01-00240;C0095;Téléphone;Produit endommagé;;4;2;à rappeler
+REC-01021;04/03/2025;CMD-2025-03-00666;C0003;Email;Produit manquant;Moyen;15;;résolu au second contact
+REC-01022;26/04/2025;CMD-2025-03-00056;C0108;Téléphone;Produit manquant;Moyen;N/A;5;résolu au second contact
+REC-01023;04-01-2025;CMD-2025-02-00615;C0134;Téléphone;Mauvais article;;N/A;;résolu au second contact
+REC-01024;02/24/2025;CMD-2025-01-00417;C0092;Agence;Produit manquant;;6;3;
+REC-01025;03/27/2025;CMD-2025-03-00125;C0238;Agence;Produit manquant;;;2;résolu au second contact
+REC-01026;;CMD-2025-03-00036;C0036;Téléphone;Retard livraison;;4;3;
+REC-01027;2025-01-03;CMD-2025-03-00621;C0299;Email;Mauvais article;Elevé;;1;résolu au second contact
+REC-01028;08/04/2025;CMD-2025-03-00810;C0059;WhatsApp;Produit manquant;Moyen;N/A;1;résolu au second contact
+REC-01029;04/03/2025;CMD-2025-04-00392;C0080;Téléphone;Qualité produit;Elevé;N/A;5;
+REC-01030;04/08/2025;CMD-2025-03-00664;C0235;Téléphone;Qualité produit;Critique;;;résolu au second contact
+REC-01031;22/04/2025;CMD-2025-04-00339;C0258;Email;Produit endommagé;;;4;résolu au second contact
+REC-01032;2025-03-07;CMD-2025-01-00094;C0048;Agence;Produit endommagé;Critique;;4;résolu au second contact
+REC-01033;22-03-2025;CMD-2025-01-00141;C0051;Agence;Produit manquant;Critique;N/A;3;
+REC-01034;05/03/2025;CMD-2025-01-00717;C0091;Téléphone;Qualité produit;Faible;;1;client insatisfait
+REC-01035;05/02/2025;CMD-2025-02-00534;C0255;Téléphone;Produit endommagé;Elevé;10;;
+REC-01036;04/04/2025;CMD-2025-03-00543;C0283;WhatsApp;Qualité produit;Moyen;;1;client insatisfait
+REC-01037;15/04/2025;CMD-2025-04-00658;C0167;Téléphone;Produit endommagé;;12;1;client insatisfait
+REC-01038;2025-03-19;CMD-2025-03-00329;C0018;Téléphone;Mauvais article;;;2;à rappeler
+REC-01039;12-02-2025;CMD-2025-03-00653;C0149;Téléphone;Facture incorrecte;Elevé;;;client insatisfait
+REC-01040;01/08/2025;CMD-2025-04-00804;C0009;Téléphone;Mauvais article;Elevé;;2;à rappeler
+REC-01041;02/02/2025;CMD-2025-02-00594;C0091;Agence;Produit manquant;Critique;14;5;à rappeler
+REC-01042;05-01-2025;CMD-2025-01-00110;C0239;Agence;Produit endommagé;Elevé;1;5;client insatisfait
+REC-01043;06/04/2025;CMD-2025-01-00026;C0096;Email;Qualité produit;Elevé;;2;à rappeler
+REC-01044;12-02-2025;CMD-2025-04-00040;C0227;Téléphone;Produit endommagé;Faible;N/A;2;
+REC-01045;02/08/2025;CMD-2025-03-00750;C0007;Téléphone;Facture incorrecte;Faible;N/A;4;résolu au second contact
+REC-01046;24-03-2025;CMD-2025-04-00528;C0253;Agence;Mauvais article;Elevé;;5;résolu au second contact
+REC-01047;22/04/2025;CMD-2025-04-00017;C0043;Agence;Retard livraison;Faible;2;5;résolu au second contact
+REC-01048;13-01-2025;CMD-2025-02-00627;C0143;WhatsApp;Produit manquant;Elevé;9;2;à rappeler
+REC-01049;28/02/2025;CMD-2025-04-00319;C0271;Agence;Facture incorrecte;Elevé;;;à rappeler
+REC-01050;04/20/2025;CMD-2025-01-00711;C0048;Téléphone;Retard livraison;;8;1;client insatisfait
+REC-01051;03/03/2025;CMD-2025-04-00424;C0107;Téléphone;Produit manquant;Faible;1;4;à rappeler
+REC-01052;02/08/2025;CMD-2025-01-00033;C0030;WhatsApp;Facture incorrecte;;1;2;
+REC-01053;27-03-2025;CMD-2025-02-00678;C0072;WhatsApp;Produit endommagé;Critique;N/A;4;client insatisfait
+REC-01054;18-01-2025;CMD-2025-02-00356;C0256;Téléphone;Facture incorrecte;;;2;à rappeler
+REC-01055;04/28/2025;CMD-2025-04-00756;C0036;WhatsApp;Produit endommagé;Moyen;6;2;à rappeler
+REC-01056;04/26/2025;CMD-2025-04-00335;C0078;WhatsApp;Qualité produit;Moyen;;5;à rappeler
+REC-01057;2025-01-04;CMD-2025-03-00287;C0224;Agence;Produit manquant;Moyen;N/A;4;
+REC-01058;22/01/2025;CMD-2025-03-00595;C0131;Téléphone;Qualité produit;Critique;N/A;3;client insatisfait
+REC-01059;02/25/2025;CMD-2025-04-00799;C0059;Téléphone;Facture incorrecte;Critique;9;5;à rappeler
+REC-01060;01-02-2025;CMD-2025-02-00134;C0113;Téléphone;Facture incorrecte;Faible;10;3;à rappeler
+REC-01061;2025-03-11;CMD-2025-03-00228;C0288;Agence;Produit manquant;Moyen;2;5;client insatisfait
+REC-01062;2025-01-26;CMD-2025-04-00104;C0309;Email;Mauvais article;;;2;résolu au second contact
+REC-01063;2025-03-27;CMD-2025-04-00608;C0152;Téléphone;Mauvais article;Moyen;;;résolu au second contact
+REC-01064;2025-01-20;CMD-2025-03-00417;C0225;Email;Retard livraison;Critique;4;1;à rappeler
+REC-01065;20-04-2025;CMD-2025-04-00724;C0189;WhatsApp;Facture incorrecte;Critique;;;
+REC-01066;2025-03-15;CMD-2025-04-00596;C0138;Téléphone;Produit manquant;Elevé;;3;
+REC-01067;02/06/2025;CMD-2025-04-00090;C0084;Téléphone;Facture incorrecte;Faible;;4;résolu au second contact
+REC-01068;2025-02-09;CMD-2025-03-00016;C0252;Agence;Produit endommagé;Moyen;N/A;2;
+REC-01069;07-01-2025;CMD-2025-02-00753;C0139;Agence;Mauvais article;Faible;N/A;3;à rappeler
+REC-01070;22-03-2025;CMD-2025-01-00155;C0031;WhatsApp;Produit endommagé;Critique;;1;client insatisfait
+REC-01071;04/10/2025;CMD-2025-04-00023;C0028;Agence;Mauvais article;;13;5;client insatisfait
+REC-01072;02/05/2025;CMD-2025-04-00121;C0094;Email;Produit endommagé;Faible;3;3;résolu au second contact
+REC-01073;07/02/2025;CMD-2025-02-00721;C0180;WhatsApp;Mauvais article;Elevé;7;1;résolu au second contact
+REC-01074;09-01-2025;CMD-2025-03-00283;C0093;Email;Produit endommagé;Critique;;4;
+REC-01075;26-01-2025;CMD-2025-03-00627;C0294;WhatsApp;Retard livraison;Moyen;N/A;4;résolu au second contact
+REC-01076;2025-02-14;CMD-2025-02-00032;C0055;Agence;Produit manquant;Critique;3;2;résolu au second contact
+REC-01077;17/04/2025;CMD-2025-04-00039;C0272;Agence;Produit manquant;Moyen;N/A;;résolu au second contact
+REC-01078;2025-03-18;CMD-2025-03-00443;C0090;Email;Facture incorrecte;Elevé;;;client insatisfait
+REC-01079;;CMD-2025-01-00068;C0162;Email;Facture incorrecte;;N/A;3;client insatisfait
+REC-01080;01/06/2025;CMD-2025-03-00144;C0067;Téléphone;Mauvais article;Moyen;1;4;client insatisfait
+REC-01081;11/04/2025;CMD-2025-01-00600;C0046;Email;Produit manquant;;;1;à rappeler
+REC-01082;06-04-2025;CMD-2025-02-00758;C0239;WhatsApp;Produit endommagé;Critique;N/A;4;client insatisfait
+REC-01083;2025-02-09;CMD-2025-03-00453;C0317;Email;Mauvais article;Faible;;5;à rappeler
+REC-01084;22/02/2025;CMD-2025-03-00427;C0130;Agence;Produit endommagé;Elevé;0;4;à rappeler
+REC-01085;04/07/2025;CMD-2025-04-00439;C0126;WhatsApp;Qualité produit;Faible;;3;client insatisfait
+REC-01086;2025-04-13;CMD-2025-01-00579;C0143;Téléphone;Qualité produit;;N/A;4;résolu au second contact
+REC-01087;04/24/2025;CMD-2025-04-00847;C0048;Téléphone;Retard livraison;Moyen;N/A;3;à rappeler
+REC-01088;28-01-2025;CMD-2025-02-00734;C0237;WhatsApp;Retard livraison;Critique;;1;à rappeler
+REC-01089;01/15/2025;CMD-2025-01-00173;C0303;WhatsApp;Facture incorrecte;Faible;N/A;;client insatisfait
+REC-01090;16/03/2025;CMD-2025-03-00562;C0078;WhatsApp;Mauvais article;Faible;0;4;à rappeler
+REC-01091;24-04-2025;CMD-2025-01-00106;C0124;Email;Retard livraison;Faible;N/A;3;client insatisfait
+REC-01092;2025-02-03;CMD-2025-01-00173;C0153;Agence;Qualité produit;Faible;N/A;2;client insatisfait
+REC-01093;02/20/2025;CMD-2025-02-00388;C0242;Agence;Mauvais article;Moyen;14;4;
+REC-01094;24/03/2025;CMD-2025-01-00680;C0012;Téléphone;Facture incorrecte;Faible;;5;résolu au second contact
+REC-01095;07-01-2025;CMD-2025-02-00195;C0174;Téléphone;Retard livraison;Moyen;;2;à rappeler
+REC-01096;2025-04-05;CMD-2025-01-00302;C0277;WhatsApp;Retard livraison;;8;5;résolu au second contact
+REC-01097;14-02-2025;CMD-2025-04-00814;C0080;Email;Qualité produit;;5;3;résolu au second contact
+REC-01098;2025-04-13;CMD-2025-02-00807;C0267;Téléphone;Qualité produit;Critique;N/A;;client insatisfait
+REC-01099;2025-01-02;CMD-2025-03-00175;C0197;Téléphone;Retard livraison;;2;5;
+REC-01100;04/17/2025;CMD-2025-04-00230;C0056;Agence;Retard livraison;;N/A;2;
+REC-01101;04/03/2025;CMD-2025-03-00217;C0263;Email;Facture incorrecte;Faible;N/A;3;résolu au second contact
+REC-01102;02/04/2025;CMD-2025-02-00421;C0309;Email;Produit endommagé;Critique;;5;à rappeler
+REC-01103;11/01/2025;CMD-2025-04-00390;C0138;Téléphone;Produit endommagé;Critique;;2;client insatisfait
+REC-01104;28/01/2025;CMD-2025-02-00079;C0036;Email;Facture incorrecte;Moyen;15;1;résolu au second contact
+REC-01105;04/20/2025;CMD-2025-03-00565;C0253;WhatsApp;Produit manquant;Elevé;0;1;
+REC-01106;19-04-2025;CMD-2025-02-00737;C0195;Agence;Facture incorrecte;;;2;
+REC-01107;01/12/2025;CMD-2025-03-00132;C0081;WhatsApp;Retard livraison;Faible;N/A;4;à rappeler
+REC-01108;01/22/2025;CMD-2025-04-00705;C0049;Email;Qualité produit;;N/A;4;client insatisfait
+REC-01109;11/01/2025;CMD-2025-02-00740;C0264;Téléphone;Qualité produit;Critique;N/A;5;
+REC-01110;04/16/2025;CMD-2025-02-00151;C0024;Agence;Produit manquant;Critique;N/A;2;à rappeler
+REC-01111;24-02-2025;CMD-2025-02-00592;C0106;Agence;Produit endommagé;Elevé;2;;client insatisfait
+REC-01112;07-03-2025;CMD-2025-04-00124;C0144;WhatsApp;Produit manquant;Elevé;N/A;3;à rappeler
+REC-01113;;CMD-2025-04-00194;C0069;Agence;Produit endommagé;Elevé;;1;
+REC-01114;01-01-2025;CMD-2025-04-00791;C0250;Email;Qualité produit;Faible;5;4;client insatisfait
+REC-01115;03/20/2025;CMD-2025-02-00043;C0091;Email;Mauvais article;Faible;;2;
+REC-01116;24/01/2025;CMD-2025-03-00165;C0222;Agence;Facture incorrecte;Faible;8;4;client insatisfait
+REC-01117;28/04/2025;CMD-2025-02-00749;C0203;Téléphone;Qualité produit;Faible;1;;
+REC-01118;25-04-2025;CMD-2025-04-00367;C0190;Téléphone;Facture incorrecte;Moyen;;2;à rappeler
+REC-01119;12/04/2025;CMD-2025-02-00822;C0114;WhatsApp;Produit endommagé;Elevé;;4;à rappeler
+REC-01120;19-03-2025;CMD-2025-04-00082;C0070;Téléphone;Facture incorrecte;Faible;1;4;
+REC-01121;04/26/2025;CMD-2025-02-00560;C0019;Agence;Produit endommagé;Faible;13;5;client insatisfait
+REC-01122;02/07/2025;CMD-2025-02-00677;C0006;Email;Mauvais article;Faible;;5;résolu au second contact
+REC-01123;03/08/2025;CMD-2025-03-00193;C0252;Email;Retard livraison;Elevé;N/A;2;à rappeler
+REC-01124;02/03/2025;CMD-2025-01-00792;C0061;Téléphone;Retard livraison;Elevé;N/A;3;résolu au second contact
+REC-01125;24/03/2025;CMD-2025-01-00162;C0021;Agence;Produit manquant;;N/A;;à rappeler
+REC-01126;01/03/2025;CMD-2025-04-00802;C0212;WhatsApp;Produit manquant;Moyen;8;;
+REC-01127;15-03-2025;CMD-2025-04-00475;C0035;WhatsApp;Produit manquant;Elevé;;1;résolu au second contact
+REC-01128;2025-01-16;CMD-2025-01-00284;C0117;WhatsApp;Produit endommagé;Moyen;;2;à rappeler
+REC-01129;2025-03-27;CMD-2025-04-00781;C0232;Email;Qualité produit;Elevé;N/A;4;résolu au second contact
+REC-01130;12/04/2025;CMD-2025-02-00480;C0041;WhatsApp;Produit manquant;Faible;N/A;4;résolu au second contact
+REC-01131;;CMD-2025-01-00172;C0009;Agence;Produit manquant;Moyen;15;2;client insatisfait
+REC-01132;23/02/2025;CMD-2025-03-00836;C0174;WhatsApp;Produit manquant;Elevé;;1;à rappeler
+REC-01133;11-04-2025;CMD-2025-04-00015;C0142;Email;Facture incorrecte;;;1;à rappeler
+REC-01134;04/08/2025;CMD-2025-03-00840;C0283;Téléphone;Facture incorrecte;Faible;;4;client insatisfait
+REC-01135;;CMD-2025-02-00279;C0093;Email;Retard livraison;Moyen;;5;client insatisfait
+REC-01136;14-02-2025;CMD-2025-02-00012;C0170;Email;Mauvais article;Critique;11;5;résolu au second contact
+REC-01137;10-04-2025;CMD-2025-01-00423;C0252;Téléphone;Produit manquant;;14;1;résolu au second contact
+REC-01138;2025-01-04;CMD-2025-01-00836;C0305;Email;Qualité produit;Faible;N/A;2;client insatisfait
+REC-01139;2025-02-19;CMD-2025-04-00018;C0262;Téléphone;Produit manquant;Elevé;;2;
+REC-01140;12-01-2025;CMD-2025-01-00123;C0294;WhatsApp;Produit endommagé;;N/A;1;à rappeler
+REC-01141;03/04/2025;CMD-2025-03-00231;C0193;Email;Mauvais article;Elevé;3;;à rappeler
+REC-01142;2025-04-04;CMD-2025-03-00060;C0314;Agence;Mauvais article;Moyen;;;
+REC-01143;2025-01-04;CMD-2025-02-00523;C0214;Téléphone;Mauvais article;;;4;client insatisfait
+REC-01144;2025-03-09;CMD-2025-01-00282;C0234;WhatsApp;Produit endommagé;;11;4;résolu au second contact
+REC-01145;03/12/2025;CMD-2025-04-00510;C0080;Email;Retard livraison;Elevé;1;1;client insatisfait
+REC-01146;02/01/2025;CMD-2025-04-00424;C0088;Téléphone;Produit manquant;Moyen;N/A;1;à rappeler
+REC-01147;27/04/2025;CMD-2025-03-00224;C0253;Agence;Produit manquant;Moyen;2;;résolu au second contact
+REC-01148;22/01/2025;CMD-2025-03-00657;C0005;Email;Produit endommagé;Elevé;N/A;5;à rappeler
+REC-01149;13/01/2025;CMD-2025-03-00189;C0126;Email;Qualité produit;Moyen;7;4;client insatisfait
+REC-01150;16-01-2025;CMD-2025-04-00545;C0050;WhatsApp;Facture incorrecte;Faible;N/A;;client insatisfait
+REC-01151;21-04-2025;CMD-2025-04-00669;C0252;WhatsApp;Produit endommagé;Elevé;;2;
+REC-01152;04-02-2025;CMD-2025-04-00365;C0038;Email;Produit endommagé;;N/A;5;
+REC-01153;15/01/2025;CMD-2025-04-00048;C0239;Téléphone;Produit endommagé;Faible;N/A;;
+REC-01154;03/24/2025;CMD-2025-01-00834;C0190;Téléphone;Produit endommagé;Moyen;N/A;2;à rappeler
+REC-01155;2025-04-10;CMD-2025-02-00315;C0074;Email;Produit manquant;Moyen;;5;
+REC-01156;31/02/2025;CMD-2025-03-00452;C0174;WhatsApp;Mauvais article;Faible;N/A;1;
+REC-01157;21-04-2025;CMD-2025-01-00312;C0275;Téléphone;Produit endommagé;Moyen;3;5;résolu au second contact
+REC-01158;02/14/2025;CMD-2025-02-00758;C0233;Email;Facture incorrecte;Elevé;9;5;à rappeler
+REC-01159;04/19/2025;CMD-2025-04-00081;C0058;Téléphone;Produit endommagé;Faible;N/A;5;client insatisfait
+REC-01160;12/04/2025;CMD-2025-02-00665;C0091;Email;Produit manquant;;N/A;3;à rappeler
+REC-01161;08/04/2025;CMD-2025-02-00250;C0045;Agence;Facture incorrecte;Critique;;1;résolu au second contact
+REC-01162;;CMD-2025-03-00165;C0252;Agence;Facture incorrecte;Critique;;1;client insatisfait
+REC-01163;05-02-2025;CMD-2025-03-00718;C0064;WhatsApp;Mauvais article;;;2;à rappeler
+REC-01164;01/17/2025;CMD-2025-02-00614;C0320;Téléphone;Facture incorrecte;Critique;;2;client insatisfait
+REC-01165;2025-03-02;CMD-2025-03-00311;C0031;Téléphone;Retard livraison;Elevé;N/A;4;
+REC-01166;28/04/2025;CMD-2025-02-00128;C0071;Téléphone;Mauvais article;Faible;N/A;1;résolu au second contact
+REC-01167;;CMD-2025-02-00246;C0086;Téléphone;Produit endommagé;;;5;client insatisfait
+REC-01168;23-01-2025;CMD-2025-03-00560;C0196;Email;Mauvais article;Elevé;7;;à rappeler
+REC-01169;02/03/2025;CMD-2025-02-00337;C0137;Agence;Facture incorrecte;Critique;N/A;5;à rappeler
+REC-01170;;CMD-2025-02-00440;C0148;Email;Retard livraison;Moyen;1;5;client insatisfait
+REC-01171;2025-02-07;CMD-2025-04-00635;C0307;Email;Produit endommagé;Elevé;;3;résolu au second contact
+REC-01172;04/05/2025;CMD-2025-03-00418;C0283;Email;Retard livraison;Critique;N/A;2;à rappeler
+REC-01173;03/12/2025;CMD-2025-04-00320;C0003;Téléphone;Mauvais article;;N/A;4;résolu au second contact
+REC-01174;;CMD-2025-04-00048;C0276;Téléphone;Produit manquant;Elevé;3;1;à rappeler
+REC-01175;20-03-2025;CMD-2025-02-00813;C0254;Email;Produit manquant;Critique;N/A;;
+REC-01176;28-04-2025;CMD-2025-04-00383;C0140;WhatsApp;Facture incorrecte;Elevé;;;à rappeler
+REC-01177;2025-04-19;CMD-2025-03-00528;C0222;Email;Produit manquant;Moyen;5;4;client insatisfait
+REC-01178;02/19/2025;CMD-2025-03-00571;C0298;Email;Qualité produit;Critique;N/A;4;résolu au second contact
+REC-01179;15/01/2025;CMD-2025-04-00653;C0218;WhatsApp;Facture incorrecte;Elevé;;2;client insatisfait
+REC-01180;2025-03-05;CMD-2025-02-00394;C0055;Téléphone;Retard livraison;Faible;;;
+REC-01181;03/19/2025;CMD-2025-01-00502;C0280;Téléphone;Facture incorrecte;Moyen;0;5;résolu au second contact
+REC-01182;01/04/2025;CMD-2025-04-00631;C0242;Email;Facture incorrecte;Moyen;;5;résolu au second contact
+REC-01183;2025-01-14;CMD-2025-01-00604;C0110;WhatsApp;Produit endommagé;Moyen;4;3;client insatisfait
+REC-01184;01/21/2025;CMD-2025-01-00156;C0302;WhatsApp;Qualité produit;Elevé;;5;client insatisfait
+REC-01185;;CMD-2025-02-00447;C0235;Téléphone;Retard livraison;Faible;7;2;à rappeler
+REC-01186;31/02/2025;CMD-2025-03-00050;C0039;Téléphone;Mauvais article;Moyen;0;5;client insatisfait
+REC-01187;2025-04-11;CMD-2025-02-00421;C0082;Agence;Produit manquant;Elevé;N/A;;
+REC-01188;2025-02-24;CMD-2025-04-00138;C0280;Email;Produit endommagé;Elevé;;5;à rappeler
+REC-01189;24/01/2025;CMD-2025-01-00375;C0109;Agence;Mauvais article;Moyen;;;à rappeler
+REC-01190;16-04-2025;CMD-2025-03-00715;C0049;WhatsApp;Produit endommagé;Moyen;9;1;à rappeler
+REC-01191;02/23/2025;CMD-2025-04-00683;C0069;Agence;Qualité produit;Critique;;4;
+REC-01192;2025-03-22;CMD-2025-01-00432;C0023;WhatsApp;Produit manquant;Moyen;N/A;5;résolu au second contact
+REC-01193;13/01/2025;CMD-2025-03-00539;C0043;Email;Produit manquant;;N/A;;à rappeler
+REC-01194;09-03-2025;CMD-2025-02-00416;C0092;Téléphone;Qualité produit;;N/A;5;client insatisfait
+REC-01195;2025-04-08;CMD-2025-03-00251;C0166;Agence;Produit manquant;Critique;2;1;à rappeler
+REC-01196;04/05/2025;CMD-2025-03-00512;C0211;Téléphone;Qualité produit;Moyen;;4;résolu au second contact
+REC-01197;18-02-2025;CMD-2025-04-00017;C0076;Email;Mauvais article;Critique;;2;résolu au second contact
+REC-01198;26/02/2025;CMD-2025-04-00472;C0064;Email;Facture incorrecte;Critique;N/A;2;à rappeler
+REC-01199;02/12/2025;CMD-2025-04-00800;C0159;Téléphone;Facture incorrecte;Faible;2;2;à rappeler
+REC-01200;2025-02-11;CMD-2025-01-00372;C0111;Téléphone;Retard livraison;Moyen;N/A;;client insatisfait
+REC-01201;2025-01-06;CMD-2025-04-00165;C0209;Agence;Facture incorrecte;Critique;N/A;;résolu au second contact
+REC-01202;;CMD-2025-03-00524;C0032;Email;Qualité produit;;N/A;4;
+REC-01203;11/01/2025;CMD-2025-02-00741;C0172;Email;Mauvais article;Moyen;7;2;
+REC-01204;22-04-2025;CMD-2025-01-00807;C0096;WhatsApp;Mauvais article;;;4;client insatisfait
+REC-01205;date inconnue;CMD-2025-01-00005;C0008;Agence;Mauvais article;Critique;;2;résolu au second contact
+REC-01206;2025-13-05;CMD-2025-03-00717;C0026;Agence;Produit endommagé;Faible;N/A;4;résolu au second contact
+REC-01207;11-04-2025;CMD-2025-01-00790;C0043;Téléphone;Retard livraison;;;5;client insatisfait
+REC-01208;2025-03-19;CMD-2025-02-00300;C0121;Téléphone;Produit manquant;Faible;0;1;à rappeler
+REC-01209;01/22/2025;CMD-2025-04-00067;C0198;Email;Retard livraison;Critique;;2;résolu au second contact
+REC-01210;16/01/2025;CMD-2025-03-00084;C0119;Téléphone;Mauvais article;Faible;N/A;5;résolu au second contact
+REC-01211;2025-01-17;CMD-2025-03-00342;C0302;Email;Retard livraison;Critique;6;1;résolu au second contact
+REC-01212;2025-04-12;CMD-2025-02-00051;C0189;Agence;Qualité produit;Critique;4;3;à rappeler
+REC-01213;2025-02-20;CMD-2025-02-00208;C0028;WhatsApp;Retard livraison;Faible;12;5;
+REC-01214;03/12/2025;CMD-2025-02-00584;C0135;Email;Retard livraison;Critique;10;;
+REC-01215;21-03-2025;CMD-2025-01-00136;C0025;WhatsApp;Facture incorrecte;Moyen;N/A;5;
+REC-01216;2025-01-16;CMD-2025-02-00083;C0218;Agence;Facture incorrecte;Elevé;;3;à rappeler
+REC-01217;01/25/2025;CMD-2025-01-00325;C0255;WhatsApp;Mauvais article;Critique;;3;à rappeler
+REC-01218;01/10/2025;CMD-2025-04-00357;C0227;Email;Retard livraison;Critique;;3;résolu au second contact
+REC-01219;2025-04-17;CMD-2025-02-00794;C0226;WhatsApp;Facture incorrecte;Moyen;9;2;à rappeler
+REC-01220;03/22/2025;CMD-2025-02-00842;C0029;Agence;Facture incorrecte;Elevé;;2;à rappeler
+REC-01221;2025-02-07;CMD-2025-03-00121;C0244;Agence;Produit endommagé;;15;4;client insatisfait
+REC-01222;2025-03-20;CMD-2025-01-00221;C0070;Email;Facture incorrecte;Elevé;N/A;4;résolu au second contact
+REC-01223;;CMD-2025-03-00130;C0088;WhatsApp;Mauvais article;;4;5;à rappeler
+REC-01224;04/26/2025;CMD-2025-02-00546;C0256;Agence;Mauvais article;;N/A;;à rappeler
+REC-01225;12/04/2025;CMD-2025-01-00445;C0270;Email;Qualité produit;Faible;N/A;3;résolu au second contact
+REC-01226;2025-01-11;CMD-2025-02-00672;C0162;Email;Produit endommagé;Critique;N/A;4;client insatisfait
+REC-01227;02/01/2025;CMD-2025-01-00718;C0173;Email;Retard livraison;Elevé;;5;client insatisfait
+REC-01228;22/04/2025;CMD-2025-02-00732;C0123;Agence;Retard livraison;Critique;N/A;4;résolu au second contact
+REC-01229;15-01-2025;CMD-2025-04-00027;C0140;Email;Mauvais article;Elevé;;4;résolu au second contact
+REC-01230;09-02-2025;CMD-2025-03-00419;C0148;Téléphone;Produit manquant;Moyen;N/A;2;résolu au second contact
+REC-01231;2025-03-05;CMD-2025-03-00074;C0292;Email;Mauvais article;Elevé;N/A;5;résolu au second contact
+REC-01232;2025-01-08;CMD-2025-04-00750;C0097;Téléphone;Mauvais article;Critique;N/A;5;client insatisfait
+REC-01233;16-02-2025;CMD-2025-04-00813;C0314;Agence;Produit manquant;Faible;N/A;5;à rappeler
+REC-01234;03/19/2025;CMD-2025-02-00353;C0288;Téléphone;Retard livraison;Moyen;7;;à rappeler
+REC-01235;2025-04-23;CMD-2025-03-00190;C0254;Email;Retard livraison;Elevé;;;à rappeler
+REC-01236;14/01/2025;CMD-2025-02-00610;C0270;WhatsApp;Retard livraison;Moyen;;;résolu au second contact
+REC-01237;;CMD-2025-01-00188;C0129;Email;Retard livraison;;2;1;
+REC-01238;2025-01-24;CMD-2025-03-00243;C0177;Agence;Retard livraison;Moyen;12;3;à rappeler
+REC-01239;25/04/2025;CMD-2025-01-00419;C0106;Agence;Produit manquant;Critique;15;3;résolu au second contact
+REC-01240;2025-03-02;CMD-2025-03-00018;C0060;Téléphone;Retard livraison;Critique;;2;client insatisfait
+REC-01241;21-01-2025;CMD-2025-01-00366;C0211;Téléphone;Retard livraison;Elevé;;2;à rappeler
+REC-01242;28/03/2025;CMD-2025-02-00153;C0288;Téléphone;Retard livraison;Critique;;1;
+REC-01243;03/06/2025;CMD-2025-02-00143;C0277;Email;Produit endommagé;;;3;à rappeler
+REC-01244;01/02/2025;CMD-2025-03-00111;C0057;Agence;Mauvais article;Faible;;1;client insatisfait
+REC-01245;16/01/2025;CMD-2025-01-00560;C0164;WhatsApp;Facture incorrecte;Moyen;N/A;;à rappeler
+REC-01246;02/04/2025;CMD-2025-02-00518;C0130;Téléphone;Qualité produit;Elevé;;2;résolu au second contact
+REC-01247;2025-02-03;CMD-2025-04-00838;C0266;Téléphone;Retard livraison;Moyen;N/A;4;client insatisfait
+REC-01248;11-02-2025;CMD-2025-04-00327;C0235;WhatsApp;Qualité produit;;4;;résolu au second contact
+REC-01249;04/14/2025;CMD-2025-04-00074;C0046;Téléphone;Mauvais article;Faible;N/A;1;à rappeler
+REC-01250;16-04-2025;CMD-2025-03-00160;C0053;Téléphone;Facture incorrecte;Moyen;N/A;;
+REC-01251;01/18/2025;CMD-2025-04-00393;C0054;Email;Retard livraison;;10;1;
+REC-01252;2025-02-21;CMD-2025-03-00791;C0062;Téléphone;Facture incorrecte;Elevé;N/A;4;
+REC-01253;19-04-2025;CMD-2025-02-00367;C0175;WhatsApp;Retard livraison;Critique;;;client insatisfait
+REC-01254;02/10/2025;CMD-2025-04-00460;C0266;Email;Facture incorrecte;Critique;;3;client insatisfait
+REC-01255;01/25/2025;CMD-2025-03-00752;C0118;Agence;Produit endommagé;Faible;N/A;4;client insatisfait
+REC-01256;2025-03-24;CMD-2025-04-00287;C0187;Téléphone;Facture incorrecte;Moyen;;3;client insatisfait
+REC-01257;2025-02-10;CMD-2025-04-00684;C0008;Agence;Qualité produit;Critique;7;4;à rappeler
+REC-01258;17/02/2025;CMD-2025-01-00447;C0037;Téléphone;Produit endommagé;Critique;;2;client insatisfait
+REC-01259;09/03/2025;CMD-2025-04-00287;C0124;Email;Qualité produit;Critique;6;3;à rappeler
+REC-01260;05/02/2025;CMD-2025-02-00126;C0171;WhatsApp;Qualité produit;Elevé;N/A;;à rappeler
+REC-01261;2025-04-21;CMD-2025-03-00560;C0066;WhatsApp;Facture incorrecte;Faible;;2;
+REC-01262;01/01/2025;CMD-2025-01-00328;C0015;Téléphone;Mauvais article;Moyen;15;;à rappeler
+REC-01263;06/03/2025;CMD-2025-02-00593;C0311;Email;Qualité produit;Faible;;3;client insatisfait
+REC-01264;14-02-2025;CMD-2025-03-00154;C0010;Email;Retard livraison;Moyen;N/A;2;à rappeler
+REC-01265;;CMD-2025-04-00632;C0261;Téléphone;Qualité produit;Faible;8;1;résolu au second contact
+REC-01266;28-03-2025;CMD-2025-02-00290;C0007;Téléphone;Mauvais article;Critique;;1;résolu au second contact
+REC-01267;14-04-2025;CMD-2025-02-00660;C0091;WhatsApp;Qualité produit;;;3;
+REC-01268;10/02/2025;CMD-2025-04-00091;C0105;WhatsApp;Produit endommagé;;N/A;;résolu au second contact
+REC-01269;24-04-2025;CMD-2025-02-00689;C0128;Agence;Facture incorrecte;Critique;;2;à rappeler
+REC-01270;02/14/2025;CMD-2025-03-00427;C0110;WhatsApp;Qualité produit;;N/A;1;résolu au second contact
+REC-01271;05/04/2025;CMD-2025-01-00340;C0305;WhatsApp;Produit manquant;Moyen;;2;à rappeler
+REC-01272;2025-03-17;CMD-2025-04-00443;C0051;WhatsApp;Mauvais article;Critique;14;3;client insatisfait
+REC-01273;03/12/2025;CMD-2025-04-00836;C0098;Email;Qualité produit;Moyen;;4;
+REC-01274;01-02-2025;CMD-2025-03-00430;C0159;Email;Produit endommagé;Critique;;2;à rappeler
+REC-01275;2025-02-04;CMD-2025-02-00291;C0243;WhatsApp;Retard livraison;Elevé;N/A;;résolu au second contact
+REC-01276;17-02-2025;CMD-2025-04-00568;C0230;Téléphone;Retard livraison;Faible;;2;résolu au second contact
+REC-01277;;CMD-2025-04-00397;C0203;Agence;Facture incorrecte;Critique;3;4;résolu au second contact
+REC-01278;2025-03-28;CMD-2025-04-00225;C0081;Agence;Qualité produit;Faible;N/A;;
+REC-01279;15-04-2025;CMD-2025-04-00203;C0160;Agence;Facture incorrecte;Moyen;N/A;1;client insatisfait
+REC-01280;2025-02-13;CMD-2025-03-00763;C0117;Téléphone;Mauvais article;Elevé;2;5;
+REC-01281;22-02-2025;CMD-2025-02-00474;C0228;Email;Qualité produit;;N/A;2;à rappeler
+REC-01282;22-01-2025;CMD-2025-02-00080;C0089;Agence;Retard livraison;Faible;N/A;;résolu au second contact
+REC-01283;2025-03-22;CMD-2025-04-00312;C0259;Email;Retard livraison;;;4;client insatisfait
+REC-01284;28/01/2025;CMD-2025-04-00291;C0164;Agence;Qualité produit;Elevé;5;5;client insatisfait
+REC-01285;2025-02-02;CMD-2025-01-00807;C0066;Agence;Retard livraison;Moyen;10;1;à rappeler
+REC-01286;01/14/2025;CMD-2025-01-00499;C0268;WhatsApp;Facture incorrecte;;;1;client insatisfait
+REC-01287;21-04-2025;CMD-2025-02-00631;C0182;WhatsApp;Produit endommagé;;;1;
+REC-01288;14-04-2025;CMD-2025-04-00043;C0310;Agence;Qualité produit;;N/A;;à rappeler
+REC-01289;04/17/2025;CMD-2025-03-00476;C0258;Agence;Produit endommagé;Critique;9;;
+REC-01290;03/04/2025;CMD-2025-02-00516;C0222;Agence;Facture incorrecte;Elevé;;1;résolu au second contact
+REC-01291;2025-01-11;CMD-2025-02-00642;C0314;Téléphone;Facture incorrecte;Critique;;;à rappeler
+REC-01292;03/11/2025;CMD-2025-02-00486;C0096;Agence;Mauvais article;Critique;;2;à rappeler
+REC-01293;04/09/2025;CMD-2025-01-00348;C0123;Agence;Qualité produit;;N/A;3;
+REC-01294;2025-01-06;CMD-2025-01-00392;C0130;Agence;Retard livraison;Elevé;N/A;3;à rappeler
+REC-01295;16/01/2025;CMD-2025-02-00047;C0107;WhatsApp;Produit endommagé;;2;4;résolu au second contact
+REC-01296;10/03/2025;CMD-2025-01-00486;C0228;WhatsApp;Facture incorrecte;Moyen;1;5;à rappeler
+REC-01297;04/28/2025;CMD-2025-01-00169;C0065;Téléphone;Produit endommagé;Faible;N/A;5;client insatisfait
+REC-01298;02/02/2025;CMD-2025-01-00541;C0215;Téléphone;Produit manquant;Moyen;;1;client insatisfait
+REC-01299;01/18/2025;CMD-2025-04-00618;C0293;Email;Produit manquant;Faible;;;à rappeler
+REC-01300;;CMD-2025-04-00739;C0288;WhatsApp;Retard livraison;Faible;N/A;3;
+REC-01301;2025-03-23;CMD-2025-04-00596;C0110;Email;Retard livraison;Moyen;;5;résolu au second contact
+REC-01302;01/02/2025;CMD-2025-04-00027;C0049;Agence;Facture incorrecte;Moyen;N/A;5;client insatisfait
+REC-01303;;CMD-2025-03-00395;C0004;Agence;Retard livraison;Elevé;;1;
+REC-01304;02-03-2025;CMD-2025-02-00351;C0058;WhatsApp;Facture incorrecte;Elevé;N/A;;à rappeler
+REC-01305;01/14/2025;CMD-2025-01-00203;C0232;Téléphone;Produit manquant;Critique;N/A;;résolu au second contact
+REC-01306;01/02/2025;CMD-2025-02-00154;C0197;Agence;Mauvais article;Faible;;3;résolu au second contact
+REC-01307;03/10/2025;CMD-2025-03-00039;C0075;Agence;Produit endommagé;Critique;N/A;;à rappeler
+REC-01308;03/09/2025;CMD-2025-02-00707;C0279;Agence;Produit manquant;;3;2;
+REC-01309;26-03-2025;CMD-2025-03-00171;C0236;Téléphone;Produit manquant;Faible;;;client insatisfait
+REC-01310;04/02/2025;CMD-2025-02-00305;C0144;Agence;Qualité produit;Critique;;4;résolu au second contact
+REC-01311;13-02-2025;CMD-2025-01-00340;C0158;WhatsApp;Produit manquant;Elevé;;4;client insatisfait
+REC-01312;12/02/2025;CMD-2025-04-00341;C0078;Téléphone;Qualité produit;Elevé;;2;résolu au second contact
+REC-01313;;CMD-2025-02-00784;C0022;Téléphone;Mauvais article;Critique;;2;résolu au second contact
+REC-01314;09-04-2025;CMD-2025-04-00610;C0101;Agence;Produit manquant;Faible;N/A;3;à rappeler
+REC-01315;25/03/2025;CMD-2025-04-00466;C0187;Téléphone;Produit manquant;Critique;2;3;à rappeler
+REC-01316;20-02-2025;CMD-2025-02-00679;C0086;WhatsApp;Facture incorrecte;Faible;N/A;4;à rappeler
+REC-01317;03/18/2025;CMD-2025-02-00083;C0131;WhatsApp;Retard livraison;;;1;client insatisfait
+REC-01318;20/01/2025;CMD-2025-04-00701;C0278;Email;Retard livraison;;2;5;
+REC-01319;28-03-2025;CMD-2025-01-00592;C0093;Agence;Mauvais article;Elevé;;4;client insatisfait
+REC-01320;28-04-2025;CMD-2025-04-00366;C0022;WhatsApp;Mauvais article;Elevé;N/A;5;résolu au second contact
+REC-01321;02/16/2025;CMD-2025-02-00468;C0263;Agence;Produit manquant;Elevé;;5;client insatisfait
+REC-01322;20/01/2025;CMD-2025-03-00797;C0010;Email;Facture incorrecte;Moyen;;3;à rappeler
+REC-01323;2025-03-26;CMD-2025-03-00130;C0251;Téléphone;Mauvais article;;7;;résolu au second contact
+REC-01324;02/13/2025;CMD-2025-03-00705;C0242;WhatsApp;Produit endommagé;Critique;;1;résolu au second contact
+REC-01325;02/28/2025;CMD-2025-04-00742;C0053;Email;Retard livraison;;N/A;5;à rappeler
+REC-01326;03/26/2025;CMD-2025-03-00546;C0043;WhatsApp;Facture incorrecte;Moyen;15;;à rappeler
+REC-01327;18/02/2025;CMD-2025-03-00429;C0031;Téléphone;Facture incorrecte;Faible;;;
+REC-01328;03/07/2025;CMD-2025-02-00428;C0093;Agence;Qualité produit;Critique;N/A;2;
+REC-01329;21-03-2025;CMD-2025-03-00159;C0082;WhatsApp;Facture incorrecte;Faible;N/A;1;à rappeler
+REC-01330;2025-01-04;CMD-2025-02-00465;C0148;Email;Qualité produit;Moyen;N/A;2;
+REC-01331;25-01-2025;CMD-2025-03-00813;C0262;Email;Mauvais article;Elevé;;4;client insatisfait
+REC-01332;07-04-2025;CMD-2025-01-00179;C0224;Email;Produit endommagé;Critique;;3;client insatisfait
+REC-01333;14-03-2025;CMD-2025-03-00062;C0262;Email;Mauvais article;;;5;client insatisfait
+REC-01334;07/02/2025;CMD-2025-01-00744;C0176;Agence;Facture incorrecte;;3;5;à rappeler
+REC-01335;;CMD-2025-04-00203;C0208;Téléphone;Qualité produit;Faible;N/A;3;résolu au second contact
+REC-01336;;CMD-2025-03-00072;C0173;WhatsApp;Mauvais article;Elevé;N/A;5;client insatisfait
+REC-01337;2025-01-18;CMD-2025-03-00346;C0118;WhatsApp;Mauvais article;Moyen;9;5;à rappeler
+REC-01338;12/03/2025;CMD-2025-03-00051;C0144;Téléphone;Facture incorrecte;;N/A;4;à rappeler
+REC-01339;2025-04-08;CMD-2025-02-00799;C0176;Agence;Mauvais article;Elevé;;2;
+REC-01340;25/02/2025;CMD-2025-03-00321;C0063;Téléphone;Mauvais article;Critique;N/A;2;résolu au second contact
+REC-01341;04/03/2025;CMD-2025-02-00454;C0319;Agence;Produit endommagé;Moyen;5;1;à rappeler
+REC-01342;02/26/2025;CMD-2025-01-00823;C0056;Agence;Produit manquant;Critique;;1;
+REC-01343;26/02/2025;CMD-2025-01-00154;C0159;Agence;Facture incorrecte;;;4;à rappeler
+REC-01344;27/01/2025;CMD-2025-02-00094;C0069;Email;Facture incorrecte;Elevé;5;;résolu au second contact
+REC-01345;;CMD-2025-02-00797;C0134;Agence;Facture incorrecte;Elevé;;2;
+REC-01346;2025-01-15;CMD-2025-02-00541;C0044;WhatsApp;Qualité produit;Faible;N/A;4;
+REC-01347;05/04/2025;CMD-2025-01-00775;C0261;Agence;Produit manquant;Faible;;4;
+REC-01348;2025-13-05;CMD-2025-01-00639;C0046;WhatsApp;Retard livraison;Faible;N/A;5;à rappeler
+REC-01349;03/21/2025;CMD-2025-04-00537;C0242;WhatsApp;Produit endommagé;Moyen;;4;
+REC-01350;04/15/2025;CMD-2025-03-00505;C0014;WhatsApp;Qualité produit;Faible;;2;résolu au second contact
+REC-01351;09-04-2025;CMD-2025-02-00505;C0318;Agence;Qualité produit;;N/A;4;à rappeler
+REC-01352;2025-04-28;CMD-2025-04-00607;C0068;Email;Mauvais article;;;5;
+REC-01353;2025-02-03;CMD-2025-04-00433;C0094;Téléphone;Produit manquant;;2;5;client insatisfait
+REC-01354;03-03-2025;CMD-2025-03-00195;C0086;WhatsApp;Facture incorrecte;Moyen;;;à rappeler
+REC-01355;03-03-2025;CMD-2025-04-00307;C0195;Email;Facture incorrecte;;;;client insatisfait
+REC-01356;06-03-2025;CMD-2025-02-00542;C0116;Email;Produit manquant;Elevé;5;3;à rappeler
+REC-01357;02/02/2025;CMD-2025-03-00295;C0273;WhatsApp;Retard livraison;Elevé;;5;
+REC-01358;07-03-2025;CMD-2025-03-00270;C0308;Email;Mauvais article;;N/A;;client insatisfait
+REC-01359;16-03-2025;CMD-2025-01-00707;C0301;WhatsApp;Retard livraison;Elevé;3;4;à rappeler
+REC-01360;02/23/2025;CMD-2025-01-00576;C0054;Email;Facture incorrecte;;15;;à rappeler
+REC-01361;07/01/2025;CMD-2025-02-00787;C0256;Email;Produit endommagé;Moyen;N/A;;
+REC-01362;24-01-2025;CMD-2025-03-00418;C0256;Téléphone;Retard livraison;;N/A;3;à rappeler
+REC-01363;17/01/2025;CMD-2025-04-00165;C0315;Email;Produit manquant;Moyen;N/A;5;
+REC-01364;03/18/2025;CMD-2025-01-00095;C0203;Agence;Produit endommagé;Moyen;;;à rappeler
+REC-01365;02/07/2025;CMD-2025-02-00764;C0214;Téléphone;Produit endommagé;Moyen;;1;
+REC-01366;03/28/2025;CMD-2025-03-00301;C0193;Agence;Qualité produit;Critique;8;2;résolu au second contact
+REC-01367;2025-04-16;CMD-2025-04-00695;C0292;Email;Qualité produit;Moyen;15;3;
+REC-01368;11-04-2025;CMD-2025-03-00819;C0208;Agence;Produit manquant;Critique;N/A;1;à rappeler
+REC-01369;19/02/2025;CMD-2025-03-00730;C0262;Email;Facture incorrecte;;N/A;;client insatisfait
+REC-01370;2025-03-12;CMD-2025-01-00669;C0103;WhatsApp;Qualité produit;Critique;;1;client insatisfait
+REC-01371;27-01-2025;CMD-2025-03-00672;C0086;WhatsApp;Retard livraison;Elevé;N/A;3;résolu au second contact
+REC-01372;02/19/2025;CMD-2025-04-00089;C0109;Email;Produit manquant;;13;5;client insatisfait
+REC-01373;08-03-2025;CMD-2025-01-00362;C0100;Téléphone;Produit manquant;;;3;
+REC-01374;13/03/2025;CMD-2025-01-00399;C0279;WhatsApp;Qualité produit;Elevé;N/A;4;
+REC-01375;22-03-2025;CMD-2025-04-00133;C0064;Téléphone;Produit manquant;;14;5;à rappeler
+REC-01376;13-03-2025;CMD-2025-01-00175;C0105;Agence;Retard livraison;Elevé;N/A;;résolu au second contact
+REC-01377;01/16/2025;CMD-2025-01-00589;C0115;Email;Qualité produit;;15;3;
+REC-01378;;CMD-2025-01-00648;C0310;Email;Retard livraison;Critique;;;résolu au second contact
+REC-01379;14-03-2025;CMD-2025-04-00290;C0248;Email;Mauvais article;Critique;;2;client insatisfait
+REC-01380;24-04-2025;CMD-2025-01-00200;C0134;WhatsApp;Produit endommagé;Moyen;;;
+REC-01381;20/03/2025;CMD-2025-02-00649;C0156;Email;Produit endommagé;Faible;14;3;résolu au second contact
+REC-01382;2025-04-23;CMD-2025-03-00728;C0313;Agence;Retard livraison;Moyen;2;4;
+REC-01383;25/01/2025;CMD-2025-03-00241;C0166;Agence;Qualité produit;Moyen;8;4;client insatisfait
+REC-01384;01/06/2025;CMD-2025-01-00138;C0078;WhatsApp;Mauvais article;Elevé;;5;à rappeler
+REC-01385;03/14/2025;CMD-2025-02-00429;C0042;Email;Produit manquant;Faible;;2;à rappeler
+REC-01386;;CMD-2025-02-00521;C0252;Téléphone;Produit endommagé;Faible;N/A;5;résolu au second contact
+REC-01387;;CMD-2025-02-00448;C0113;Email;Produit manquant;;N/A;2;
+REC-01388;31/02/2025;CMD-2025-04-00094;C0143;WhatsApp;Retard livraison;Elevé;N/A;2;client insatisfait
+REC-01389;04/03/2025;CMD-2025-02-00025;C0099;Email;Qualité produit;Faible;;1;résolu au second contact
+REC-01390;03/15/2025;CMD-2025-03-00328;C0111;Email;Produit manquant;Critique;N/A;3;client insatisfait
+REC-01391;04/03/2025;CMD-2025-01-00574;C0119;Email;Produit manquant;;N/A;;à rappeler
+REC-01392;18/04/2025;CMD-2025-01-00508;C0176;Téléphone;Retard livraison;;;1;
+REC-01393;04-04-2025;CMD-2025-01-00390;C0229;Email;Produit endommagé;;;2;client insatisfait
+REC-01394;23/04/2025;CMD-2025-01-00207;C0313;Téléphone;Produit endommagé;Faible;N/A;;client insatisfait
+REC-01395;06-01-2025;CMD-2025-02-00839;C0226;Email;Facture incorrecte;Moyen;13;4;
+REC-01396;03/02/2025;CMD-2025-03-00033;C0202;Téléphone;Retard livraison;Critique;8;;à rappeler
+REC-01397;02/14/2025;CMD-2025-01-00749;C0249;Téléphone;Produit manquant;Elevé;2;2;
+REC-01398;23/01/2025;CMD-2025-02-00282;C0122;Agence;Produit manquant;;;;à rappeler
+REC-01399;06-04-2025;CMD-2025-02-00299;C0253;Email;Qualité produit;Faible;N/A;1;client insatisfait
+REC-01400;;CMD-2025-03-00576;C0299;WhatsApp;Qualité produit;Critique;13;4;client insatisfait
+REC-01401;;CMD-2025-03-00456;C0131;WhatsApp;Qualité produit;Moyen;12;1;client insatisfait
+REC-01402;05-01-2025;CMD-2025-01-00161;C0050;Téléphone;Retard livraison;Elevé;N/A;3;résolu au second contact
+REC-01403;04/19/2025;CMD-2025-02-00005;C0253;Téléphone;Qualité produit;Moyen;10;4;résolu au second contact
+REC-01404;04/06/2025;CMD-2025-04-00154;C0192;Téléphone;Produit manquant;Critique;;4;à rappeler
+REC-01405;28/03/2025;CMD-2025-01-00243;C0121;Email;Mauvais article;Moyen;8;;à rappeler
+REC-01406;02/12/2025;CMD-2025-03-00065;C0284;Agence;Produit manquant;Elevé;1;3;
+REC-01407;12-03-2025;CMD-2025-04-00111;C0179;Agence;Facture incorrecte;Faible;;3;résolu au second contact
+REC-01408;19-03-2025;CMD-2025-02-00632;C0101;Email;Mauvais article;Faible;;5;
+REC-01409;01/06/2025;CMD-2025-01-00042;C0167;Téléphone;Qualité produit;Elevé;;3;résolu au second contact
+REC-01410;03/28/2025;CMD-2025-03-00158;C0298;Agence;Mauvais article;Critique;N/A;2;client insatisfait
+REC-01411;2025-02-02;CMD-2025-02-00226;C0320;WhatsApp;Produit endommagé;Moyen;N/A;2;client insatisfait
+REC-01412;01/06/2025;CMD-2025-02-00218;C0048;Agence;Produit manquant;Critique;14;4;résolu au second contact
+REC-01413;2025-02-12;CMD-2025-01-00072;C0251;WhatsApp;Mauvais article;Faible;;5;
+REC-01414;09/02/2025;CMD-2025-02-00260;C0286;Téléphone;Facture incorrecte;;7;4;résolu au second contact
+REC-01415;06-02-2025;CMD-2025-01-00628;C0224;Téléphone;Mauvais article;Moyen;N/A;5;
+REC-01416;23/04/2025;CMD-2025-02-00424;C0099;Email;Facture incorrecte;Moyen;4;3;client insatisfait
+REC-01417;2025-01-14;CMD-2025-02-00567;C0065;WhatsApp;Retard livraison;Critique;N/A;4;à rappeler
+REC-01418;08-01-2025;CMD-2025-04-00850;C0128;Téléphone;Qualité produit;Elevé;10;5;à rappeler
+REC-01419;02/03/2025;CMD-2025-04-00697;C0092;Agence;Produit manquant;Moyen;10;2;à rappeler
+REC-01420;03/01/2025;CMD-2025-01-00304;C0270;WhatsApp;Mauvais article;;;;résolu au second contact
+REC-01421;20/02/2025;CMD-2025-01-00683;C0169;Agence;Produit manquant;Critique;4;;résolu au second contact
+REC-01422;06-04-2025;CMD-2025-04-00764;C0163;WhatsApp;Facture incorrecte;Elevé;;;client insatisfait
+REC-01423;2025-01-13;CMD-2025-04-00453;C0157;Téléphone;Qualité produit;Critique;7;4;à rappeler
+REC-01424;20-03-2025;CMD-2025-01-00787;C0031;WhatsApp;Produit endommagé;Moyen;;2;résolu au second contact
+REC-01425;15/03/2025;CMD-2025-02-00506;C0252;Téléphone;Qualité produit;Elevé;N/A;;à rappeler
+REC-01426;22-02-2025;CMD-2025-04-00469;C0042;WhatsApp;Mauvais article;Moyen;14;2;
+REC-01427;03/01/2025;CMD-2025-01-00297;C0051;Email;Mauvais article;;10;4;résolu au second contact
+REC-01428;2025-01-14;CMD-2025-01-00190;C0280;WhatsApp;Facture incorrecte;Moyen;N/A;2;à rappeler
+REC-01429;01/12/2025;CMD-2025-02-00392;C0065;Email;Produit manquant;;3;5;à rappeler
+REC-01430;01/27/2025;CMD-2025-04-00745;C0291;Téléphone;Produit manquant;Elevé;5;;résolu au second contact
+REC-01431;20/03/2025;CMD-2025-01-00011;C0229;WhatsApp;Produit endommagé;Moyen;;;
+REC-01432;27-01-2025;CMD-2025-01-00303;C0284;WhatsApp;Mauvais article;Elevé;N/A;4;à rappeler
+REC-01433;2025-01-17;CMD-2025-01-00207;C0211;Email;Produit endommagé;Critique;10;2;résolu au second contact
+REC-01434;03/24/2025;CMD-2025-04-00154;C0212;Email;Retard livraison;;0;1;client insatisfait
+REC-01435;02/16/2025;CMD-2025-02-00101;C0250;Agence;Qualité produit;Faible;;5;à rappeler
+REC-01436;18/02/2025;CMD-2025-03-00531;C0174;Agence;Produit endommagé;Elevé;6;3;
+REC-01437;03/24/2025;CMD-2025-01-00724;C0171;Agence;Produit endommagé;Elevé;;3;
+REC-01438;2025-01-26;CMD-2025-02-00394;C0075;Agence;Mauvais article;Elevé;N/A;2;client insatisfait
+REC-01439;2025-03-27;CMD-2025-04-00333;C0133;Agence;Produit manquant;;;4;client insatisfait
+REC-01440;;CMD-2025-02-00658;C0292;Téléphone;Mauvais article;Elevé;;2;à rappeler
+REC-01441;2025-13-05;CMD-2025-04-00688;C0239;Téléphone;Produit manquant;Moyen;N/A;2;client insatisfait
+REC-01442;03/24/2025;CMD-2025-01-00668;C0167;Agence;Facture incorrecte;Moyen;10;3;
+REC-01443;21-02-2025;CMD-2025-03-00700;C0285;Agence;Facture incorrecte;Critique;;4;
+REC-01444;2025-04-13;CMD-2025-01-00547;C0262;Agence;Produit manquant;Elevé;9;;
+REC-01445;07-02-2025;CMD-2025-01-00562;C0083;WhatsApp;Facture incorrecte;Moyen;;1;
+REC-01446;2025-03-24;CMD-2025-01-00724;C0153;Email;Qualité produit;Faible;;5;
+REC-01447;01/12/2025;CMD-2025-04-00139;C0273;WhatsApp;Produit manquant;Elevé;N/A;1;client insatisfait
+REC-01448;04/05/2025;CMD-2025-01-00712;C0113;Téléphone;Facture incorrecte;;8;1;
+REC-01449;08/04/2025;CMD-2025-04-00349;C0020;WhatsApp;Facture incorrecte;Elevé;N/A;5;
+REC-01450;2025-04-15;CMD-2025-03-00539;C0318;Agence;Facture incorrecte;Critique;;1;
+REC-01451;01/15/2025;CMD-2025-01-00400;C0199;Téléphone;Facture incorrecte;Faible;;1;client insatisfait
+REC-01452;2025-02-23;CMD-2025-04-00203;C0310;Téléphone;Facture incorrecte;Faible;;4;client insatisfait
+REC-01453;2025-03-20;CMD-2025-02-00058;C0294;WhatsApp;Mauvais article;Faible;8;2;
+REC-01454;2025-04-11;CMD-2025-01-00653;C0211;Agence;Mauvais article;Moyen;N/A;3;à rappeler
+REC-01455;;CMD-2025-03-00044;C0225;Téléphone;Facture incorrecte;Faible;N/A;3;résolu au second contact
+REC-01456;02-04-2025;CMD-2025-01-00008;C0250;Agence;Produit endommagé;Moyen;;4;résolu au second contact
+REC-01457;02/28/2025;CMD-2025-01-00059;C0276;Email;Produit manquant;Faible;;3;résolu au second contact
+REC-01458;02/20/2025;CMD-2025-01-00444;C0157;Email;Produit endommagé;Moyen;;4;résolu au second contact
+REC-01459;2025-03-26;CMD-2025-04-00397;C0072;Email;Produit manquant;Critique;;;résolu au second contact
+REC-01460;19-04-2025;CMD-2025-01-00518;C0079;Téléphone;Produit endommagé;Faible;N/A;1;client insatisfait
+REC-01461;2025-01-18;CMD-2025-04-00321;C0246;Téléphone;Produit manquant;Moyen;N/A;3;à rappeler
+REC-01462;20/01/2025;CMD-2025-04-00375;C0020;Agence;Mauvais article;Elevé;N/A;4;client insatisfait
+REC-01463;01/22/2025;CMD-2025-03-00154;C0307;WhatsApp;Produit endommagé;Moyen;;2;
+REC-01464;09-01-2025;CMD-2025-03-00090;C0311;Téléphone;Mauvais article;Faible;;2;résolu au second contact
+REC-01465;04/09/2025;CMD-2025-01-00202;C0106;Téléphone;Retard livraison;Critique;N/A;4;à rappeler
+REC-01466;01/03/2025;CMD-2025-04-00296;C0017;WhatsApp;Qualité produit;Critique;;1;
+REC-01467;2025-02-27;CMD-2025-01-00196;C0225;WhatsApp;Produit manquant;Elevé;N/A;2;client insatisfait
+REC-01468;21-01-2025;CMD-2025-01-00317;C0214;Agence;Facture incorrecte;Critique;5;3;à rappeler
+REC-01469;;CMD-2025-02-00734;C0048;Téléphone;Facture incorrecte;Faible;;4;client insatisfait
+REC-01470;date inconnue;CMD-2025-03-00350;C0098;Téléphone;Facture incorrecte;Faible;2;;client insatisfait
+REC-01471;17/03/2025;CMD-2025-04-00652;C0171;Téléphone;Facture incorrecte;;1;2;à rappeler
+REC-01472;05-03-2025;CMD-2025-03-00073;C0191;Agence;Produit endommagé;Faible;8;3;à rappeler
+REC-01473;26-02-2025;CMD-2025-02-00770;C0094;Agence;Qualité produit;Moyen;10;4;résolu au second contact
+REC-01474;07/03/2025;CMD-2025-04-00397;C0257;Agence;Retard livraison;Faible;;3;à rappeler
+REC-01475;04/02/2025;CMD-2025-01-00445;C0289;WhatsApp;Facture incorrecte;Faible;N/A;;
+REC-01476;2025-03-02;CMD-2025-02-00746;C0149;Téléphone;Produit endommagé;Faible;N/A;2;à rappeler
+REC-01477;17/01/2025;CMD-2025-03-00173;C0110;WhatsApp;Produit manquant;Critique;9;5;
+REC-01478;;CMD-2025-02-00429;C0032;Téléphone;Retard livraison;;15;1;
+REC-01479;26-01-2025;CMD-2025-04-00526;C0085;Téléphone;Facture incorrecte;;1;2;
+REC-01480;2025-02-20;CMD-2025-02-00389;C0046;Email;Retard livraison;Critique;8;1;à rappeler
+REC-01481;02/17/2025;CMD-2025-02-00179;C0069;WhatsApp;Retard livraison;;11;5;résolu au second contact
+REC-01482;2025-02-01;CMD-2025-04-00830;C0241;Téléphone;Produit manquant;Elevé;3;;client insatisfait
+REC-01483;10-01-2025;CMD-2025-04-00468;C0188;Téléphone;Qualité produit;Faible;;;résolu au second contact
+REC-01484;16/01/2025;CMD-2025-01-00389;C0143;Agence;Produit manquant;Faible;;3;résolu au second contact
+REC-01485;19/04/2025;CMD-2025-02-00323;C0002;Téléphone;Mauvais article;Moyen;N/A;4;client insatisfait
+REC-01486;02-01-2025;CMD-2025-01-00555;C0181;Email;Retard livraison;Moyen;N/A;2;
+REC-01487;09/04/2025;CMD-2025-01-00717;C0258;WhatsApp;Facture incorrecte;;;3;client insatisfait
+REC-01488;26/03/2025;CMD-2025-03-00444;C0262;WhatsApp;Mauvais article;Elevé;N/A;;résolu au second contact
+REC-01489;10-03-2025;CMD-2025-03-00774;C0273;Téléphone;Retard livraison;Faible;;5;résolu au second contact
+REC-01490;17/01/2025;CMD-2025-04-00803;C0198;Agence;Qualité produit;Critique;N/A;2;à rappeler
+REC-01491;01/13/2025;CMD-2025-03-00746;C0006;Agence;Produit endommagé;Moyen;;2;à rappeler
+REC-01492;25/04/2025;CMD-2025-02-00722;C0200;Agence;Qualité produit;;;;
+REC-01493;2025-01-01;CMD-2025-02-00524;C0005;Agence;Facture incorrecte;Faible;15;5;résolu au second contact
+REC-01494;23-03-2025;CMD-2025-04-00194;C0283;Email;Qualité produit;Faible;;2;résolu au second contact
+REC-01495;25/03/2025;CMD-2025-04-00504;C0138;Email;Produit endommagé;Critique;4;5;
+REC-01496;02/10/2025;CMD-2025-04-00237;C0043;Agence;Produit endommagé;Elevé;N/A;5;à rappeler
+REC-01497;2025-04-13;CMD-2025-01-00351;C0233;Téléphone;Retard livraison;;N/A;;
+REC-01498;31/02/2025;CMD-2025-01-00199;C0095;Agence;Mauvais article;Elevé;6;1;à rappeler
+REC-01499;06-02-2025;CMD-2025-03-00157;C0010;Agence;Produit endommagé;Faible;N/A;1;client insatisfait
+REC-01500;03/10/2025;CMD-2025-02-00429;C0146;Email;Mauvais article;Moyen;1;2;résolu au second contact
+REC-01501;21-01-2025;CMD-2025-01-00325;C0303;WhatsApp;Facture incorrecte;Elevé;;;à rappeler
+REC-01502;2025-01-25;CMD-2025-02-00003;C0271;Email;Produit endommagé;Moyen;N/A;5;à rappeler
+REC-01503;2025-04-25;CMD-2025-02-00313;C0199;Téléphone;Mauvais article;Moyen;N/A;5;à rappeler
+REC-01504;20-03-2025;CMD-2025-04-00744;C0276;Agence;Qualité produit;Faible;;1;résolu au second contact
+REC-01505;18/02/2025;CMD-2025-03-00673;C0226;WhatsApp;Produit manquant;Faible;;4;
+REC-01506;17/03/2025;CMD-2025-01-00093;C0244;WhatsApp;Mauvais article;Elevé;13;4;à rappeler
+REC-01507;02/27/2025;CMD-2025-03-00685;C0206;Agence;Qualité produit;Elevé;N/A;2;résolu au second contact
+REC-01508;2025-01-22;CMD-2025-04-00092;C0177;Agence;Mauvais article;Elevé;;1;à rappeler
+REC-01509;12/04/2025;CMD-2025-01-00209;C0051;Téléphone;Produit endommagé;Critique;13;;à rappeler
+REC-01510;02/18/2025;CMD-2025-02-00616;C0009;Téléphone;Qualité produit;;1;5;client insatisfait
+REC-01511;2025-03-10;CMD-2025-04-00116;C0178;Agence;Produit manquant;Moyen;;1;résolu au second contact
+REC-01512;2025-04-18;CMD-2025-04-00520;C0229;Email;Qualité produit;Elevé;;2;client insatisfait
+REC-01513;2025-02-08;CMD-2025-02-00665;C0191;Agence;Qualité produit;Faible;7;2;
+REC-01514;2025-01-12;CMD-2025-03-00453;C0189;Email;Produit endommagé;Critique;;3;client insatisfait
+REC-01515;2025-03-10;CMD-2025-04-00253;C0259;Téléphone;Retard livraison;Elevé;;;
+REC-01516;01/10/2025;CMD-2025-01-00507;C0184;Agence;Produit manquant;Elevé;8;;client insatisfait
+REC-01517;01/03/2025;CMD-2025-02-00198;C0123;Agence;Mauvais article;Moyen;5;4;
+REC-01518;2025-04-24;CMD-2025-01-00209;C0185;WhatsApp;Facture incorrecte;Critique;N/A;;à rappeler
+REC-01519;03/21/2025;CMD-2025-03-00076;C0225;Email;Produit endommagé;;N/A;;
+REC-01520;09-01-2025;CMD-2025-04-00283;C0033;Agence;Qualité produit;;;4;résolu au second contact
+REC-01521;01/16/2025;CMD-2025-03-00039;C0225;Agence;Facture incorrecte;;N/A;3;à rappeler
+REC-01522;2025-04-24;CMD-2025-01-00795;C0118;Email;Produit endommagé;Faible;5;5;
+REC-01523;03/24/2025;CMD-2025-02-00680;C0299;Agence;Retard livraison;Faible;9;1;
+REC-01524;02/15/2025;CMD-2025-02-00041;C0018;Téléphone;Produit endommagé;;N/A;4;client insatisfait
+REC-01525;17-02-2025;CMD-2025-01-00497;C0292;Téléphone;Produit endommagé;Faible;N/A;1;résolu au second contact
+REC-01526;2025-02-01;CMD-2025-01-00196;C0282;WhatsApp;Qualité produit;Critique;3;1;à rappeler
+REC-01527;2025-01-27;CMD-2025-02-00810;C0310;Agence;Produit manquant;Faible;3;1;à rappeler
+REC-01528;;CMD-2025-02-00540;C0002;Téléphone;Produit endommagé;;N/A;4;à rappeler
+REC-01529;04/25/2025;CMD-2025-03-00160;C0117;Téléphone;Retard livraison;Moyen;;;
+REC-01530;02/17/2025;CMD-2025-04-00135;C0057;Téléphone;Qualité produit;Faible;;4;client insatisfait
+REC-01531;2025-02-19;CMD-2025-02-00460;C0180;Téléphone;Produit endommagé;Elevé;;3;à rappeler
+REC-01532;04/26/2025;CMD-2025-03-00336;C0083;Email;Produit manquant;Critique;9;5;
+REC-01533;02/26/2025;CMD-2025-04-00736;C0020;WhatsApp;Produit manquant;Elevé;N/A;3;résolu au second contact
+REC-01534;21/03/2025;CMD-2025-04-00410;C0276;Téléphone;Produit manquant;;;2;à rappeler
+REC-01535;06-03-2025;CMD-2025-01-00119;C0244;WhatsApp;Mauvais article;Faible;;3;résolu au second contact
+REC-01536;2025-04-04;CMD-2025-02-00676;C0258;Agence;Facture incorrecte;Elevé;;;à rappeler
+REC-01537;04/25/2025;CMD-2025-01-00228;C0112;WhatsApp;Retard livraison;;3;1;
+REC-01538;2025-03-24;CMD-2025-01-00026;C0300;WhatsApp;Produit manquant;;N/A;2;résolu au second contact
+REC-01539;28/04/2025;CMD-2025-02-00195;C0189;Email;Produit endommagé;;;;client insatisfait
+REC-01540;01/09/2025;CMD-2025-01-00328;C0250;Email;Facture incorrecte;;12;2;résolu au second contact
+REC-01541;04/13/2025;CMD-2025-03-00196;C0080;Email;Facture incorrecte;Elevé;N/A;5;client insatisfait
+REC-01542;05/02/2025;CMD-2025-04-00769;C0058;Téléphone;Mauvais article;;0;1;
+REC-01543;2025-02-21;CMD-2025-04-00103;C0185;WhatsApp;Qualité produit;Elevé;13;1;client insatisfait
+REC-01544;2025-04-23;CMD-2025-04-00754;C0187;WhatsApp;Produit endommagé;Elevé;5;4;
+REC-01545;;CMD-2025-04-00780;C0179;Téléphone;Mauvais article;Moyen;N/A;2;
+REC-01546;2025-03-05;CMD-2025-02-00619;C0204;Téléphone;Produit endommagé;Moyen;;4;
+REC-01547;04/01/2025;CMD-2025-02-00362;C0039;Téléphone;Mauvais article;Faible;;2;
+REC-01548;02/15/2025;CMD-2025-02-00656;C0205;Agence;Qualité produit;;;;résolu au second contact
+REC-01549;28/01/2025;CMD-2025-01-00708;C0319;Agence;Mauvais article;;N/A;;client insatisfait
+REC-01550;07-02-2025;CMD-2025-03-00658;C0319;Téléphone;Produit endommagé;Critique;;;
+REC-01551;03/19/2025;CMD-2025-04-00560;C0273;WhatsApp;Retard livraison;Faible;;4;client insatisfait
+REC-01552;15/03/2025;CMD-2025-04-00116;C0299;Email;Produit manquant;;6;;à rappeler
+REC-01553;03/27/2025;CMD-2025-02-00742;C0119;WhatsApp;Produit endommagé;Faible;;5;client insatisfait
+REC-01554;16-03-2025;CMD-2025-02-00666;C0150;Email;Retard livraison;Faible;;4;résolu au second contact
+REC-01555;02/10/2025;CMD-2025-02-00235;C0035;Agence;Facture incorrecte;Moyen;N/A;1;à rappeler
+REC-01556;22-01-2025;CMD-2025-02-00405;C0074;Email;Produit manquant;Elevé;;1;
+REC-01557;2025-02-10;CMD-2025-01-00649;C0071;Agence;Produit endommagé;Moyen;;1;à rappeler
+REC-01558;27/04/2025;CMD-2025-02-00174;C0005;Téléphone;Qualité produit;Faible;;1;client insatisfait
+REC-01559;15/04/2025;CMD-2025-01-00588;C0302;Email;Mauvais article;Moyen;5;2;
+REC-01560;04/03/2025;CMD-2025-01-00089;C0071;Agence;Produit endommagé;;;2;client insatisfait
+REC-01561;02/14/2025;CMD-2025-03-00079;C0065;WhatsApp;Facture incorrecte;;N/A;2;
+REC-01562;02/01/2025;CMD-2025-03-00490;C0213;Email;Qualité produit;Critique;4;1;à rappeler
+REC-01563;2025-01-03;CMD-2025-02-00030;C0242;Email;Mauvais article;Elevé;;;à rappeler
+REC-01564;2025-01-24;CMD-2025-04-00070;C0164;Téléphone;Produit manquant;;0;5;à rappeler
+REC-01565;15/02/2025;CMD-2025-04-00606;C0162;Téléphone;Qualité produit;Elevé;N/A;5;
+REC-01566;2025-03-04;CMD-2025-03-00175;C0158;Email;Facture incorrecte;;;2;à rappeler
+REC-01567;2025-03-08;CMD-2025-02-00220;C0313;Agence;Facture incorrecte;Faible;;4;résolu au second contact
+REC-01568;11/02/2025;CMD-2025-03-00409;C0008;Email;Retard livraison;Elevé;N/A;1;client insatisfait
+REC-01569;03/25/2025;CMD-2025-03-00366;C0315;Email;Qualité produit;;6;4;
+REC-01570;28-02-2025;CMD-2025-03-00470;C0249;Téléphone;Retard livraison;Faible;;;résolu au second contact
+REC-01571;2025-04-12;CMD-2025-04-00315;C0095;Agence;Produit endommagé;Elevé;;4;résolu au second contact
+REC-01572;2025-03-01;CMD-2025-03-00602;C0255;Email;Qualité produit;Moyen;3;2;résolu au second contact
+REC-01573;01/04/2025;CMD-2025-03-00016;C0314;WhatsApp;Retard livraison;Moyen;;4;à rappeler
+REC-01574;2025-02-09;CMD-2025-04-00158;C0142;Agence;Produit manquant;;;2;client insatisfait
+REC-01575;26-04-2025;CMD-2025-01-00010;C0213;Email;Facture incorrecte;Faible;N/A;2;à rappeler
+REC-01576;01/11/2025;CMD-2025-02-00613;C0231;Agence;Facture incorrecte;Faible;N/A;;résolu au second contact
+REC-01577;2025-03-25;CMD-2025-04-00782;C0102;Téléphone;Mauvais article;Moyen;N/A;2;client insatisfait
+REC-01578;01/19/2025;CMD-2025-01-00122;C0081;Agence;Mauvais article;Critique;;4;
+REC-01579;01/16/2025;CMD-2025-01-00271;C0149;WhatsApp;Produit endommagé;Elevé;1;5;résolu au second contact
+REC-01580;2025-02-10;CMD-2025-04-00299;C0015;Agence;Retard livraison;Moyen;11;2;client insatisfait
+REC-01581;15-01-2025;CMD-2025-03-00374;C0149;Téléphone;Facture incorrecte;Elevé;13;4;
+REC-01582;04/05/2025;CMD-2025-01-00133;C0210;Agence;Retard livraison;Critique;0;;à rappeler
+REC-01583;01/14/2025;CMD-2025-02-00216;C0254;Agence;Mauvais article;Elevé;;1;
+REC-01584;24/01/2025;CMD-2025-03-00574;C0197;WhatsApp;Produit manquant;;7;2;client insatisfait
+REC-01585;22/04/2025;CMD-2025-01-00840;C0031;Email;Qualité produit;Moyen;14;3;résolu au second contact
+REC-01586;2025-03-01;CMD-2025-03-00542;C0008;WhatsApp;Retard livraison;Faible;;1;
+REC-01587;26/04/2025;CMD-2025-03-00652;C0012;WhatsApp;Retard livraison;Elevé;;2;
+REC-01588;08/04/2025;CMD-2025-03-00842;C0246;Téléphone;Produit endommagé;;N/A;3;résolu au second contact
+REC-01589;21/03/2025;CMD-2025-02-00182;C0247;Téléphone;Qualité produit;;8;2;à rappeler
+REC-01590;2025-01-09;CMD-2025-01-00205;C0161;WhatsApp;Qualité produit;;N/A;3;à rappeler
+REC-01591;02/08/2025;CMD-2025-04-00659;C0112;Agence;Produit endommagé;Moyen;10;3;à rappeler
+REC-01592;2025-04-22;CMD-2025-01-00308;C0052;Téléphone;Produit manquant;Faible;;3;
+REC-01593;09/01/2025;CMD-2025-03-00785;C0152;Agence;Mauvais article;Elevé;11;5;client insatisfait
+REC-01594;2025-03-05;CMD-2025-03-00221;C0161;WhatsApp;Qualité produit;Elevé;3;4;
+REC-01595;03/19/2025;CMD-2025-02-00272;C0209;Agence;Produit manquant;Critique;12;2;client insatisfait
+REC-01596;21/02/2025;CMD-2025-03-00567;C0249;Email;Facture incorrecte;Critique;;1;à rappeler
+REC-01597;2025-02-15;CMD-2025-01-00357;C0228;Téléphone;Produit endommagé;Moyen;6;3;client insatisfait
+REC-01598;06-02-2025;CMD-2025-03-00501;C0021;WhatsApp;Produit endommagé;;6;1;à rappeler
+REC-01599;04/20/2025;CMD-2025-01-00086;C0308;WhatsApp;Facture incorrecte;Moyen;0;2;à rappeler
+REC-01600;15/03/2025;CMD-2025-02-00776;C0148;Email;Facture incorrecte;;N/A;;à rappeler

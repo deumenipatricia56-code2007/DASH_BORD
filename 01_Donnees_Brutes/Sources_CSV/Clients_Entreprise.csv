@@ -1,0 +1,321 @@
+﻿Code_Client;Nom_Client;Segment;Region;Ville;Telephone;Email;Date_Creation_Client
+C0001;FUTUR SERVICES ETS;Administration;Extrême-Nord;Maroua;+237 623430087;contactc0001@exemple.cm;18/07/2023
+C0002;NOVA TRADING ETS;Détaillant;Littoral;Douala;invalide;contactc0002@exemple.cm;2023-05-01
+C0003;UNITY BUSINESS Boutique;;Est;Bertoua;invalide;contactc0003@exemple.cm;2023-09-22
+C0004;AFRI TRADING GIC;Détaillant;Sud;Kribi;+237 625348669;contactc0004@exemple.cm;13-11-2023
+C0005;PREMIUM TRADING GIC;Grossiste;Centre;Obala;612919981;contactc0005@exemple.cm;11-09-2023
+C0006;UNITY MARKET SA;Grossiste;Extrême-Nord;Maroua;+237 607647173;contactc0006@exemple.cm;10/07/2023
+C0007;PREMIUM BUSINESS Cabinet;Grossiste;  sud ;Ebolowa;+237 612104476;contactc0007@exemple.cm;27-10-2023
+C0008;PREMIUM TRADING SARL;Détaillant;Ouest;  mbouda ;613562754;contactc0008@exemple.cm;05/22/2023
+C0009;NOVA BUSINESS SA;Détaillant;NORD;Garoua;;contactc0009@exemple.cm;04/10/2023
+C0010;FUTUR SERVICES SA;;Littoral;Nkongsamba;;contactc0010@exemple.cm;2023-02-24
+C0011;GLOBAL SERVICES SA;Détaillant;Centre;Mbalmayo;;contactc0011@exemple.cm;25/07/2023
+C0012;FUTUR SERVICES SARL;Détaillant;Nord;Garoua;+237 632600342;contactc0012@exemple.cm;2023-11-28
+C0013;FUTUR BUSINESS Cabinet;;Ouest;Bafoussam;687033736;contactc0013@exemple.cm;11-07-2023
+C0014;UNITY MARKET GIC;;Ouest;Dschang;644036841;contactc0014@exemple.cm;2023-04-10
+C0015;MBOA SHOP Boutique;;Nord;Guider;invalide;contactc0015@exemple.cm;13-07-2023
+C0016;GLOBAL SERVICES ETS;Entreprise;Sud;Ebolowa;invalide;contactc0016@exemple.cm;2023-12-02
+C0017;GLOBAL BUSINESS GIC;;Extrême-Nord;  maroua ;invalide;contactc0017@exemple.cm;17-11-2023
+C0018;AFRI MARKET SARL;;Nord;Garoua;686827609;contactc0018@exemple.cm;17/10/2023
+C0019;CAM BUSINESS SA;Détaillant;Centre;Yaounde;677150273;contactc0019@exemple.cm;06-03-2023
+C0020;FUTUR MARKET Cabinet;Entreprise;Nord;  guider ;invalide;contactc0020@exemple.cm;09/10/2023
+C0021;FUTUR MARKET GIC;;Ouest;Mbouda;+237 676265076;contactc0021@exemple.cm;2025-13-05
+C0022;CAM SERVICES ETS;Entreprise;Sud;Kribi;+237 654541491;contactc0022@exemple.cm;01-05-2023
+C0023;UNITY SHOP Boutique;;Est;ABONG-MBANG;;contactc0023@exemple.cm;2023-03-28
+C0024;CAM SERVICES Cabinet;Grossiste;Littoral;Nkongsamba;+237 639900081;contactc0024@exemple.cm;12/20/2023
+C0025;GLOBAL MARKET SARL;Détaillant;Est;Abong-Mbang;+237 642921759;contactc0025@exemple.cm;17-03-2023
+C0026;UNITY MARKET ETS;Détaillant;Nord;Guider;invalide;contactc0026@exemple.cm;23-06-2023
+C0027;CAM SHOP ETS;Détaillant;Sud-Ouest;Limbe;invalide;contactc0027@exemple.cm;2023-01-02
+C0028;AFRI SERVICES Cabinet;Entreprise;Centre;Yaounde;invalide;contactc0028@exemple.cm;2023-11-15
+C0029;FUTUR SHOP Boutique;Entreprise;Nord;Garoua;;contactc0029@exemple.cm;12/04/2023
+C0030;NOVA SHOP SARL;Détaillant;Nord;Guider;invalide;contactc0030@exemple.cm;2023-09-23
+C0031;FUTUR DISTRIBUTION SA;Détaillant;  littoral ;Edea;invalide;contactc0031@exemple.cm;08/11/2023
+C0032;GLOBAL DISTRIBUTION ETS;Grossiste;  est ;Abong-Mbang;invalide;contactc0032@exemple.cm;27-04-2023
+C0033;AFRI TRADING GIC;Grossiste;Nord;Garoua;invalide;contactc0033@exemple.cm;05-06-2023
+C0034;FUTUR BUSINESS SARL;Grossiste;Extrême-Nord;Maroua;679453431;contactc0034@exemple.cm;2023-04-01
+C0035;CAM MARKET GIC;Grossiste;Ouest;Bafoussam;+237 675135924;contactc0035@exemple.cm;06/19/2023
+C0036;GLOBAL SHOP SARL;;Centre;Obala;+237 694879655;contactc0036@exemple.cm;20/04/2023
+C0037;AFRI BUSINESS ETS;Grossiste;Centre;Obala;invalide;contactc0037@exemple.cm;04/17/2023
+C0038;MBOA DISTRIBUTION Cabinet;Administration;Centre;Mbalmayo;;contactc0038@exemple.cm;2023-05-02
+C0039;PREMIUM SHOP ETS;Administration;  nord ;Guider;+237 685567395;contactc0039@exemple.cm;04/25/2023
+C0040;PREMIUM SHOP Cabinet;Détaillant;Ouest;  mbouda ;;contactc0040@exemple.cm;2023-01-26
+C0041;FUTUR BUSINESS SARL;Grossiste;Extrême-Nord;Maroua;+237 639247652;contactc0041@exemple.cm;2023-06-08
+C0042;GLOBAL BUSINESS GIC;Grossiste;  centre ;YAOUNDE;648825936;contactc0042@exemple.cm;2025-13-05
+C0043;CAM MARKET SA;Détaillant;Sud-Ouest;Buea;invalide;contactc0043@exemple.cm;2023-03-17
+C0044;FUTUR BUSINESS ETS;Administration;Extrême-Nord;Kousseri;+237 623232167;contactc0044@exemple.cm;01-11-2023
+C0045;AFRI TRADING Cabinet;Entreprise;Sud-Ouest;Kumba;invalide;contactc0045@exemple.cm;06/17/2023
+C0046;NOVA DISTRIBUTION SARL;Grossiste;Sud-Ouest;Kumba;+237 656628307;contactc0046@exemple.cm;2023-07-03
+C0047;NOVA DISTRIBUTION Cabinet;;Centre;Yaounde;;contactc0047@exemple.cm;08-10-2023
+C0048;MBOA MARKET ETS;Grossiste;Sud-Ouest;Kumba;+237 690344672;contactc0048@exemple.cm;2023-02-16
+C0049;PREMIUM SERVICES Boutique;;Sud-Ouest;Kumba;+237 658698448;contactc0049@exemple.cm;19-10-2023
+C0050;PREMIUM SERVICES Boutique;Entreprise;CENTRE;Obala;629903723;contactc0050@exemple.cm;02/02/2023
+C0051;PREMIUM MARKET ETS;Détaillant;Littoral;Edea;;contactc0051@exemple.cm;02/13/2023
+C0052;AFRI SERVICES GIC;Détaillant;  sud ;KRIBI;655215978;contactc0052@exemple.cm;date inconnue
+C0053;AFRI DISTRIBUTION ETS;Détaillant;Centre;Obala;639381380;contactc0053@exemple.cm;2023-03-01
+C0054;AFRI DISTRIBUTION ETS;Détaillant;Ouest;  dschang ;622891191;contactc0054@exemple.cm;23/12/2023
+C0055;GLOBAL TRADING SA;Administration;Extrême-Nord;Maroua;+237 647364625;contactc0055@exemple.cm;2023-08-09
+C0056;UNITY BUSINESS SA;Entreprise;Nord;Garoua;;contactc0056@exemple.cm;19-05-2023
+C0057;NOVA SHOP ETS;;Ouest;  bafoussam ;invalide;contactc0057@exemple.cm;2023-02-27
+C0058;MBOA SHOP Cabinet;Administration;Littoral;Douala;invalide;contactc0058@exemple.cm;21-02-2023
+C0059;CAM SHOP ETS;Grossiste;Nord;Guider;+237 653404822;contactc0059@exemple.cm;24-03-2023
+C0060;GLOBAL SHOP ETS;Détaillant;Littoral;Edea;;contactc0060@exemple.cm;12/23/2023
+C0061;GLOBAL SERVICES ETS;Grossiste;Extrême-Nord;Kousseri;+237 652029617;contactc0061@exemple.cm;
+C0062;PREMIUM SERVICES SA;Détaillant;  nord ;  guider ;invalide;contactc0062@exemple.cm;03/08/2023
+C0063;UNITY TRADING Cabinet;Administration;Sud-Ouest;  limbe ;612680613;contactc0063@exemple.cm;28-07-2023
+C0064;PREMIUM MARKET SARL;Grossiste;Extrême-Nord;Maroua;628325702;contactc0064@exemple.cm;2023-11-14
+C0065;UNITY DISTRIBUTION SARL;;Sud-Ouest;Buea;657562927;contactc0065@exemple.cm;03-02-2023
+C0066;CAM SHOP GIC;;Extrême-Nord;Kousseri;;contactc0066@exemple.cm;2023-07-04
+C0067;UNITY SERVICES SARL;;Nord;Guider;612000338;contactc0067@exemple.cm;
+C0068;CAM TRADING Boutique;Grossiste;Nord;Guider;invalide;contactc0068@exemple.cm;27/11/2023
+C0069;CAM TRADING Cabinet;;Extrême-Nord;Kousseri;+237 693851628;contactc0069@exemple.cm;25-01-2023
+C0070;UNITY DISTRIBUTION SA;;Sud-Ouest;Kumba;;contactc0070@exemple.cm;2023-02-08
+C0071;NOVA MARKET GIC;;Est;Abong-Mbang;;contactc0071@exemple.cm;2023-11-26
+C0072;NOVA BUSINESS Cabinet;Administration;Est;Abong-Mbang;;contactc0072@exemple.cm;07-05-2023
+C0073;AFRI DISTRIBUTION GIC;Détaillant;Sud-Ouest;Limbe;+237 684482356;contactc0073@exemple.cm;01-12-2023
+C0074;MBOA SHOP Boutique;Grossiste;Sud-Ouest;BUEA;invalide;contactc0074@exemple.cm;19/12/2023
+C0075;GLOBAL BUSINESS Cabinet;Détaillant;  sud ;Kribi;;contactc0075@exemple.cm;09/09/2023
+C0076;CAM DISTRIBUTION Cabinet;Détaillant;Sud;Ebolowa;667932891;contactc0076@exemple.cm;18/07/2023
+C0077;PREMIUM MARKET ETS;Administration;Extrême-Nord;  maroua ;;contactc0077@exemple.cm;06/15/2023
+C0078;AFRI MARKET SARL;Grossiste;Nord;Garoua;+237 622924978;contactc0078@exemple.cm;03/11/2023
+C0079;UNITY TRADING Boutique;Détaillant;Sud;Ebolowa;;contactc0079@exemple.cm;2023-04-18
+C0080;UNITY MARKET Boutique;;Nord;Guider;;contactc0080@exemple.cm;13-06-2023
+C0081;AFRI SERVICES Cabinet;Grossiste;Ouest;Mbouda;+237 620163393;contactc0081@exemple.cm;14-03-2023
+C0082;FUTUR SERVICES ETS;Grossiste;  est ;Bertoua;682857044;contactc0082@exemple.cm;
+C0083;NOVA SHOP Boutique;;Nord;Garoua;600030145;contactc0083@exemple.cm;27-11-2023
+C0084;UNITY BUSINESS GIC;Entreprise;EXTRÊME-NORD;Kousseri;invalide;contactc0084@exemple.cm;
+C0085;FUTUR SHOP Cabinet;Grossiste;Sud;Ebolowa;invalide;contactc0085@exemple.cm;16/02/2023
+C0086;PREMIUM BUSINESS Cabinet;Administration;Sud-Ouest;Buea;invalide;contactc0086@exemple.cm;16/01/2023
+C0087;FUTUR SERVICES SA;Détaillant;Sud;  ebolowa ;;contactc0087@exemple.cm;24/04/2023
+C0088;MBOA DISTRIBUTION SA;Détaillant;Sud-Ouest;BUEA;621873213;contactc0088@exemple.cm;16-07-2023
+C0089;GLOBAL SHOP ETS;Entreprise;CENTRE;Yaounde;644185242;contactc0089@exemple.cm;20/07/2023
+C0090;CAM SHOP ETS;Entreprise;Ouest;MBOUDA;+237 693414554;contactc0090@exemple.cm;01-10-2023
+C0091;FUTUR SHOP GIC;Grossiste;Est;ABONG-MBANG;695729527;contactc0091@exemple.cm;
+C0092;UNITY BUSINESS Boutique;;Littoral;Douala;;contactc0092@exemple.cm;08/04/2023
+C0093;FUTUR SERVICES Boutique;Grossiste;Littoral;Nkongsamba;670912001;contactc0093@exemple.cm;2023-01-26
+C0094;UNITY BUSINESS Boutique;;Extrême-Nord;Kousseri;;contactc0094@exemple.cm;10/20/2023
+C0095;PREMIUM SHOP ETS;Détaillant;Nord;Guider;invalide;contactc0095@exemple.cm;07/13/2023
+C0096;MBOA TRADING Boutique;Entreprise;SUD;  ebolowa ;655878650;contactc0096@exemple.cm;24-11-2023
+C0097;NOVA BUSINESS Boutique;;Est;Bertoua;;contactc0097@exemple.cm;10/06/2023
+C0098;AFRI SERVICES GIC;;Littoral;Edea;;contactc0098@exemple.cm;10/03/2023
+C0099;NOVA SERVICES Boutique;Détaillant;Est;Bertoua;;contactc0099@exemple.cm;07/12/2023
+C0100;GLOBAL SHOP SA;Grossiste;Sud-Ouest;Limbe;;contactc0100@exemple.cm;11/03/2023
+C0101;PREMIUM SHOP Boutique;Grossiste;Extrême-Nord;  kousseri ;invalide;contactc0101@exemple.cm;20/07/2023
+C0102;AFRI TRADING Boutique;Grossiste;Sud-Ouest;Buea;;contactc0102@exemple.cm;2023-08-02
+C0103;CAM TRADING ETS;;  littoral ;Edea;invalide;contactc0103@exemple.cm;2023-03-03
+C0104;GLOBAL SERVICES ETS;Grossiste;Littoral;Douala;+237 605643328;contactc0104@exemple.cm;31/02/2025
+C0105;FUTUR TRADING ETS;Détaillant;Ouest;Bafoussam;605382903;contactc0105@exemple.cm;08/20/2023
+C0106;FUTUR TRADING ETS;Détaillant;Centre;Obala;+237 673336592;contactc0106@exemple.cm;15/12/2023
+C0107;CAM MARKET ETS;Détaillant;  sud-ouest ;Limbe;invalide;contactc0107@exemple.cm;25/12/2023
+C0108;AFRI DISTRIBUTION GIC;Entreprise;  sud-ouest ;Buea;invalide;contactc0108@exemple.cm;05/25/2023
+C0109;GLOBAL SERVICES Cabinet;Grossiste;  est ;ABONG-MBANG;invalide;contactc0109@exemple.cm;31/02/2025
+C0110;PREMIUM TRADING Cabinet;Administration;NORD;  garoua ;invalide;contactc0110@exemple.cm;02/25/2023
+C0111;MBOA BUSINESS SARL;Entreprise;CENTRE;Obala;;contactc0111@exemple.cm;17/02/2023
+C0112;MBOA SERVICES SARL;Administration;Est;Abong-Mbang;;contactc0112@exemple.cm;2023-05-06
+C0113;UNITY DISTRIBUTION SARL;Détaillant;Est;Abong-Mbang;641469469;contactc0113@exemple.cm;2023-07-23
+C0114;NOVA TRADING Boutique;;Sud;Ebolowa;invalide;contactc0114@exemple.cm;2023-06-06
+C0115;FUTUR SHOP GIC;Administration;Sud-Ouest;Kumba;invalide;contactc0115@exemple.cm;
+C0116;GLOBAL SERVICES SA;;EST;Abong-Mbang;;contactc0116@exemple.cm;26/02/2023
+C0117;FUTUR BUSINESS ETS;Administration;Sud-Ouest;Limbe;invalide;contactc0117@exemple.cm;11/17/2023
+C0118;FUTUR DISTRIBUTION SARL;Détaillant;  est ;  abong-mbang ;+237 659186805;contactc0118@exemple.cm;25/08/2023
+C0119;MBOA DISTRIBUTION ETS;Entreprise;Ouest;Dschang;;contactc0119@exemple.cm;2023-12-03
+C0120;PREMIUM BUSINESS GIC;Grossiste;EXTRÊME-NORD;Kousseri;;contactc0120@exemple.cm;10-05-2023
+C0121;CAM MARKET ETS;Détaillant;Littoral;NKONGSAMBA;602197759;contactc0121@exemple.cm;08/12/2023
+C0122;GLOBAL TRADING GIC;Grossiste;Est;Abong-Mbang;618577839;contactc0122@exemple.cm;10/01/2023
+C0123;AFRI SERVICES Boutique;Entreprise;Sud;  kribi ;+237 642257881;contactc0123@exemple.cm;11/03/2023
+C0124;GLOBAL DISTRIBUTION Boutique;Administration;Sud-Ouest;Buea;;contactc0124@exemple.cm;2023-07-11
+C0125;MBOA SHOP GIC;Grossiste;Extrême-Nord;Kousseri;648196388;contactc0125@exemple.cm;02-01-2023
+C0126;FUTUR DISTRIBUTION Cabinet;Administration;Extrême-Nord;Kousseri;;contactc0126@exemple.cm;16/05/2023
+C0127;CAM TRADING ETS;Grossiste;Sud-Ouest;Limbe;invalide;contactc0127@exemple.cm;2023-05-04
+C0128;NOVA MARKET SARL;Entreprise;Nord;Guider;invalide;contactc0128@exemple.cm;2023-05-21
+C0129;PREMIUM SERVICES SA;Détaillant;Nord;Guider;invalide;contactc0129@exemple.cm;2023-06-13
+C0130;MBOA MARKET ETS;Entreprise;Nord;GUIDER;622075484;contactc0130@exemple.cm;2023-08-11
+C0131;NOVA DISTRIBUTION Cabinet;;Sud-Ouest;Buea;+237 634557594;contactc0131@exemple.cm;
+C0132;PREMIUM TRADING GIC;Administration;Littoral;Douala;608322752;contactc0132@exemple.cm;28-03-2023
+C0133;CAM SERVICES Boutique;Administration;Ouest;  mbouda ;invalide;contactc0133@exemple.cm;
+C0134;FUTUR DISTRIBUTION Boutique;;Sud-Ouest;Limbe;invalide;contactc0134@exemple.cm;2023-02-02
+C0135;FUTUR SERVICES SA;Entreprise;Ouest;Bafoussam;614291673;contactc0135@exemple.cm;10-05-2023
+C0136;CAM BUSINESS Boutique;Grossiste;Centre;Mbalmayo;+237 661690846;contactc0136@exemple.cm;02/07/2023
+C0137;PREMIUM SERVICES ETS;Administration;Littoral;Douala;+237 651246847;contactc0137@exemple.cm;06/04/2023
+C0138;UNITY BUSINESS GIC;;Nord;Garoua;+237 619012087;contactc0138@exemple.cm;03/03/2023
+C0139;FUTUR DISTRIBUTION Boutique;Grossiste;Nord;Guider;invalide;contactc0139@exemple.cm;09/23/2023
+C0140;AFRI BUSINESS GIC;Grossiste;EST;Abong-Mbang;674563788;contactc0140@exemple.cm;13-10-2023
+C0141;GLOBAL DISTRIBUTION Cabinet;Administration;Centre;Yaounde;;contactc0141@exemple.cm;01/01/2023
+C0142;NOVA BUSINESS ETS;Grossiste;  centre ;Yaounde;+237 696966485;contactc0142@exemple.cm;15-10-2023
+C0143;UNITY SHOP SARL;Entreprise;Centre;Yaounde;invalide;contactc0143@exemple.cm;03/03/2023
+C0144;GLOBAL DISTRIBUTION SARL;Entreprise;SUD;Kribi;;contactc0144@exemple.cm;2023-11-08
+C0145;CAM TRADING Boutique;Entreprise;Sud-Ouest;Kumba;;contactc0145@exemple.cm;02/02/2023
+C0146;GLOBAL SHOP Cabinet;Grossiste;Nord;GUIDER;+237 654841454;contactc0146@exemple.cm;13-08-2023
+C0147;NOVA DISTRIBUTION ETS;;Centre;  obala ;invalide;contactc0147@exemple.cm;01/07/2023
+C0148;NOVA DISTRIBUTION SARL;;Ouest;Bafoussam;688393545;contactc0148@exemple.cm;04/12/2023
+C0149;FUTUR TRADING SARL;Entreprise;Sud-Ouest;Limbe;invalide;contactc0149@exemple.cm;2023-07-18
+C0150;PREMIUM BUSINESS Boutique;;SUD-OUEST;Kumba;+237 673410946;contactc0150@exemple.cm;11/16/2023
+C0151;AFRI SHOP SARL;Détaillant;Sud;Kribi;+237 681780399;contactc0151@exemple.cm;04/05/2023
+C0152;CAM MARKET SARL;Grossiste;Extrême-Nord;Kousseri;;contactc0152@exemple.cm;07/23/2023
+C0153;AFRI MARKET SA;Administration;Littoral;NKONGSAMBA;invalide;contactc0153@exemple.cm;14-04-2023
+C0154;NOVA BUSINESS SA;Entreprise;Sud;Kribi;;contactc0154@exemple.cm;11/08/2023
+C0155;FUTUR DISTRIBUTION SARL;Entreprise;Est;Abong-Mbang;;contactc0155@exemple.cm;04/09/2023
+C0156;CAM MARKET SA;Détaillant;Est;Abong-Mbang;+237 654005435;contactc0156@exemple.cm;04/06/2023
+C0157;FUTUR DISTRIBUTION Cabinet;Entreprise;Extrême-Nord;Kousseri;;contactc0157@exemple.cm;09/10/2023
+C0158;CAM DISTRIBUTION Boutique;;Est;Bertoua;619621306;contactc0158@exemple.cm;27-02-2023
+C0159;UNITY BUSINESS SARL;Entreprise;SUD-OUEST;Limbe;invalide;contactc0159@exemple.cm;10/19/2023
+C0160;FUTUR SHOP GIC;;Littoral;  nkongsamba ;;contactc0160@exemple.cm;01-03-2023
+C0161;MBOA BUSINESS GIC;Entreprise;Littoral;Douala;+237 613156091;contactc0161@exemple.cm;10-04-2023
+C0162;GLOBAL DISTRIBUTION SARL;Grossiste;Sud;Kribi;699996803;contactc0162@exemple.cm;2023-05-12
+C0163;FUTUR SERVICES Boutique;Grossiste;Ouest;Dschang;;contactc0163@exemple.cm;2023-04-02
+C0164;GLOBAL TRADING GIC;Administration;Littoral;Nkongsamba;+237 688619045;contactc0164@exemple.cm;27-10-2023
+C0165;AFRI BUSINESS GIC;Administration;Ouest;Dschang;649409492;contactc0165@exemple.cm;21/07/2023
+C0166;CAM SHOP ETS;Grossiste;  est ;Bertoua;605410892;contactc0166@exemple.cm;13/03/2023
+C0167;FUTUR TRADING ETS;;Centre;Obala;639551766;contactc0167@exemple.cm;11/27/2023
+C0168;PREMIUM SHOP Cabinet;Administration;Sud-Ouest;Kumba;;contactc0168@exemple.cm;
+C0169;FUTUR BUSINESS ETS;;Sud;Kribi;+237 693368556;contactc0169@exemple.cm;2023-09-26
+C0170;NOVA SERVICES ETS;;Ouest;Dschang;600333027;contactc0170@exemple.cm;12/20/2023
+C0171;PREMIUM SERVICES SA;;Sud-Ouest;Limbe;650334314;contactc0171@exemple.cm;24-10-2023
+C0172;FUTUR MARKET SA;;Sud-Ouest;Kumba;;contactc0172@exemple.cm;16-09-2023
+C0173;MBOA BUSINESS SA;Entreprise;Sud;Kribi;;contactc0173@exemple.cm;08-04-2023
+C0174;GLOBAL TRADING SA;;Est;Abong-Mbang;;contactc0174@exemple.cm;09/07/2023
+C0175;UNITY SERVICES ETS;Détaillant;Nord;Guider;+237 664614046;contactc0175@exemple.cm;10/06/2023
+C0176;UNITY SHOP Cabinet;Grossiste;Extrême-Nord;Kousseri;invalide;contactc0176@exemple.cm;08-02-2023
+C0177;NOVA BUSINESS SARL;Détaillant;Ouest;Dschang;637074958;contactc0177@exemple.cm;11/12/2023
+C0178;CAM BUSINESS Boutique;Grossiste;Extrême-Nord;Maroua;666545052;contactc0178@exemple.cm;17-09-2023
+C0179;NOVA SHOP Cabinet;Administration;Sud;Ebolowa;invalide;contactc0179@exemple.cm;10/03/2023
+C0180;PREMIUM DISTRIBUTION Boutique;Grossiste;  ouest ;Bafoussam;;contactc0180@exemple.cm;
+C0181;UNITY DISTRIBUTION SA;Entreprise;Est;Bertoua;invalide;contactc0181@exemple.cm;03/13/2023
+C0182;CAM MARKET GIC;Entreprise;Sud;Ebolowa;667662702;contactc0182@exemple.cm;
+C0183;CAM SHOP Cabinet;Administration;SUD-OUEST;Buea;634426300;contactc0183@exemple.cm;06/09/2023
+C0184;CAM SHOP Cabinet;Détaillant;  centre ;Obala;663147158;contactc0184@exemple.cm;26/12/2023
+C0185;AFRI SERVICES SA;Grossiste;  ouest ;Mbouda;invalide;contactc0185@exemple.cm;20-04-2023
+C0186;MBOA DISTRIBUTION SA;;Extrême-Nord;Maroua;+237 637823780;contactc0186@exemple.cm;11-02-2023
+C0187;UNITY BUSINESS ETS;Détaillant;  est ;Bertoua;invalide;contactc0187@exemple.cm;26/02/2023
+C0188;CAM BUSINESS ETS;Détaillant;Ouest;Bafoussam;invalide;contactc0188@exemple.cm;14/09/2023
+C0189;NOVA MARKET Boutique;Grossiste;Est;Bertoua;+237 625836831;contactc0189@exemple.cm;2023-06-12
+C0190;PREMIUM TRADING Boutique;Grossiste;Sud;Kribi;invalide;contactc0190@exemple.cm;04/09/2023
+C0191;NOVA SERVICES SA;;Littoral;Edea;629834488;contactc0191@exemple.cm;12-08-2023
+C0192;PREMIUM TRADING GIC;Administration;Sud;Kribi;invalide;contactc0192@exemple.cm;2023-02-26
+C0193;PREMIUM MARKET Boutique;Entreprise;Est;Abong-Mbang;678031906;contactc0193@exemple.cm;01-03-2023
+C0194;GLOBAL SHOP SARL;Entreprise;Est;ABONG-MBANG;invalide;contactc0194@exemple.cm;2023-11-03
+C0195;PREMIUM SERVICES Cabinet;Administration;Extrême-Nord;Kousseri;652445628;contactc0195@exemple.cm;08-08-2023
+C0196;AFRI BUSINESS SARL;;Est;Abong-Mbang;634639981;contactc0196@exemple.cm;
+C0197;MBOA MARKET ETS;;  sud ;Kribi;650350496;contactc0197@exemple.cm;10/12/2023
+C0198;NOVA TRADING Cabinet;Administration;Nord;Guider;invalide;contactc0198@exemple.cm;12/11/2023
+C0199;AFRI DISTRIBUTION Cabinet;Détaillant;Centre;Obala;+237 632081213;contactc0199@exemple.cm;12/05/2023
+C0200;MBOA TRADING GIC;Grossiste;Sud;Ebolowa;invalide;contactc0200@exemple.cm;03/10/2023
+C0201;MBOA TRADING SA;Détaillant;Ouest;Bafoussam;616675536;contactc0201@exemple.cm;2023-11-07
+C0202;NOVA BUSINESS ETS;Administration;Est;Bertoua;619234763;contactc0202@exemple.cm;04/18/2023
+C0203;PREMIUM SHOP ETS;Entreprise;EXTRÊME-NORD;Kousseri;+237 685316972;contactc0203@exemple.cm;09/08/2023
+C0204;CAM SHOP SA;;  sud-ouest ;KUMBA;634173578;contactc0204@exemple.cm;28/01/2023
+C0205;UNITY BUSINESS ETS;;Centre;Yaounde;;contactc0205@exemple.cm;14/07/2023
+C0206;AFRI DISTRIBUTION Boutique;Grossiste;Extrême-Nord;Maroua;;contactc0206@exemple.cm;09/10/2023
+C0207;PREMIUM BUSINESS SA;;Centre;Mbalmayo;+237 605123033;contactc0207@exemple.cm;2023-04-07
+C0208;GLOBAL SHOP SARL;Entreprise;Est;Abong-Mbang;+237 640014185;contactc0208@exemple.cm;04/04/2023
+C0209;MBOA BUSINESS GIC;;Littoral;Nkongsamba;;contactc0209@exemple.cm;12-08-2023
+C0210;FUTUR TRADING Cabinet;;  nord ;Garoua;+237 641467010;contactc0210@exemple.cm;11-09-2023
+C0211;CAM MARKET Boutique;Grossiste;Sud-Ouest;Kumba;;contactc0211@exemple.cm;19-04-2023
+C0212;FUTUR SERVICES SA;Détaillant;Littoral;Douala;+237 662842787;contactc0212@exemple.cm;05/14/2023
+C0213;NOVA SHOP GIC;Grossiste;Centre;Yaounde;;contactc0213@exemple.cm;22-03-2023
+C0214;UNITY BUSINESS Cabinet;Entreprise;SUD;Kribi;626199701;contactc0214@exemple.cm;06/27/2023
+C0215;CAM SHOP Cabinet;Détaillant;Ouest;Dschang;;contactc0215@exemple.cm;05/11/2023
+C0216;MBOA MARKET SARL;Entreprise;Est;Abong-Mbang;;contactc0216@exemple.cm;19-05-2023
+C0217;MBOA SERVICES ETS;Grossiste;SUD;  kribi ;invalide;contactc0217@exemple.cm;
+C0218;UNITY DISTRIBUTION SARL;Administration;Extrême-Nord;Kousseri;invalide;contactc0218@exemple.cm;17/10/2023
+C0219;CAM TRADING Boutique;;Nord;Garoua;665834136;contactc0219@exemple.cm;22/05/2023
+C0220;MBOA MARKET SARL;Détaillant;  nord ;Garoua;+237 676941825;contactc0220@exemple.cm;06-05-2023
+C0221;CAM BUSINESS ETS;Entreprise;Ouest;Mbouda;672218203;contactc0221@exemple.cm;03/25/2023
+C0222;MBOA MARKET ETS;Grossiste;Nord;Garoua;;contactc0222@exemple.cm;24/06/2023
+C0223;NOVA BUSINESS ETS;Détaillant;Littoral;  edea ;;contactc0223@exemple.cm;18-07-2023
+C0224;AFRI MARKET SARL;Administration;Sud-Ouest;Buea;660432458;contactc0224@exemple.cm;13/11/2023
+C0225;MBOA SERVICES ETS;Entreprise;Littoral;Edea;+237 615011327;contactc0225@exemple.cm;2023-08-06
+C0226;NOVA TRADING SARL;Entreprise;Ouest;Dschang;invalide;contactc0226@exemple.cm;11/01/2023
+C0227;CAM SHOP Cabinet;Entreprise;Est;Bertoua;;contactc0227@exemple.cm;11/17/2023
+C0228;CAM SHOP GIC;;Sud;Kribi;;contactc0228@exemple.cm;2023-02-10
+C0229;PREMIUM SHOP Cabinet;Administration;Nord;Garoua;+237 682201370;contactc0229@exemple.cm;14-03-2023
+C0230;UNITY SHOP Boutique;;Littoral;Douala;;contactc0230@exemple.cm;02-07-2023
+C0231;FUTUR SERVICES Cabinet;Détaillant;Centre;MBALMAYO;invalide;contactc0231@exemple.cm;08-03-2023
+C0232;NOVA SERVICES GIC;;Centre;Mbalmayo;668434766;contactc0232@exemple.cm;25/09/2023
+C0233;MBOA SHOP GIC;Entreprise;OUEST;Dschang;643005423;contactc0233@exemple.cm;13-04-2023
+C0234;UNITY SERVICES GIC;Détaillant;Sud-Ouest;Limbe;;contactc0234@exemple.cm;05-12-2023
+C0235;GLOBAL SHOP Cabinet;Administration;Centre;Obala;;contactc0235@exemple.cm;
+C0236;MBOA SHOP Boutique;Administration;SUD;Ebolowa;+237 681519036;contactc0236@exemple.cm;11/09/2023
+C0237;CAM DISTRIBUTION Cabinet;Détaillant;Est;Abong-Mbang;693912729;contactc0237@exemple.cm;12/08/2023
+C0238;PREMIUM DISTRIBUTION Cabinet;Administration;Est;Abong-Mbang;+237 697878615;contactc0238@exemple.cm;17-03-2023
+C0239;CAM SERVICES Boutique;Grossiste;OUEST;Mbouda;invalide;contactc0239@exemple.cm;2023-08-22
+C0240;CAM TRADING Boutique;Grossiste;Centre;  yaounde ;689947978;contactc0240@exemple.cm;01-07-2023
+C0241;AFRI BUSINESS GIC;Administration;  extrême-nord ;Maroua;;contactc0241@exemple.cm;04-05-2023
+C0242;MBOA TRADING Boutique;Grossiste;  extrême-nord ;Maroua;invalide;contactc0242@exemple.cm;05/06/2023
+C0243;PREMIUM DISTRIBUTION SA;Grossiste;EST;Bertoua;+237 689658872;contactc0243@exemple.cm;02/10/2023
+C0244;GLOBAL MARKET GIC;;Centre;Obala;+237 693704653;contactc0244@exemple.cm;02-08-2023
+C0245;MBOA BUSINESS SARL;Détaillant;Sud;Ebolowa;656400297;contactc0245@exemple.cm;15/08/2023
+C0246;GLOBAL SHOP SA;Grossiste;Extrême-Nord;Maroua;invalide;contactc0246@exemple.cm;12/19/2023
+C0247;PREMIUM SERVICES Cabinet;Grossiste;Littoral;Nkongsamba;;contactc0247@exemple.cm;
+C0248;PREMIUM DISTRIBUTION Cabinet;Administration;Ouest;Dschang;+237 663686518;contactc0248@exemple.cm;17-04-2023
+C0249;NOVA BUSINESS ETS;Entreprise;Extrême-Nord;Maroua;;contactc0249@exemple.cm;2023-09-14
+C0250;AFRI SERVICES ETS;Entreprise;Est;Bertoua;invalide;contactc0250@exemple.cm;09/10/2023
+C0251;FUTUR DISTRIBUTION Boutique;Détaillant;Nord;Guider;+237 616493502;contactc0251@exemple.cm;2023-11-18
+C0252;MBOA BUSINESS SA;;  ouest ;Dschang;614810043;contactc0252@exemple.cm;2023-03-18
+C0253;NOVA BUSINESS ETS;Grossiste;Centre;Yaounde;+237 696895715;contactc0253@exemple.cm;26/12/2023
+C0254;PREMIUM SHOP SARL;Entreprise;Littoral;Nkongsamba;invalide;contactc0254@exemple.cm;
+C0255;FUTUR SHOP GIC;Entreprise;  est ;Abong-Mbang;;contactc0255@exemple.cm;2023-09-28
+C0256;CAM DISTRIBUTION GIC;;Sud-Ouest;Buea;invalide;contactc0256@exemple.cm;2023-10-22
+C0257;FUTUR BUSINESS SA;Entreprise;Est;Bertoua;;contactc0257@exemple.cm;09/10/2023
+C0258;UNITY BUSINESS ETS;Administration;Sud-Ouest;Buea;invalide;contactc0258@exemple.cm;23/02/2023
+C0259;PREMIUM MARKET ETS;;Littoral;Douala;;contactc0259@exemple.cm;07/16/2023
+C0260;MBOA SERVICES SA;Grossiste;OUEST;Dschang;;contactc0260@exemple.cm;07/12/2023
+C0261;UNITY MARKET Cabinet;Administration;Littoral;Edea;invalide;contactc0261@exemple.cm;25/10/2023
+C0262;GLOBAL BUSINESS GIC;Détaillant;Ouest;  dschang ;613056117;contactc0262@exemple.cm;20/04/2023
+C0263;AFRI SHOP Boutique;Grossiste;Extrême-Nord;Maroua;invalide;contactc0263@exemple.cm;2023-02-11
+C0264;MBOA BUSINESS SARL;Détaillant;Littoral;Edea;652407018;contactc0264@exemple.cm;
+C0265;UNITY DISTRIBUTION Cabinet;;Est;Abong-Mbang;;contactc0265@exemple.cm;2023-05-10
+C0266;MBOA MARKET SARL;Entreprise;Centre;Mbalmayo;672129580;contactc0266@exemple.cm;08/02/2023
+C0267;UNITY SERVICES SARL;Grossiste;Sud;Kribi;+237 676520347;contactc0267@exemple.cm;2023-02-23
+C0268;UNITY BUSINESS GIC;Administration;Nord;Guider;+237 678199466;contactc0268@exemple.cm;03/02/2023
+C0269;MBOA MARKET SA;Entreprise;Centre;Mbalmayo;660839179;contactc0269@exemple.cm;2023-03-16
+C0270;CAM BUSINESS SARL;Entreprise;Extrême-Nord;Maroua;invalide;contactc0270@exemple.cm;2023-03-11
+C0271;NOVA MARKET SA;Grossiste;Nord;Guider;;contactc0271@exemple.cm;18/01/2023
+C0272;GLOBAL MARKET SA;Détaillant;Centre;Yaounde;+237 643383111;contactc0272@exemple.cm;01/01/2023
+C0273;NOVA TRADING SARL;Administration;Ouest;Mbouda;+237 650805120;contactc0273@exemple.cm;17-03-2023
+C0274;FUTUR TRADING GIC;Entreprise;Sud;Kribi;;contactc0274@exemple.cm;13/10/2023
+C0275;FUTUR SERVICES ETS;Entreprise;Extrême-Nord;  kousseri ;;contactc0275@exemple.cm;2023-09-21
+C0276;PREMIUM DISTRIBUTION Cabinet;;Sud;Kribi;649810634;contactc0276@exemple.cm;22-03-2023
+C0277;CAM DISTRIBUTION GIC;;Littoral;Edea;604874391;contactc0277@exemple.cm;
+C0278;AFRI DISTRIBUTION SARL;Administration;Sud;KRIBI;+237 654814810;contactc0278@exemple.cm;19-03-2023
+C0279;CAM BUSINESS Cabinet;Détaillant;Sud-Ouest;Buea;662434045;contactc0279@exemple.cm;10/05/2023
+C0280;AFRI SHOP GIC;Détaillant;Est;Abong-Mbang;+237 689567538;contactc0280@exemple.cm;
+C0281;FUTUR BUSINESS GIC;Entreprise;Nord;Guider;+237 664929035;contactc0281@exemple.cm;2023-04-23
+C0282;CAM DISTRIBUTION Boutique;Grossiste;Ouest;Bafoussam;624239109;contactc0282@exemple.cm;09/08/2023
+C0283;NOVA SERVICES Cabinet;Grossiste;Centre;Obala;673188191;contactc0283@exemple.cm;24/07/2023
+C0284;NOVA DISTRIBUTION Boutique;Entreprise;Nord;Guider;686565743;contactc0284@exemple.cm;19/02/2023
+C0285;UNITY DISTRIBUTION Boutique;Grossiste;Extrême-Nord;Kousseri;+237 680611847;contactc0285@exemple.cm;25-04-2023
+C0286;MBOA SERVICES Cabinet;Détaillant;Littoral;Nkongsamba;invalide;contactc0286@exemple.cm;21/01/2023
+C0287;UNITY DISTRIBUTION GIC;;Extrême-Nord;Maroua;+237 671539952;contactc0287@exemple.cm;22-08-2023
+C0288;NOVA DISTRIBUTION Cabinet;;Sud-Ouest;KUMBA;+237 664712123;contactc0288@exemple.cm;2023-09-02
+C0289;NOVA DISTRIBUTION Cabinet;Détaillant;Centre;  obala ;682188304;contactc0289@exemple.cm;02/15/2023
+C0290;UNITY MARKET Cabinet;Administration;SUD-OUEST;Kumba;;contactc0290@exemple.cm;07-01-2023
+C0291;UNITY TRADING GIC;Administration;Centre;Mbalmayo;invalide;contactc0291@exemple.cm;09/24/2023
+C0292;CAM TRADING Cabinet;Détaillant;EXTRÊME-NORD;  maroua ;+237 614131642;contactc0292@exemple.cm;
+C0293;MBOA DISTRIBUTION SARL;Grossiste;Est;Abong-Mbang;;contactc0293@exemple.cm;12/04/2023
+C0294;FUTUR MARKET SA;Entreprise;  ouest ;Bafoussam;+237 610730414;contactc0294@exemple.cm;13/02/2023
+C0295;CAM DISTRIBUTION ETS;Détaillant;NORD;Garoua;;contactc0295@exemple.cm;14-08-2023
+C0296;AFRI TRADING GIC;Administration;Centre;Obala;+237 642175005;contactc0296@exemple.cm;07/25/2023
+C0297;UNITY MARKET GIC;;Extrême-Nord;Maroua;invalide;contactc0297@exemple.cm;2023-01-07
+C0298;NOVA TRADING Cabinet;Administration;  ouest ;Bafoussam;+237 696959413;contactc0298@exemple.cm;21-02-2023
+C0299;MBOA TRADING Boutique;Entreprise;Sud;Ebolowa;invalide;contactc0299@exemple.cm;2023-01-16
+C0300;PREMIUM TRADING GIC;Grossiste;Nord;Guider;+237 621156868;contactc0300@exemple.cm;07/01/2023
+C0301;GLOBAL DISTRIBUTION GIC;Administration;Sud;Ebolowa;;contactc0301@exemple.cm;2023-09-12
+C0302;FUTUR SHOP SA;Administration;Sud;Ebolowa;;contactc0302@exemple.cm;10/15/2023
+C0303;UNITY MARKET GIC;;Sud-Ouest;Limbe;+237 648272125;contactc0303@exemple.cm;2023-01-03
+C0304;AFRI TRADING SA;Entreprise;Nord;Garoua;invalide;contactc0304@exemple.cm;25-03-2023
+C0305;CAM TRADING GIC;Grossiste;Sud;Kribi;;contactc0305@exemple.cm;08/09/2023
+C0306;NOVA DISTRIBUTION SARL;Administration;Centre;  mbalmayo ;invalide;contactc0306@exemple.cm;09/20/2023
+C0307;CAM MARKET Boutique;Grossiste;SUD;Ebolowa;+237 608817964;contactc0307@exemple.cm;26-08-2023
+C0308;UNITY SERVICES SARL;Grossiste;Sud;Kribi;invalide;contactc0308@exemple.cm;04/12/2023
+C0309;UNITY SERVICES ETS;Administration;Est;Abong-Mbang;invalide;contactc0309@exemple.cm;2025-13-05
+C0310;MBOA SERVICES SARL;;Extrême-Nord;Maroua;;contactc0310@exemple.cm;2023-06-07
+C0311;AFRI DISTRIBUTION ETS;Entreprise;Extrême-Nord;Maroua;+237 695817597;contactc0311@exemple.cm;09/17/2023
+C0312;FUTUR SHOP Cabinet;Détaillant;SUD;EBOLOWA;+237 649042497;contactc0312@exemple.cm;2023-06-12
+C0313;PREMIUM MARKET SARL;;Littoral;Douala;;contactc0313@exemple.cm;
+C0314;UNITY SERVICES Cabinet;;Ouest;Mbouda;;contactc0314@exemple.cm;07/07/2023
+C0315;CAM SERVICES SA;Administration;  sud-ouest ;Buea;;contactc0315@exemple.cm;11/06/2023
+C0316;FUTUR SERVICES Cabinet;Détaillant;Nord;Guider;;contactc0316@exemple.cm;2023-09-18
+C0317;AFRI TRADING GIC;Entreprise;Centre;Mbalmayo;689990473;contactc0317@exemple.cm;08/15/2023
+C0318;UNITY SERVICES SA;Administration;Nord;Garoua;609525690;contactc0318@exemple.cm;09/05/2023
+C0319;UNITY MARKET GIC;Entreprise;Extrême-Nord;Maroua;invalide;contactc0319@exemple.cm;2023-10-24
+C0320;CAM BUSINESS SA;Détaillant;Centre;Obala;672193165;contactc0320@exemple.cm;02/08/2023
